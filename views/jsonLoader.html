@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Warcraft JSON Loader</title>
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body class="bodyFormulario">
+
+    <main class="container formulario">
+        <h1 class="titulo">Generador de JSON</h1>
+
+        <section>
+            <h2 class="tituloRaza">1. JSON existente</h2>
+            <input type="file" id="jsonFile" accept=".json">
+            <p id="jsonStatus">No se ha cargado ningún JSON.</p>
+        </section>
+
+        <section>
+            <h2 class="tituloRaza">2. Datos de la unidad</h2>
+
+            <label for="razaId">Identificador de raza</label>
+            <input type="text" id="razaId" placeholder="humanos">
+
+            <label for="razaNombre">Nombre de raza</label>
+            <input type="text" id="razaNombre" placeholder="Humanos">
+
+            <label for="unidadId">Identificador de unidad</label>
+            <input type="text" id="unidadId" placeholder="soldadoRaso">
+
+            <label for="unidadNombre">Nombre de unidad</label>
+            <input type="text" id="unidadNombre" placeholder="Soldado Raso">
+
+            <label for="unidadIcono">Ruta del icono</label>
+            <input type="text" id="unidadIcono" placeholder="../img/unitIcon/BTNFootman.png">
+        </section>
+
+        <section>
+            <h2 class="tituloRaza">3. Archivos de audio</h2>
+
+            <label for="audioPath">Ruta base de los audios</label>
+            <input type="text" id="audioPath" value="../sounds/humans/soldadoRaso/">
+
+            <label for="audioFiles">Seleccionar archivos de audio</label>
+            <input type="file" id="audioFiles" accept=".wav,audio/wav,.mp3,audio/mpeg" multiple>
+            
+            <div id="audioList"></div>
+        </section>
+
+        <section>
+            <button id="exportButton" class="botonWarcraft">Generar JSON</button>
+        </section>
+    </main>
+
+    <script src="../js/jsonLoader.js"></script>
+</body>
+</html>

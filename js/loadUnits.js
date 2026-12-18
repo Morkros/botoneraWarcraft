@@ -29,8 +29,6 @@ function renderUnidades() {
   const unidadesPagina = unidadesArray.slice(inicio, fin);
 
   unidadesPagina.forEach(([claveUnidad, unidad]) => {
-    console.log('claveunidad: ', claveUnidad, 'Unidad actual:', unidad);
-
     const contenedorUnidad = document.createElement('div');
     contenedorUnidad.className = 'iconoTexto';
 

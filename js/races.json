@@ -153,180 +153,1739 @@
                     "frases": [
                         {
                             "texto": "Estoy nerviosillo",
-                            "audio": "kaelWhat1.wav"
+                            "audio": "../sounds/humans/kaelthas/kaelWhat1.wav"
                         },
                         {
                             "texto": "Mi gente debe ser vengada",
-                            "audio": "kaelWhat3.wav"
+                            "audio": "../sounds/humans/kaelthas/kaelWhat3.wav"
                         },
                         {
                             "texto": "Percibo algo escurridizo",
-                            "audio": "kaelWhat5.wav"
+                            "audio": "../sounds/humans/kaelthas/kaelWhat5.wav"
                         },
                         {
                             "texto": "Esto es demasiado fácil",
-                            "audio": "kaelYesAttack3.wav"
+                            "audio": "../sounds/humans/kaelthas/kaelYesAttack3.wav"
                         },
                         {
                             "texto": "Venganza",
-                            "audio": "kaelYesAttack2.wav"
+                            "audio": "../sounds/humans/kaelthas/kaelYesAttack2.wav"
                         },
                         {
                             "texto": "Que el fuego os purgue",
-                            "audio": "kaelYesAttack1.wav"
+                            "audio": "../sounds/humans/kaelthas/kaelYesAttack1.wav"
                         },
                         {
                             "texto": "¿Qué pasa?",
-                            "audio": "kaelWhat2.wav"
+                            "audio": "../sounds/humans/kaelthas/kaelWhat2.wav"
                         },
                         {
                             "texto": "De mi tierra no quedan más que cenizas y dolor",
-                            "audio": "kaelPissed1.wav"
+                            "audio": "../sounds/humans/kaelthas/kaelPissed1.wav"
                         },
                         {
                             "texto": "Mi sed de magia me esta nublando el juicio",
-                            "audio": "kaelPissed2.wav"
+                            "audio": "../sounds/humans/kaelthas/kaelPissed2.wav"
                         },
                         {
                             "texto": "Solo siento odio y furia",
-                            "audio": "kaelPissed3.wav"
+                            "audio": "../sounds/humans/kaelthas/kaelPissed3.wav"
                         },
                         {
                             "texto": "La Alianza ha fallado a mi gente",
-                            "audio": "kaelPissed4.wav"
+                            "audio": "../sounds/humans/kaelthas/kaelPissed4.wav"
                         },
                         {
                             "texto": "Estoy esperando",
-                            "audio": "kaelReady1.wav"
+                            "audio": "../sounds/humans/kaelthas/kaelReady1.wav"
                         },
                         {
                             "texto": "Endo-enah Quel'thalas",
-                            "audio": "kaelWarcray1.wav"
+                            "audio": "../sounds/humans/kaelthas/kaelWarcry1.wav"
                         },
                         {
                             "texto": "Deberíamos movernos en breve",
-                            "audio": "kaelWhat4.wav"
+                            "audio": "../sounds/humans/kaelthas/kaelWhat4.wav"
                         },
                         {
                             "texto": "Haré todo lo posible",
-                            "audio": "kaelYes3.wav"
+                            "audio": "../sounds/humans/kaelthas/kaelYes3.wav"
                         }
                     ]
                 },
                 "equipoMortero": {
                     "nombre": "Equipo Mortero",
                     "icono": "../img/unitIcon/BTNMortarTeam.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "Somos tú y yo chico - Lo nuestro es pura química",
+                            "audio": "../sounds/humans/equipoMortero/mortarTeamPissed1.wav"
+                        },
+                        {
+                            "texto": "Chúpate esa, capullo",
+                            "audio": "../sounds/humans/equipoMortero/mortarTeamPissed9.wav"
+                        },
+                        {
+                            "texto": "Mortar Kombat",
+                            "audio": "../sounds/humans/equipoMortero/mortarTeamReady1.wav"
+                        },
+                        {
+                            "texto": "Tengo que irme - Yo también",
+                            "audio": "../sounds/humans/equipoMortero/mortarTeamYes1.wav"
+                        },
+                        {
+                            "texto": "Chupate esa - Chupatela tú",
+                            "audio": "../sounds/humans/equipoMortero/mortarTeamYesAttack2.wav"
+                        },
+                        {
+                            "texto": "Soy TNT - Yo soy dinamita",
+                            "audio": "../sounds/humans/equipoMortero/mortarTeamPissed2.wav"
+                        },
+                        {
+                            "texto": "Tenemos que derrotar a los enanos - Los enanos somos nosotros",
+                            "audio": "../sounds/humans/equipoMortero/mortarTeamPissed3.wav"
+                        },
+                        {
+                            "texto": "Y de ahi vienen los niños enanos - Aahh!",
+                            "audio": "../sounds/humans/equipoMortero/mortarTeamPissed5.wav"
+                        },
+                        {
+                            "texto": "Está visto que Tassadar nos ha fallado, nosotros no podemos cometer el mismo error",
+                            "audio": "../sounds/humans/equipoMortero/mortarTeamPissed6.wav"
+                        },
+                        {
+                            "texto": "¿Qué es eso? - Saca el dedo de ese agujero",
+                            "audio": "../sounds/humans/equipoMortero/mortarTeamPissed7.wav"
+                        },
+                        {
+                            "texto": "Matando, me paso el día matando, al enemigo bombardeando",
+                            "audio": "../sounds/humans/equipoMortero/mortarTeamPissed8.wav"
+                        },
+                        {
+                            "texto": "Por Khaz'modan",
+                            "audio": "../sounds/humans/equipoMortero/mortarTeamWarcry1.wav"
+                        },
+                        {
+                            "texto": "Vamos a pelearnos un rato",
+                            "audio": "../sounds/humans/equipoMortero/mortarTeamWhat1.wav"
+                        },
+                        {
+                            "texto": "La muerte se sirve siempre en plato caliente",
+                            "audio": "../sounds/humans/equipoMortero/mortarTeamYesAttack5.wav"
+                        },
+                        {
+                            "texto": "Eh, tú, coje",
+                            "audio": "../sounds/humans/equipoMortero/mortarTeamYesAttack4.wav"
+                        },
+                        {
+                            "texto": "Parece que tienes la mosca detrás de la oreja - ¿Ah sí?, ¿Cuál de las dos?",
+                            "audio": "../sounds/humans/equipoMortero/mortarTeamPissed4.wav"
+                        },
+                        {
+                            "texto": "Mueve el culo",
+                            "audio": "../sounds/humans/equipoMortero/mortarTeamYes2.wav"
+                        },
+                        {
+                            "texto": "Lo haremos en un pish pash",
+                            "audio": "../sounds/humans/equipoMortero/mortarTeamYes5.wav"
+                        },
+                        {
+                            "texto": "Vamos enano - En marcha",
+                            "audio": "../sounds/humans/equipoMortero/mortarTeamYes4.wav"
+                        },
+                        {
+                            "texto": "Has elegido bien - A escena",
+                            "audio": "../sounds/humans/equipoMortero/mortarTeamYes3.wav"
+                        }
+                    ]
                 },
                 "campesino": {
                     "nombre": "Campesino",
                     "icono": "../img/unitIcon/BTNPeasant.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "¿Tú eres el rey? Bueno, yo no te he votado nunca",
+                            "audio": "../sounds/humans/campesino/peasantPissed1.wav"
+                        },
+                        {
+                            "texto": "Me estás estresando",
+                            "audio": "../sounds/humans/campesino/peasantPissed3.wav"
+                        },
+                        {
+                            "texto": "A trabajar",
+                            "audio": "../sounds/humans/campesino/peasantReady1.wav"
+                        },
+                        {
+                            "texto": "¿Sí, milord?",
+                            "audio": "../sounds/humans/campesino/peasantWhat1.wav"
+                        },
+                        {
+                            "texto": "Si es lo que quieres",
+                            "audio": "../sounds/humans/campesino/peasantYesAttack2.wav"
+                        },
+                        {
+                            "texto": "¿No hay nadie más disponible?",
+                            "audio": "../sounds/humans/campesino/peasantYesAttack3.wav"
+                        },
+                        {
+                            "texto": "Exacto, estoy muerto",
+                            "audio": "../sounds/humans/campesino/peasantYesAttack4.wav"
+                        },
+                        {
+                            "texto": "Hemos encontrado una bruja, ¿la quemamos?",
+                            "audio": "../sounds/humans/campesino/peasantPissed2.wav"
+                        },
+                        {
+                            "texto": "Una vez, un caballo me dio una coz, y cómo dolía",
+                            "audio": "../sounds/humans/campesino/peasantPissed4.wav"
+                        },
+                        {
+                            "texto": "Ahhh",
+                            "audio": "../sounds/humans/campesino/peasantWarcry1.wav"
+                        },
+                        {
+                            "texto": "Supongo que puedo",
+                            "audio": "../sounds/humans/campesino/peasantYesAttack1.wav"
+                        },
+                        {
+                            "texto": "Entonces, allá voy",
+                            "audio": "../sounds/humans/campesino/peasantYes4.wav"
+                        },
+                        {
+                            "texto": "¿Más trabajo?",
+                            "audio": "../sounds/humans/campesino/peasantWhat3.wav"
+                        },
+                        {
+                            "texto": "¿Qué es eso?",
+                            "audio": "../sounds/humans/campesino/peasantWhat2.wav"
+                        }
+                    ]
                 },
                 "fusilero": {
                     "nombre": "Fusilero",
                     "icono": "../img/unitIcon/BTNRifleman.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "Esta es mi máquina de hacer pupa",
+                            "audio": "../sounds/humans/fusilero/riflemanPissed1.wav"
+                        },
+                        {
+                            "texto": "¿Llevas una pistola en el bolsillo o es que te alegras de verme?",
+                            "audio": "../sounds/humans/fusilero/riflemanPissed6.wav"
+                        },
+                        {
+                            "texto": "Soy el tirador que buscáis",
+                            "audio": "../sounds/humans/fusilero/riflemanWhat3.wav"
+                        },
+                        {
+                            "texto": "Tengo la bestia a la vista",
+                            "audio": "../sounds/humans/fusilero/riflemanYesAttack2.wav"
+                        },
+                        {
+                            "texto": "¿Dónde está mi copa?",
+                            "audio": "../sounds/humans/fusilero/riflemanPissed2.wav"
+                        },
+                        {
+                            "texto": "No puedo apuntar bien si no me he tomado antes una cervecita",
+                            "audio": "../sounds/humans/fusilero/riflemanPissed3.wav"
+                        },
+                        {
+                            "texto": "El alcohol mata lentamente. No importa, no tengo prisa",
+                            "audio": "../sounds/humans/fusilero/riflemanPissed4.wav"
+                        },
+                        {
+                            "texto": "Las armas no matan a la gente, pero yo sí",
+                            "audio": "../sounds/humans/fusilero/riflemanPissed5.wav"
+                        },
+                        {
+                            "texto": "Me voy a liar a palos y me voy a quedar solo",
+                            "audio": "../sounds/humans/fusilero/riflemanPissed7.wav"
+                        },
+                        {
+                            "texto": "Cerrado y cargado",
+                            "audio": "../sounds/humans/fusilero/riflemanReady1.wav"
+                        },
+                        {
+                            "texto": "Por Ironforge",
+                            "audio": "../sounds/humans/fusilero/riflemanWarcry1.wav"
+                        },
+                        {
+                            "texto": "Chupate esa, cabrón",
+                            "audio": "../sounds/humans/fusilero/riflemanYesAttack3.wav"
+                        },
+                        {
+                            "texto": "Dispara a matar",
+                            "audio": "../sounds/humans/fusilero/riflemanYesAttack4.wav"
+                        },
+                        {
+                            "texto": "Es hora de irse",
+                            "audio": "../sounds/humans/fusilero/riflemanYes3.wav"
+                        },
+                        {
+                            "texto": "¿Tenéis un objetivo?",
+                            "audio": "../sounds/humans/fusilero/riflemanWhat2.wav"
+                        }
+                    ]
                 },
                 "capitan": {
                     "nombre": "Capitán",
                     "icono": "../img/unitIcon/BTNTheCaptain.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "Tenía que haberle hecho caso a mi padre y haberme metido a granjero",
+                            "audio": "../sounds/humans/capitan/captainPissed1.wav"
+                        },
+                        {
+                            "texto": "Me siento honrado",
+                            "audio": "../sounds/humans/capitan/captainYes1.wav"
+                        },
+                        {
+                            "texto": "Bestia estúpida",
+                            "audio": "../sounds/humans/capitan/captainYesAttack1.wav"
+                        },
+                        {
+                            "texto": "Paga mala, peligro constante",
+                            "audio": "../sounds/humans/capitan/captainPissed2.wav"
+                        },
+                        {
+                            "texto": "Al menos me codeo con la realeza",
+                            "audio": "../sounds/humans/capitan/captainPissed3.wav"
+                        },
+                        {
+                            "texto": "Por el rey Terenas",
+                            "audio": "../sounds/humans/capitan/captainWarcry1.wav"
+                        },
+                        {
+                            "texto": "¿En qué puedo serviros?",
+                            "audio": "../sounds/humans/capitan/captainWhat3.wav"
+                        },
+                        {
+                            "texto": "Por Lordaeron",
+                            "audio": "../sounds/humans/capitan/captainYes3.wav"
+                        },
+                        {
+                            "texto": "Lo haré lo mejor que pueda",
+                            "audio": "../sounds/humans/capitan/captainYes2.wav"
+                        },
+                        {
+                            "texto": "¿Qué deseáis?",
+                            "audio": "../sounds/humans/capitan/captainWhat2.wav"
+                        }
+                    ]
                 },
                 "muradin": {
                     "nombre": "Muradin Bronzebeard",
                     "icono": "../img/unitIcon/BTNHeroMountainKing.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "Tendría que haberlo sabido: la espada está maldita. Vámonos de aquí",
+                            "audio": "../sounds/humans/muradin/H09Muradin15.wav"
+                        },
+                        {
+                            "texto": "Eres bastante lento para ser un humano, ¿no crees?",
+                            "audio": "../sounds/humans/muradin/MuradinWhat3.wav"
+                        },
+                        {
+                            "texto": "Toma esto, bastardo",
+                            "audio": "../sounds/humans/muradin/MuradinYesAttack3.wav"
+                        },
+                        {
+                            "texto": "Por Kazh'modan",
+                            "audio": "../sounds/humans/muradin/MuradinYesAttack1.wav"
+                        },
+                        {
+                            "texto": "La hora de bricomanía",
+                            "audio": "../sounds/humans/muradin/MuradinYes4.wav"
+                        },
+                        {
+                            "texto": "Mi hermano mayor, Magni, es el rey de los enanos",
+                            "audio": "../sounds/humans/muradin/MuradinPissed1.wav"
+                        },
+                        {
+                            "texto": "Mi hermano pequeño, Brann, es un explorador famoso",
+                            "audio": "../sounds/humans/muradin/MuradinPissed2.wav"
+                        },
+                        {
+                            "texto": "Si no patease tantos culos, me sentiría como un horrible enano",
+                            "audio": "../sounds/humans/muradin/MuradinPissed3.wav"
+                        },
+                        {
+                            "texto": "Jugaré a tu juego, granuja",
+                            "audio": "../sounds/humans/muradin/MuradinPissed4.wav"
+                        },
+                        {
+                            "texto": "Seré el violador, por 500",
+                            "audio": "../sounds/humans/muradin/MuradinPissed5.wav"
+                        },
+                        {
+                            "texto": "Te seguiré de cerca, Trebek",
+                            "audio": "../sounds/humans/muradin/MuradinPissed6.wav"
+                        },
+                        {
+                            "texto": "Vamos, nenita",
+                            "audio": "../sounds/humans/muradin/MuradinPissed7.wav"
+                        },
+                        {
+                            "texto": "¿Quieres vencer a los muertos vivientes?...",
+                            "audio": "../sounds/humans/muradin/MuradinPissed8.wav"
+                        },
+                        {
+                            "texto": "Barba, sangre, bebida y truenos",
+                            "audio": "../sounds/humans/muradin/MuradinWarcry1.wav"
+                        },
+                        {
+                            "texto": "Por las barbas de bronce",
+                            "audio": "../sounds/humans/muradin/MuradinYesAttack2.wav"
+                        },
+                        {
+                            "texto": "Así es más parecido",
+                            "audio": "../sounds/humans/muradin/MuradinYes1.wav"
+                        },
+                        {
+                            "texto": "Estoy listo y a la espera",
+                            "audio": "../sounds/humans/muradin/MuradinWhat2.wav"
+                        },
+                        {
+                            "texto": "¿Qué está ocurriendo?",
+                            "audio": "../sounds/humans/muradin/MuradinWhat1.wav"
+                        },
+                        {
+                            "texto": "Hagámoslo",
+                            "audio": "../sounds/humans/muradin/MuradinYes3.wav"
+                        },
+                        {
+                            "texto": "Vamos a ello",
+                            "audio": "../sounds/humans/muradin/MuradinYes2.wav"
+                        }
+                    ]
                 },
                 "garithos": {
                     "nombre": "Othmar Garithos",
                     "icono": "../img/unitIcon/BTNGarithos.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "Hay que acabar con estos perros inhumanos",
+                            "audio": "../sounds/humans/garithos/garithosPissed1.wav"
+                        },
+                        {
+                            "texto": "Hay que purgar el reino de las razas inferiores",
+                            "audio": "../sounds/humans/garithos/garithosPissed2.wav"
+                        },
+                        {
+                            "texto": "Los únicos no-humanos que soporto son los no-humanos muertos",
+                            "audio": "../sounds/humans/garithos/garithosPissed3.wav"
+                        },
+                        {
+                            "texto": "Sí quieres algo bien hecho, haz que lo haga un humano",
+                            "audio": "../sounds/humans/garithos/garithosPissed4.wav"
+                        },
+                        {
+                            "texto": "No confíes jamás en un elfo",
+                            "audio": "../sounds/humans/garithos/garithosPissed5.wav"
+                        },
+                        {
+                            "texto": "La humanidad se alzará de nuevo",
+                            "audio": "../sounds/humans/garithos/garithosReady1.wav"
+                        },
+                        {
+                            "texto": "En memoria de Terenas",
+                            "audio": "../sounds/humans/garithos/garithosWarcry1.wav"
+                        },
+                        {
+                            "texto": "¿Y bien?, ¿A qué esperas?",
+                            "audio": "../sounds/humans/garithos/garithosWhat1.wav"
+                        },
+                        {
+                            "texto": "La humanidad está en peligro",
+                            "audio": "../sounds/humans/garithos/garithosWhat2.wav"
+                        },
+                        {
+                            "texto": "Odio trabajar con esta gente",
+                            "audio": "../sounds/humans/garithos/garithosWhat3.wav"
+                        },
+                        {
+                            "texto": "Los humanos hemos de permanecer unidos",
+                            "audio": "../sounds/humans/garithos/garithosWhat4.wav"
+                        },
+                        {
+                            "texto": "Ya era hora",
+                            "audio": "../sounds/humans/garithos/garithosYes1.wav"
+                        },
+                        {
+                            "texto": "Si si, estoy en ello",
+                            "audio": "../sounds/humans/garithos/garithosYes2.wav"
+                        },
+                        {
+                            "texto": "Bien",
+                            "audio": "../sounds/humans/garithos/garithosYes4.wav"
+                        },
+                        {
+                            "texto": "Ah por fin",
+                            "audio": "../sounds/humans/garithos/garithosYes5.wav"
+                        },
+                        {
+                            "texto": "Que la justicia haga su trabajo",
+                            "audio": "../sounds/humans/garithos/garithosYesAttack1.wav"
+                        },
+                        {
+                            "texto": "Muere escoria",
+                            "audio": "../sounds/humans/garithos/garithosYesAttack2.wav"
+                        },
+                        {
+                            "texto": "Bestia inhumana",
+                            "audio": "../sounds/humans/garithos/garithosYesAttack3.wav"
+                        }
+                    ]
                 },
                 "elfoSanguinarioTrabajador": {
                     "nombre": "Elfo Sanguinario Trabajador",
                     "icono": "../img/unitIcon/BTNBloodElfPeasant.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "Oye, que soy ingeniero, mi tiempo es muy valioso",
+                            "audio": "../sounds/humans/elfoSanguinarioTrabajador/bloodElfEngineerPissed1.wav"
+                        },
+                        {
+                            "texto": "¿Por qué no vas a molestar a otro con tus clicks?, que pesadez",
+                            "audio": "../sounds/humans/elfoSanguinarioTrabajador/bloodElfEngineerPissed2.wav"
+                        },
+                        {
+                            "texto": "¿Sí es tan urgente, por qué no lo haces tú?",
+                            "audio": "../sounds/humans/elfoSanguinarioTrabajador/bloodElfEngineerPissed3.wav"
+                        },
+                        {
+                            "texto": "Es muy fácil: coge el emulador hidráulico de inversión de fase y acóplalo al emisor transdimensional de partículas de fotón. ¡Tachán! una torre nueva",
+                            "audio": "../sounds/humans/elfoSanguinarioTrabajador/bloodElfEngineerPissed4.wav"
+                        },
+                        {
+                            "texto": "\"Lo levanto en un santiamén\" es una expresión oficial del Sindicato Unido de los Elfos Sanguinarios Ingenieros y no debe interpretarse como un cálculo aproximado del tiempo que realmente será necesario para completar el trabajo en ningún modo, manera o dimensión",
+                            "audio": "../sounds/humans/elfoSanguinarioTrabajador/bloodElfEngineerPissed5.wav"
+                        },
+                        {
+                            "texto": "Defensa desde la torre, es una idea estúpida, no funcionará",
+                            "audio": "../sounds/humans/elfoSanguinarioTrabajador/bloodElfEngineerPissed6.wav"
+                        },
+                        {
+                            "texto": "Estoy trabajando",
+                            "audio": "../sounds/humans/elfoSanguinarioTrabajador/bloodElfEngineerReady1.wav"
+                        },
+                        {
+                            "texto": "¿Qué demoleré?",
+                            "audio": "../sounds/humans/elfoSanguinarioTrabajador/bloodElfEngineerWarcry1.wav"
+                        },
+                        {
+                            "texto": "Estás interrumpiendo mis cálculos",
+                            "audio": "../sounds/humans/elfoSanguinarioTrabajador/bloodElfEngineerWhat1.wav"
+                        },
+                        {
+                            "texto": "Lo levanto en un santiamén",
+                            "audio": "../sounds/humans/elfoSanguinarioTrabajador/bloodElfEngineerWhat2.wav"
+                        },
+                        {
+                            "texto": "dos más tres veces doce, ¿qué quieres?",
+                            "audio": "../sounds/humans/elfoSanguinarioTrabajador/bloodElfEngineerWhat3.wav"
+                        },
+                        {
+                            "texto": "no no no no, así no, déjame a mí",
+                            "audio": "../sounds/humans/elfoSanguinarioTrabajador/bloodElfEngineerWhat4.wav"
+                        },
+                        {
+                            "texto": "Eso no está en el proyecto",
+                            "audio": "../sounds/humans/elfoSanguinarioTrabajador/bloodElfEngineerYes1.wav"
+                        },
+                        {
+                            "texto": "¿Cómo han podido aprobar eso?",
+                            "audio": "../sounds/humans/elfoSanguinarioTrabajador/bloodElfEngineerYes2.wav"
+                        },
+                        {
+                            "texto": "¿Qué quieres que haga qué?",
+                            "audio": "../sounds/humans/elfoSanguinarioTrabajador/bloodElfEngineerYes3.wav"
+                        },
+                        {
+                            "texto": "A un elfo se le habría ocurrido algo mejor",
+                            "audio": "../sounds/humans/elfoSanguinarioTrabajador/bloodElfEngineerYes4.wav"
+                        },
+                        {
+                            "texto": "Si si, ya estoy en ello",
+                            "audio": "../sounds/humans/elfoSanguinarioTrabajador/bloodElfEngineerYes5.wav"
+                        },
+                        {
+                            "texto": "Probabilidades de éxito: cero",
+                            "audio": "../sounds/humans/elfoSanguinarioTrabajador/bloodElfEngineerYesAttack1.wav"
+                        }
+                    ]
                 },
                 "jineteDeGrifos": {
                     "nombre": "Jinete De Grifos",
                     "icono": "../img/unitIcon/BTNGryphonRider.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "Me juzgas por mi tamaño, ¿verdad?",
+                            "audio": "../sounds/humans/jineteDeGrifos/gryphonRiderPissed1.wav"
+                        },
+                        {
+                            "texto": "No es el tamaño del martillo lo que cuenta, sino como lo usas",
+                            "audio": "../sounds/humans/jineteDeGrifos/gryphonRiderPissed2.wav"
+                        },
+                        {
+                            "texto": "Me han mandado a freír espárragos",
+                            "audio": "../sounds/humans/jineteDeGrifos/gryphonRiderPissed3.wav"
+                        },
+                        {
+                            "texto": "Ese pedazo de martillo",
+                            "audio": "../sounds/humans/jineteDeGrifos/gryphonRiderPissed4.wav"
+                        },
+                        {
+                            "texto": "La mitad de la bestia está extinguida y la otra mitad no tiene mucho futuro",
+                            "audio": "../sounds/humans/jineteDeGrifos/gryphonRiderPissed5.wav"
+                        },
+                        {
+                            "texto": "La hora de bricomanía",
+                            "audio": "../sounds/humans/jineteDeGrifos/gryphonRiderReady1.wav"
+                        },
+                        {
+                            "texto": "Por Khaz'modan",
+                            "audio": "../sounds/humans/jineteDeGrifos/gryphonRiderWarcry1.wav"
+                        },
+                        {
+                            "texto": "Yo soy tu enano",
+                            "audio": "../sounds/humans/jineteDeGrifos/gryphonRiderWhat3.wav"
+                        },
+                        {
+                            "texto": "Haré lo que tenga que hacer",
+                            "audio": "../sounds/humans/jineteDeGrifos/gryphonRiderWhat4.wav"
+                        },
+                        {
+                            "texto": "Tú eres el jefe",
+                            "audio": "../sounds/humans/jineteDeGrifos/gryphonRiderYes2.wav"
+                        },
+                        {
+                            "texto": "No problemo",
+                            "audio": "../sounds/humans/jineteDeGrifos/gryphonRiderYes3.wav"
+                        },
+                        {
+                            "texto": "Hasta el infinito",
+                            "audio": "../sounds/humans/jineteDeGrifos/gryphonRiderYes5.wav"
+                        },
+                        {
+                            "texto": "La muerte viene a buscarte",
+                            "audio": "../sounds/humans/jineteDeGrifos/gryphonRiderYesAttack1.wav"
+                        },
+                        {
+                            "texto": "Por la victoria",
+                            "audio": "../sounds/humans/jineteDeGrifos/gryphonRiderYesAttack2.wav"
+                        },
+                        {
+                            "texto": "Por la barba de Muradin",
+                            "audio": "../sounds/humans/jineteDeGrifos/gryphonRiderYesAttack3.wav"
+                        }
+                    ]
                 },
                 "deshacedorDeHechizos": {
                     "nombre": "Deshacedor De Hechizos",
                     "icono": "../img/unitIcon/BTNSpellBreaker.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "Soy un hombre mágico, tengo manos mágicas",
+                            "audio": "../sounds/humans/deshacedorDeHechizos/spellbreakerPissed1.wav"
+                        },
+                        {
+                            "texto": "No he robado ningún hechizo positivo, tengo los recibos de todo",
+                            "audio": "../sounds/humans/deshacedorDeHechizos/spellbreakerPissed2.wav"
+                        },
+                        {
+                            "texto": "Huelo magia en el aire o igual es una barbacoa",
+                            "audio": "../sounds/humans/deshacedorDeHechizos/spellbreakerPissed3.wav"
+                        },
+                        {
+                            "texto": "He robado tú tesoro",
+                            "audio": "../sounds/humans/deshacedorDeHechizos/spellbreakerPissed4.wav"
+                        },
+                        {
+                            "texto": "Sí, te ganas cinco años en chirona si mangas Estrella Fugaz, pero si te llevas un Curar ganas una estancia de diez días. Ahora bien, si robas un Fuego faérico te dejan irte; ni siquiera merece la pena el papeleo. Pero reencárnate, tío, eso te cambiará la vida",
+                            "audio": "../sounds/humans/deshacedorDeHechizos/spellbreakerPissed5.wav"
+                        },
+                        {
+                            "texto": "Huelo magia en el aire",
+                            "audio": "../sounds/humans/deshacedorDeHechizos/spellbreakerReady1.wav"
+                        },
+                        {
+                            "texto": "Endirina-dor nobleza",
+                            "audio": "../sounds/humans/deshacedorDeHechizos/spellbreakerWarcry1.wav"
+                        },
+                        {
+                            "texto": "Estoy sediento de magia",
+                            "audio": "../sounds/humans/deshacedorDeHechizos/spellbreakerWhat1.wav"
+                        },
+                        {
+                            "texto": "Date prisa, el tiempo es mana",
+                            "audio": "../sounds/humans/deshacedorDeHechizos/spellbreakerWhat2.wav"
+                        },
+                        {
+                            "texto": "Los elfos sanguinarios esperan",
+                            "audio": "../sounds/humans/deshacedorDeHechizos/spellbreakerWhat3.wav"
+                        },
+                        {
+                            "texto": "pa'lante",
+                            "audio": "../sounds/humans/deshacedorDeHechizos/spellbreakerWhat4.wav"
+                        },
+                        {
+                            "texto": "Esta chupa'o",
+                            "audio": "../sounds/humans/deshacedorDeHechizos/spellbreakerYes2.wav"
+                        },
+                        {
+                            "texto": "Mira y aprende",
+                            "audio": "../sounds/humans/deshacedorDeHechizos/spellbreakerYes3.wav"
+                        },
+                        {
+                            "texto": "Por Quel'thalas",
+                            "audio": "../sounds/humans/deshacedorDeHechizos/spellbreakerYesAttack1.wav"
+                        },
+                        {
+                            "texto": "Menuda se ha liado",
+                            "audio": "../sounds/humans/deshacedorDeHechizos/spellbreakerYesAttack2.wav"
+                        },
+                        {
+                            "texto": "Tu magia es mía",
+                            "audio": "../sounds/humans/deshacedorDeHechizos/spellbreakerYesAttack3.wav"
+                        }
+                    ]
                 },
                 "caballero": {
                     "nombre": "Caballero",
                     "icono": "../img/unitIcon/BTNKnight.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "Mi color favorito es azul. No, es amarillo, soy daltónico",
+                            "audio": "../sounds/humans/caballero/knightPissed1.wav"
+                        },
+                        {
+                            "texto": "¿acaso estás hablando conmigo?",
+                            "audio": "../sounds/humans/caballero/knightPissed3.wav"
+                        },
+                        {
+                            "texto": "Por los dioses, que plasta",
+                            "audio": "../sounds/humans/caballero/knightPissed4.wav"
+                        },
+                        {
+                            "texto": "Nunca digas nunca jamás",
+                            "audio": "../sounds/humans/caballero/knightPissed5.wav"
+                        },
+                        {
+                            "texto": "maldito casco, no consigo poner esta cosa",
+                            "audio": "../sounds/humans/caballero/knightPissed6.wav"
+                        },
+                        {
+                            "texto": "Espero tus ordenes",
+                            "audio": "../sounds/humans/caballero/knightReady1.wav"
+                        },
+                        {
+                            "texto": "Por el honor, por la libertad",
+                            "audio": "../sounds/humans/caballero/knightWarcry1.wav"
+                        },
+                        {
+                            "texto": "¿Señor?",
+                            "audio": "../sounds/humans/caballero/knightWhat1.wav"
+                        },
+                        {
+                            "texto": "¿Eminencia?",
+                            "audio": "../sounds/humans/caballero/knightWhat2.wav"
+                        },
+                        {
+                            "texto": "Ahora mismo",
+                            "audio": "../sounds/humans/caballero/knightYes1.wav"
+                        },
+                        {
+                            "texto": "Sin duda alguna",
+                            "audio": "../sounds/humans/caballero/knightYes3.wav"
+                        },
+                        {
+                            "texto": "Lo juro",
+                            "audio": "../sounds/humans/caballero/knightYes4.wav"
+                        },
+                        {
+                            "texto": "Por el rey",
+                            "audio": "../sounds/humans/caballero/knightYesAttack1.wav"
+                        },
+                        {
+                            "texto": "Voy a por ti",
+                            "audio": "../sounds/humans/caballero/knightYesAttack2.wav"
+                        },
+                        {
+                            "texto": "Hasta la muerte",
+                            "audio": "../sounds/humans/caballero/knightYesAttack3.wav"
+                        }
+                    ]
                 },
                 "autogiro": {
                     "nombre": "Autogiro",
                     "icono": "../img/unitIcon/BTNFlyingMachine.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "Han aparecido por la retaguardia",
+                            "audio": "../sounds/humans/autogiro/gyrocopterDeath1.wav"
+                        },
+                        {
+                            "texto": "Vaya se me ha caído algo",
+                            "audio": "../sounds/humans/autogiro/gyrocopterPissed1.wav"
+                        },
+                        {
+                            "texto": "Ni se te ocurra moverte",
+                            "audio": "../sounds/humans/autogiro/gyrocopterPissed2.wav"
+                        },
+                        {
+                            "texto": "Prefiero volar",
+                            "audio": "../sounds/humans/autogiro/gyrocopterPissed3.wav"
+                        },
+                        {
+                            "texto": "Puedes ser mis alas cuando quieras",
+                            "audio": "../sounds/humans/autogiro/gyrocopterPissed4.wav"
+                        },
+                        {
+                            "texto": "Piloto a bombardero, aquí bombardero, adelante piloto",
+                            "audio": "../sounds/humans/autogiro/gyrocopterPissed5.wav"
+                        },
+                        {
+                            "texto": "Y ahora hare una demostración del efecto Doppler: Doppler",
+                            "audio": "../sounds/humans/autogiro/gyrocopterPissed6.wav"
+                        },
+                        {
+                            "texto": "Hay algo en el ala",
+                            "audio": "../sounds/humans/autogiro/gyrocopterPissed7.wav"
+                        },
+                        {
+                            "texto": "Yo soy de otra dimensión, ¿lo coges?, dimensión, tamaño",
+                            "audio": "../sounds/humans/autogiro/gyrocopterPissed8.wav"
+                        },
+                        {
+                            "texto": "Hemos despegado",
+                            "audio": "../sounds/humans/autogiro/gyrocopterReady1.wav"
+                        },
+                        {
+                            "texto": "Hacía el azul infinito",
+                            "audio": "../sounds/humans/autogiro/gyrocopterWarcry1.wav"
+                        },
+                        {
+                            "texto": "¿Cómo lo llevas?",
+                            "audio": "../sounds/humans/autogiro/gyrocopterWhat1.wav"
+                        },
+                        {
+                            "texto": "¿Cuál es el plan de vuelo?",
+                            "audio": "../sounds/humans/autogiro/gyrocopterWhat2.wav"
+                        },
+                        {
+                            "texto": "Dabuten",
+                            "audio": "../sounds/humans/autogiro/gyrocopterWhat4.wav"
+                        },
+                        {
+                            "texto": "Oído cocina",
+                            "audio": "../sounds/humans/autogiro/gyrocopterYes1.wav"
+                        },
+                        {
+                            "texto": "Nos acercamos a la barrera del sonido",
+                            "audio": "../sounds/humans/autogiro/gyrocopterYes3.wav"
+                        },
+                        {
+                            "texto": "¿Que?, ¿Por aquí?",
+                            "audio": "../sounds/humans/autogiro/gyrocopterYes4.wav"
+                        },
+                        {
+                            "texto": "Jamás me oirán acercarme",
+                            "audio": "../sounds/humans/autogiro/gyrocopterYes5.wav"
+                        },
+                        {
+                            "texto": "Esta bomba es para ti",
+                            "audio": "../sounds/humans/autogiro/gyrocopterYesAttack1.wav"
+                        },
+                        {
+                            "texto": "Tengo tono",
+                            "audio": "../sounds/humans/autogiro/gyrocopterYesAttack2.wav"
+                        }
+                    ]
                 },
                 "sacerdote": {
                     "nombre": "Sacerdote",
                     "icono": "../img/unitIcon/BTNPriest.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "Escalpelo, gasas, varita mágica",
+                            "audio": "../sounds/humans/sacerdote/priestPissed1.wav"
+                        },
+                        {
+                            "texto": "Hay paz y serenidad en la luz",
+                            "audio": "../sounds/humans/sacerdote/priestPissed2.wav"
+                        },
+                        {
+                            "texto": "A la luz niños, tenéis que dirigiros a la luz",
+                            "audio": "../sounds/humans/sacerdote/priestPissed4.wav"
+                        },
+                        {
+                            "texto": "Me ha elegido esa mano grande de metal de ahí arriba",
+                            "audio": "../sounds/humans/sacerdote/priestPissed5.wav"
+                        },
+                        {
+                            "texto": "Puede traer efectos secundarios como sequedad de la boca, náuseas, vómitos, retención de líquidos, prurito rectal doloroso, alucinaciones, demencia, psicosis, coma, muerte y halitosis. La magia no es para todos. Consulte con su médico o farmacéutico antes de su utilización",
+                            "audio": "../sounds/humans/sacerdote/priestPissed6.wav"
+                        },
+                        {
+                            "texto": "He venido a limpiar esta tierra",
+                            "audio": "../sounds/humans/sacerdote/priestReady1.wav"
+                        },
+                        {
+                            "texto": "¿Qué te preocupa?",
+                            "audio": "../sounds/humans/sacerdote/priestWhat1.wav"
+                        },
+                        {
+                            "texto": "¿Sí, amigo mío?",
+                            "audio": "../sounds/humans/sacerdote/priestWhat2.wav"
+                        },
+                        {
+                            "texto": "¿Se necesita mi ayuda?",
+                            "audio": "../sounds/humans/sacerdote/priestWhat3.wav"
+                        },
+                        {
+                            "texto": "¿Hay alguien herido?",
+                            "audio": "../sounds/humans/sacerdote/priestWhat4.wav"
+                        },
+                        {
+                            "texto": "Soy tu siervo",
+                            "audio": "../sounds/humans/sacerdote/priestYes1.wav"
+                        },
+                        {
+                            "texto": "Como desees",
+                            "audio": "../sounds/humans/sacerdote/priestYes3.wav"
+                        },
+                        {
+                            "texto": "Fuera",
+                            "audio": "../sounds/humans/sacerdote/priestYesAttack1.wav"
+                        }
+                    ]
                 },
                 "hechicera": {
                     "nombre": "Hechicera",
                     "icono": "../img/unitIcon/BTNSorceress.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "No pares, haz click, haz click",
+                            "audio": "../sounds/humans/hechicera/sorceressPissed1.wav"
+                        },
+                        {
+                            "texto": "Quizá deberías hacerte con una guía de estrategias",
+                            "audio": "../sounds/humans/hechicera/sorceressPissed2.wav"
+                        },
+                        {
+                            "texto": "Venga ya, no recuerdo haberte lanzado ningún conjuro de lentitud",
+                            "audio": "../sounds/humans/hechicera/sorceressPissed3.wav"
+                        },
+                        {
+                            "texto": "¿Tú no sales mucho, verdad?",
+                            "audio": "../sounds/humans/hechicera/sorceressPissed4.wav"
+                        },
+                        {
+                            "texto": "A ver si un día chateamos en Battle.net",
+                            "audio": "../sounds/humans/hechicera/sorceressPissed5.wav"
+                        },
+                        {
+                            "texto": "El conjuro del final del mundo es ctrl+alt+supr",
+                            "audio": "../sounds/humans/hechicera/sorceressPissed6.wav"
+                        },
+                        {
+                            "texto": "Las corrientes de magia están hoy de lo más volubles",
+                            "audio": "../sounds/humans/hechicera/sorceressReady1.wav"
+                        },
+                        {
+                            "texto": "Por la Alianza",
+                            "audio": "../sounds/humans/hechicera/sorceressWarcry1.wav"
+                        },
+                        {
+                            "texto": "¿Necesitas ayuda, humano?",
+                            "audio": "../sounds/humans/hechicera/sorceressWhat1.wav"
+                        },
+                        {
+                            "texto": "Esta debería ser la buena",
+                            "audio": "../sounds/humans/hechicera/sorceressWhat2.wav"
+                        },
+                        {
+                            "texto": "Ayúdame a ayudarte",
+                            "audio": "../sounds/humans/hechicera/sorceressWhat3.wav"
+                        },
+                        {
+                            "texto": "Campeón, ¿Qué te sirvo?",
+                            "audio": "../sounds/humans/hechicera/sorceressWhat4.wav"
+                        },
+                        {
+                            "texto": "A por ellos, perrito",
+                            "audio": "../sounds/humans/hechicera/sorceressWhat5.wav"
+                        },
+                        {
+                            "texto": "Si te empeñas",
+                            "audio": "../sounds/humans/hechicera/sorceressYes1.wav"
+                        },
+                        {
+                            "texto": "Buena idea",
+                            "audio": "../sounds/humans/hechicera/sorceressYes2.wav"
+                        },
+                        {
+                            "texto": "Ya era hora",
+                            "audio": "../sounds/humans/hechicera/sorceressYes3.wav"
+                        },
+                        {
+                            "texto": "Una vez más, les toca a los elfos",
+                            "audio": "../sounds/humans/hechicera/sorceressYes4.wav"
+                        },
+                        {
+                            "texto": "Tus deseos son órdenes para mí",
+                            "audio": "../sounds/humans/hechicera/sorceressYesAttack1.wav"
+                        },
+                        {
+                            "texto": "La victoria será nuestra",
+                            "audio": "../sounds/humans/hechicera/sorceressYesAttack2.wav"
+                        },
+                        {
+                            "texto": "Ahora mismo",
+                            "audio": "../sounds/humans/hechicera/sorceressYesAttack3.wav"
+                        }
+                    ]
                 },
                 "jineteDeDragonHawk": {
                     "nombre": "Jinete De DragonHawk",
                     "icono": "../img/unitIcon/BTNDragonHawk.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "Permiso para acercarme a la torre",
+                            "audio": "../sounds/humans/jineteDeDragonHawk/dragonhawkPissed1.wav"
+                        },
+                        {
+                            "texto": "Piso a fondo el freno y saldrá volando",
+                            "audio": "../sounds/humans/jineteDeDragonHawk/dragonhawkPissed2.wav"
+                        },
+                        {
+                            "texto": "Dile a Blizzard que sería un doble estupendo",
+                            "audio": "../sounds/humans/jineteDeDragonHawk/dragonhawkPissed3.wav"
+                        },
+                        {
+                            "texto": "Exacto, tío. soy peligroso",
+                            "audio": "../sounds/humans/jineteDeDragonHawk/dragonhawkPissed4.wav"
+                        },
+                        {
+                            "texto": "¿Y si me quitas ese cursor de mierda de encima?",
+                            "audio": "../sounds/humans/jineteDeDragonHawk/dragonhawkPissed5.wav"
+                        },
+                        {
+                            "texto": "En estos momentos volamos a la cómoda altitud de 4.500 metros",
+                            "audio": "../sounds/humans/jineteDeDragonHawk/dragonhawkPissed6.wav"
+                        },
+                        {
+                            "texto": "¿Qué hace aquí arriba una cabra de montaña?",
+                            "audio": "../sounds/humans/jineteDeDragonHawk/dragonhawkPissed7.wav"
+                        },
+                        {
+                            "texto": "Suéltalo, suéltalo",
+                            "audio": "../sounds/humans/jineteDeDragonHawk/dragonhawkPissed8.wav"
+                        },
+                        {
+                            "texto": "Gloria a los elfos sanguinarios",
+                            "audio": "../sounds/humans/jineteDeDragonHawk/dragonhawkReady1.wav"
+                        },
+                        {
+                            "texto": "Mi furia se ha desatado",
+                            "audio": "../sounds/humans/jineteDeDragonHawk/dragonhawkWarcry1.wav"
+                        },
+                        {
+                            "texto": "Date prisa humano",
+                            "audio": "../sounds/humans/jineteDeDragonHawk/dragonhawkWhat3.wav"
+                        },
+                        {
+                            "texto": "Mis poderes están listos",
+                            "audio": "../sounds/humans/jineteDeDragonHawk/dragonhawkWhat4.wav"
+                        },
+                        {
+                            "texto": "¿A dónde se vuela?",
+                            "audio": "../sounds/humans/jineteDeDragonHawk/dragonhawkWhat5.wav"
+                        },
+                        {
+                            "texto": "El cielo es mío",
+                            "audio": "../sounds/humans/jineteDeDragonHawk/dragonhawkYes2.wav"
+                        },
+                        {
+                            "texto": "Vientos, guiadme",
+                            "audio": "../sounds/humans/jineteDeDragonHawk/dragonhawkYes3.wav"
+                        },
+                        {
+                            "texto": "Despejad los cielos",
+                            "audio": "../sounds/humans/jineteDeDragonHawk/dragonhawkYes4.wav"
+                        },
+                        {
+                            "texto": "Atacad",
+                            "audio": "../sounds/humans/jineteDeDragonHawk/dragonhawkYesAttack1.wav"
+                        },
+                        {
+                            "texto": "Ahógate con esto",
+                            "audio": "../sounds/humans/jineteDeDragonHawk/dragonhawkYesAttack2.wav"
+                        },
+                        {
+                            "texto": "Acepta el dolor",
+                            "audio": "../sounds/humans/jineteDeDragonHawk/dragonhawkYesAttack3.wav"
+                        },
+                        {
+                            "texto": "Que se quemen todos",
+                            "audio": "../sounds/humans/jineteDeDragonHawk/dragonhawkYesAttack4.wav"
+                        },
+                        {
+                            "texto": "Ni hablar de rendirse",
+                            "audio": "../sounds/humans/jineteDeDragonHawk/dragonhawkYesAttack5.wav"
+                        }
+                    ]
                 },
                 "reyDeLaMontaña": {
                     "nombre": "Rey De La Montaña",
                     "icono": "../img/unitIcon/BTNHeroMountainKing.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "¿Podrías conseguirme una bonificación por mis habilidades de bebedor?",
+                            "audio": "../sounds/humans/reyDeLaMontaña/heroMountainKingPissed1.wav"
+                        },
+                        {
+                            "texto": "¿Hay alguna churrería por aquí?",
+                            "audio": "../sounds/humans/reyDeLaMontaña/heroMountainKingPissed2.wav"
+                        },
+                        {
+                            "texto": "Ya va siendo hora de tomar unos vinitos",
+                            "audio": "../sounds/humans/reyDeLaMontaña/heroMountainKingPissed3.wav"
+                        },
+                        {
+                            "texto": "¿A qué demonios estás jugando?",
+                            "audio": "../sounds/humans/reyDeLaMontaña/heroMountainKingPissed4.wav"
+                        },
+                        {
+                            "texto": "Nada motiva más que pelear con una buena resaca",
+                            "audio": "../sounds/humans/reyDeLaMontaña/heroMountainKingPissed5.wav"
+                        },
+                        {
+                            "texto": "¿Dónde está el bar?",
+                            "audio": "../sounds/humans/reyDeLaMontaña/heroMountainKingPissed6.wav"
+                        },
+                        {
+                            "texto": "Vamos a pillar una cogorza",
+                            "audio": "../sounds/humans/reyDeLaMontaña/heroMountainKingPissed7.wav"
+                        },
+                        {
+                            "texto": "Muy bien, ¿quién quiere?",
+                            "audio": "../sounds/humans/reyDeLaMontaña/heroMountainKingReady1.wav"
+                        },
+                        {
+                            "texto": "Por Khaz'modan",
+                            "audio": "../sounds/humans/reyDeLaMontaña/heroMountainKingWarcry1.wav"
+                        },
+                        {
+                            "texto": "¿Eh?",
+                            "audio": "../sounds/humans/reyDeLaMontaña/heroMountainKingWhat1.wav"
+                        },
+                        {
+                            "texto": "Espera a verme en acción",
+                            "audio": "../sounds/humans/reyDeLaMontaña/heroMountainKingWhat2.wav"
+                        },
+                        {
+                            "texto": "Dame algo que hacer",
+                            "audio": "../sounds/humans/reyDeLaMontaña/heroMountainKingWhat3.wav"
+                        },
+                        {
+                            "texto": "Brillante",
+                            "audio": "../sounds/humans/reyDeLaMontaña/heroMountainKingYes1.wav"
+                        },
+                        {
+                            "texto": "Allá voy",
+                            "audio": "../sounds/humans/reyDeLaMontaña/heroMountainKingYes2.wav"
+                        },
+                        {
+                            "texto": "Venga",
+                            "audio": "../sounds/humans/reyDeLaMontaña/heroMountainKingYes3.wav"
+                        },
+                        {
+                            "texto": "Fuera de mi camino",
+                            "audio": "../sounds/humans/reyDeLaMontaña/heroMountainKingYes4.wav"
+                        },
+                        {
+                            "texto": "A las armas",
+                            "audio": "../sounds/humans/reyDeLaMontaña/heroMountainKingYesAttack1.wav"
+                        },
+                        {
+                            "texto": "La muerte viene a por ti",
+                            "audio": "../sounds/humans/reyDeLaMontaña/heroMountainKingYesAttack2.wav"
+                        },
+                        {
+                            "texto": "Les voy a machacar",
+                            "audio": "../sounds/humans/reyDeLaMontaña/heroMountainKingYesAttack3.wav"
+                        },
+                        {
+                            "texto": "Mira esto",
+                            "audio": "../sounds/humans/reyDeLaMontaña/heroMountainKingYesAttack4.wav"
+                        }
+                    ]
                 },
                 "paladin": {
                     "nombre": "Paladín",
                     "icono": "../img/unitIcon/BTNHeroPaladin.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "La hora de bricomanía",
+                            "audio": "../sounds/humans/paladin/heroPaladinPissed1.wav"
+                        },
+                        {
+                            "texto": "Sí pudiera ser tu héroe",
+                            "audio": "../sounds/humans/paladin/heroPaladinPissed2.wav"
+                        },
+                        {
+                            "texto": "No me toques, soy puro",
+                            "audio": "../sounds/humans/paladin/heroPaladinPissed3.wav"
+                        },
+                        {
+                            "texto": "¿No?, ¿es su última respuesta?",
+                            "audio": "../sounds/humans/paladin/heroPaladinPissed4.wav"
+                        },
+                        {
+                            "texto": "Casi me ahogo",
+                            "audio": "../sounds/humans/paladin/heroPaladinPissed5.wav"
+                        },
+                        {
+                            "texto": "¿Eso es una espada? Avaricia. ¿Eso es un caballo? Pereza. ¿Eso es un casco? Vanidad",
+                            "audio": "../sounds/humans/paladin/heroPaladinPissed6.wav"
+                        },
+                        {
+                            "texto": "Vivo para servir a todos los creyentes",
+                            "audio": "../sounds/humans/paladin/heroPaladinReady1.wav"
+                        },
+                        {
+                            "texto": "En el nombre de Lightbringer, voy a por ti",
+                            "audio": "../sounds/humans/paladin/heroPaladinWarcry1.wav"
+                        },
+                        {
+                            "texto": "¿Qué querrías de mí?",
+                            "audio": "../sounds/humans/paladin/heroPaladinWhat1.wav"
+                        },
+                        {
+                            "texto": "No tengo miedo",
+                            "audio": "../sounds/humans/paladin/heroPaladinWhat2.wav"
+                        },
+                        {
+                            "texto": "Deja que me enfrente al peligro",
+                            "audio": "../sounds/humans/paladin/heroPaladinWhat3.wav"
+                        },
+                        {
+                            "texto": "Cuando desees",
+                            "audio": "../sounds/humans/paladin/heroPaladinWhat4.wav"
+                        },
+                        {
+                            "texto": "Por honor",
+                            "audio": "../sounds/humans/paladin/heroPaladinYes2.wav"
+                        },
+                        {
+                            "texto": "Por mi pueblo",
+                            "audio": "../sounds/humans/paladin/heroPaladinYes3.wav"
+                        },
+                        {
+                            "texto": "Así se hará",
+                            "audio": "../sounds/humans/paladin/heroPaladinYes4.wav"
+                        },
+                        {
+                            "texto": "Se hará justicia",
+                            "audio": "../sounds/humans/paladin/heroPaladinYesAttack1.wav"
+                        },
+                        {
+                            "texto": "En defensa de tu nombre",
+                            "audio": "../sounds/humans/paladin/heroPaladinYesAttack2.wav"
+                        },
+                        {
+                            "texto": "Muerte a los infieles",
+                            "audio": "../sounds/humans/paladin/heroPaladinYesAttack3.wav"
+                        }
+                    ]
                 },
                 "archimago": {
                     "nombre": "Archimago",
                     "icono": "../img/unitIcon/BTNHeroArchMage.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "¿No tienes una estrategia?",
+                            "audio": "../sounds/humans/archimago/heroArchmagePissed1.wav"
+                        },
+                        {
+                            "texto": "Tanta cháchara empieza a aburrirme",
+                            "audio": "../sounds/humans/archimago/heroArchmagePissed2.wav"
+                        },
+                        {
+                            "texto": "Vamos a llevarnos bien porque si no va a haber hondonadas de ostias aquí, ¿eh?",
+                            "audio": "../sounds/humans/archimago/heroArchmagePissed3.wav"
+                        },
+                        {
+                            "texto": "No desperdicio mi magia en cualquier tontería",
+                            "audio": "../sounds/humans/archimago/heroArchmagePissed4.wav"
+                        },
+                        {
+                            "texto": "Espero que merezca la pena",
+                            "audio": "../sounds/humans/archimago/heroArchmageReady1.wav"
+                        },
+                        {
+                            "texto": "Por la gloria",
+                            "audio": "../sounds/humans/archimago/heroArchmageWarcry1.wav"
+                        },
+                        {
+                            "texto": "¿Necesitas mi ayuda?",
+                            "audio": "../sounds/humans/archimago/heroArchmageWhat1.wav"
+                        },
+                        {
+                            "texto": "¿Y ahora qué pasa?",
+                            "audio": "../sounds/humans/archimago/heroArchmageWhat2.wav"
+                        },
+                        {
+                            "texto": "Al tajo",
+                            "audio": "../sounds/humans/archimago/heroArchmageWhat3.wav"
+                        },
+                        {
+                            "texto": "¿Y bien?",
+                            "audio": "../sounds/humans/archimago/heroArchmageWhat4.wav"
+                        },
+                        {
+                            "texto": "Casi no puedo esperar",
+                            "audio": "../sounds/humans/archimago/heroArchmageYes1.wav"
+                        },
+                        {
+                            "texto": "Lo que sea",
+                            "audio": "../sounds/humans/archimago/heroArchmageYes3.wav"
+                        },
+                        {
+                            "texto": "A la batalla",
+                            "audio": "../sounds/humans/archimago/heroArchmageYesAttack1.wav"
+                        },
+                        {
+                            "texto": "Por la gloria",
+                            "audio": "../sounds/humans/archimago/heroArchmageYesAttack2.wav"
+                        },
+                        {
+                            "texto": "Infury frostaris sedaa",
+                            "audio": "../sounds/humans/archimago/heroArchmageYesAttack3.wav"
+                        }
+                    ]
                 },
                 "magoSanguinario": {
                     "nombre": "Mago Sanguinario",
                     "icono": "../img/unitIcon/BTNHeroBloodElfPrince.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "La sangre de la nobleza es mi derecho de nacimiento",
+                            "audio": "../sounds/humans/magoSanguinario/bloodElfMagePissed1.wav"
+                        },
+                        {
+                            "texto": "Los fantasmas de Quel'thalas claman venganza",
+                            "audio": "../sounds/humans/magoSanguinario/bloodElfMagePissed2.wav"
+                        },
+                        {
+                            "texto": "Tu insolencia me molesta",
+                            "audio": "../sounds/humans/magoSanguinario/bloodElfMagePissed3.wav"
+                        },
+                        {
+                            "texto": "Sí no controlas tu ira, tu ira te controlará a ti, si no lo sé yo",
+                            "audio": "../sounds/humans/magoSanguinario/bloodElfMagePissed4.wav"
+                        },
+                        {
+                            "texto": "-Hola, me llamo Roy, y soy adicto a la magia -Hola Roy",
+                            "audio": "../sounds/humans/magoSanguinario/bloodElfMagePissed5.wav"
+                        },
+                        {
+                            "texto": "Mi sangre clama la venganza de la sangre de mi pueblo",
+                            "audio": "../sounds/humans/magoSanguinario/bloodElfMagePissed6.wav"
+                        },
+                        {
+                            "texto": "Ardo en deseos de venganza",
+                            "audio": "../sounds/humans/magoSanguinario/bloodElfMageReady1.wav"
+                        },
+                        {
+                            "texto": "Por la sangre de la nobleza",
+                            "audio": "../sounds/humans/magoSanguinario/bloodElfMageWarcry1.wav"
+                        },
+                        {
+                            "texto": "¿Veis algo?",
+                            "audio": "../sounds/humans/magoSanguinario/bloodElfMageWhat1.wav"
+                        },
+                        {
+                            "texto": "Ishera-do",
+                            "audio": "../sounds/humans/magoSanguinario/bloodElfMageWhat2.wav"
+                        },
+                        {
+                            "texto": "El mal se acerca",
+                            "audio": "../sounds/humans/magoSanguinario/bloodElfMageWhat3.wav"
+                        },
+                        {
+                            "texto": "Estoy aquí, mortal",
+                            "audio": "../sounds/humans/magoSanguinario/bloodElfMageWhat4.wav"
+                        },
+                        {
+                            "texto": "Tanta cháchara me aburre",
+                            "audio": "../sounds/humans/magoSanguinario/bloodElfMageWhat5.wav"
+                        },
+                        {
+                            "texto": "Andu fallah",
+                            "audio": "../sounds/humans/magoSanguinario/bloodElfMageYes1.wav"
+                        },
+                        {
+                            "texto": "Por mi pueblo",
+                            "audio": "../sounds/humans/magoSanguinario/bloodElfMageYes2.wav"
+                        },
+                        {
+                            "texto": "Aseph-ah-balla nah",
+                            "audio": "../sounds/humans/magoSanguinario/bloodElfMageYes3.wav"
+                        },
+                        {
+                            "texto": "Bah, juegos de niños",
+                            "audio": "../sounds/humans/magoSanguinario/bloodElfMageYes5.wav"
+                        },
+                        {
+                            "texto": "Los incineraré",
+                            "audio": "../sounds/humans/magoSanguinario/bloodElfMageYesAttack1.wav"
+                        },
+                        {
+                            "texto": "Por Quel'thalas",
+                            "audio": "../sounds/humans/magoSanguinario/bloodElfMageYesAttack2.wav"
+                        },
+                        {
+                            "texto": "Se quemarán",
+                            "audio": "../sounds/humans/magoSanguinario/bloodElfMageYesAttack3.wav"
+                        }
+                    ]
                 },
-                "Uther": {
-                    "nombre": "Uther The Lightbringer",
+                "uther": {
+                    "nombre": "Uther el Iluminado",
                     "icono": "../img/unitIcon/BTNHeroPaladin.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "Soy demasiado viejo para esto",
+                            "audio": "../sounds/humans/uther/utherpissed1.wav"
+                        },
+                        {
+                            "texto": "Como si los orcos no fueran lo bastante",
+                            "audio": "../sounds/humans/uther/utherpissed2.wav"
+                        },
+                        {
+                            "texto": "Mi aureola está llena de polvo",
+                            "audio": "../sounds/humans/uther/utherpissed3.wav"
+                        },
+                        {
+                            "texto": "Mi iglesia es el campo de batalla",
+                            "audio": "../sounds/humans/uther/utherpissed4.wav"
+                        },
+                        {
+                            "texto": "Por el rey Terenas",
+                            "audio": "../sounds/humans/uther/utherwarcry1.wav"
+                        },
+                        {
+                            "texto": "Estoy aquí",
+                            "audio": "../sounds/humans/uther/utherwhat1.wav"
+                        },
+                        {
+                            "texto": "No tengas miedo",
+                            "audio": "../sounds/humans/uther/utherwhat2.wav"
+                        },
+                        {
+                            "texto": "La luz está con nosotros",
+                            "audio": "../sounds/humans/uther/utherwhat3.wav"
+                        },
+                        {
+                            "texto": "No fallaremos",
+                            "audio": "../sounds/humans/uther/utherwhat4.wav"
+                        },
+                        {
+                            "texto": "Muy inteligente",
+                            "audio": "../sounds/humans/uther/utheryes2.wav"
+                        },
+                        {
+                            "texto": "Por la luz",
+                            "audio": "../sounds/humans/uther/utheryes3.wav"
+                        },
+                        {
+                            "texto": "Por mi honor",
+                            "audio": "../sounds/humans/uther/utheryes4.wav"
+                        },
+                        {
+                            "texto": "Por Lordaeron",
+                            "audio": "../sounds/humans/uther/utheryesattack1.wav"
+                        },
+                        {
+                            "texto": "Por la Mano de plata",
+                            "audio": "../sounds/humans/uther/utheryesattack2.wav"
+                        },
+                        {
+                            "texto": "Que la luz te maldiga",
+                            "audio": "../sounds/humans/uther/utheryesattack3.wav"
+                        }
+                    ]
                 },
                 "jaina": {
                     "nombre": "Jaina Proudmoore",
                     "icono": "../img/unitIcon/BTNJaina.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "No soy una guerrera",
+                            "audio": "../sounds/humans/jaina/jainaPissed1.wav"
+                        },
+                        {
+                            "texto": "Lo único que siempre quise fue estudiar",
+                            "audio": "../sounds/humans/jaina/jainaPissed2.wav"
+                        },
+                        {
+                            "texto": "Las corrientes de magia están agitadas",
+                            "audio": "../sounds/humans/jaina/jainaPissed3.wav"
+                        },
+                        {
+                            "texto": "Espero que mi padre este bien",
+                            "audio": "../sounds/humans/jaina/jainaPissed4.wav"
+                        },
+                        {
+                            "texto": "Las cosas empiezan a ponerse un poco raras",
+                            "audio": "../sounds/humans/jaina/jainaPissed5.wav"
+                        },
+                        {
+                            "texto": "Por Dalaran",
+                            "audio": "../sounds/humans/jaina/jainaWarcry1.wav"
+                        },
+                        {
+                            "texto": "Puedo ser de ayuda",
+                            "audio": "../sounds/humans/jaina/jainaWhat1.wav"
+                        },
+                        {
+                            "texto": "Es curioso",
+                            "audio": "../sounds/humans/jaina/jainaWhat2.wav"
+                        },
+                        {
+                            "texto": "Shh, por aquí intentamos pensar",
+                            "audio": "../sounds/humans/jaina/jainaWhat3.wav"
+                        },
+                        {
+                            "texto": "¿Cuál es el plan?",
+                            "audio": "../sounds/humans/jaina/jainaWhat4.wav"
+                        },
+                        {
+                            "texto": "Suena bien",
+                            "audio": "../sounds/humans/jaina/jainaYes1.wav"
+                        },
+                        {
+                            "texto": "Lo comprobaré",
+                            "audio": "../sounds/humans/jaina/jainaYes2.wav"
+                        },
+                        {
+                            "texto": "Suena interesante",
+                            "audio": "../sounds/humans/jaina/jainaYes3.wav"
+                        },
+                        {
+                            "texto": "Yo me encargaré de eso",
+                            "audio": "../sounds/humans/jaina/jainaYes4.wav"
+                        },
+                        {
+                            "texto": "Odio recurrir a la violencia",
+                            "audio": "../sounds/humans/jaina/jainaYesAttack1.wav"
+                        },
+                        {
+                            "texto": "Tú te lo has buscado",
+                            "audio": "../sounds/humans/jaina/jainaYesAttack2.wav"
+                        },
+                        {
+                            "texto": "Lo siento, Arthas. no quiero presenciar lo que vas a hacer",
+                            "audio": "../sounds/humans/jaina/h06jaina17.mp3"
+                        },
+                        {
+                            "texto": "Como siempre, la generosidad de los elfos es bienvenida",
+                            "audio": "../sounds/humans/jaina/h03jaina22.mp3"
+                        }
+                    ]
                 },
                 "Sylvanas": {
                     "nombre": "Sylvanas Windrunner",
                     "icono": "../img/unitIcon/BTNSylvanusWindRunner.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "Soy la jefa de los guardabosques de estas tierras",
+                            "audio": "../sounds/humans/sylvanas/sylvanaspissed1.wav"
+                        },
+                        {
+                            "texto": "Puedo acertarle a un pájaro en el ojo en pleno vuelo",
+                            "audio": "../sounds/humans/sylvanas/sylvanaspissed2.wav"
+                        },
+                        {
+                            "texto": "Nadie puede amenazar las tierras elfas",
+                            "audio": "../sounds/humans/sylvanas/sylvanaspissed3.wav"
+                        },
+                        {
+                            "texto": "Te arrepentirás de haber entrado en mis bosques",
+                            "audio": "../sounds/humans/sylvanas/sylvanaspissed4.wav"
+                        },
+                        {
+                            "texto": "Ven a probar la ira de los elfos",
+                            "audio": "../sounds/humans/sylvanas/sylvanaspissed5.wav"
+                        },
+                        {
+                            "texto": "Por Quel'thalas",
+                            "audio": "../sounds/humans/sylvanas/sylvanaswarcry1.wav"
+                        },
+                        {
+                            "texto": "No tengo tiempo para juegos",
+                            "audio": "../sounds/humans/sylvanas/sylvanaswhat1.wav"
+                        },
+                        {
+                            "texto": "Tengo una tierra que defender",
+                            "audio": "../sounds/humans/sylvanas/sylvanaswhat2.wav"
+                        },
+                        {
+                            "texto": "Los elfos no somos presa fácil",
+                            "audio": "../sounds/humans/sylvanas/sylvanaswhat3.wav"
+                        },
+                        {
+                            "texto": "¿Osáis amenazarme?",
+                            "audio": "../sounds/humans/sylvanas/sylvanaswhat4.wav"
+                        }
+                    ]
                 },
                 "dragonHawk": {
                     "nombre": "DragonHawk",
                     "icono": "../img/unitIcon/BTNDragonHawk.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "Llevare mi pájaro a la victoria",
+                            "audio": "../sounds/humans/dragonHawk/windSerpentPissed1.wav"
+                        },
+                        {
+                            "texto": "Mi lanza se ha puesto en huelga",
+                            "audio": "../sounds/humans/dragonHawk/windSerpentPissed2.wav"
+                        },
+                        {
+                            "texto": "Dile a Blizzard que voy a ser el rey del bombazo",
+                            "audio": "../sounds/humans/dragonHawk/windSerpentPissed3.wav"
+                        },
+                        {
+                            "texto": "Tú espera y verás, en el paquete de expansión voy a estar genial",
+                            "audio": "../sounds/humans/dragonHawk/windSerpentPissed4.wav"
+                        },
+                        {
+                            "texto": "En estos momentos estamos volando a una cómoda altitud de 5 metros",
+                            "audio": "../sounds/humans/dragonHawk/windSerpentPissed5.wav"
+                        },
+                        {
+                            "texto": "Gloria a los altos elfos",
+                            "audio": "../sounds/humans/dragonHawk/windSerpentReady1.wav"
+                        },
+                        {
+                            "texto": "Por Quel'thalas, por la victoria",
+                            "audio": "../sounds/humans/dragonHawk/windSerpentWarcry1.wav"
+                        },
+                        {
+                            "texto": "La batalla espera",
+                            "audio": "../sounds/humans/dragonHawk/windSerpentWhat1.wav"
+                        },
+                        {
+                            "texto": "Date prisa humano",
+                            "audio": "../sounds/humans/dragonHawk/windSerpentWhat2.wav"
+                        },
+                        {
+                            "texto": "Mis poderes están listos",
+                            "audio": "../sounds/humans/dragonHawk/windSerpentWhat3.wav"
+                        },
+                        {
+                            "texto": "El cielo es mío",
+                            "audio": "../sounds/humans/dragonHawk/windSerpentYes1.wav"
+                        },
+                        {
+                            "texto": "Los vientos me guían",
+                            "audio": "../sounds/humans/dragonHawk/windSerpentYes2.wav"
+                        },
+                        {
+                            "texto": "Ligero como el viento",
+                            "audio": "../sounds/humans/dragonHawk/windSerpentYes3.wav"
+                        },
+                        {
+                            "texto": "No hay donde esconderse",
+                            "audio": "../sounds/humans/dragonHawk/windSerpentYesAttack1.wav"
+                        },
+                        {
+                            "texto": "Agáchate bellaco",
+                            "audio": "../sounds/humans/dragonHawk/windSerpentYesAttack2.wav"
+                        },
+                        {
+                            "texto": "Rápido como un rayo",
+                            "audio": "../sounds/humans/dragonHawk/windSerpentYesAttack3.wav"
+                        }
+                    ]
                 },
                 "interfaz": {
                     "nombre": "Interfaz",
                     "icono": "../img/unitIcon/BTNSelectHeroOff.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "Atacan a nuestro aliado",
+                            "audio": "../sounds/humans/interfaz/knightAllyAttack1.wav"
+                        },
+                        {
+                            "texto": "El héroe de nuestros aliados ha caído",
+                            "audio": "../sounds/humans/interfaz/knightAllyHeroDies1.wav"
+                        },
+                        {
+                            "texto": "El pueblo de nuestros aliados está bajo asedio",
+                            "audio": "../sounds/humans/interfaz/knightAllyTownAttack1.wav"
+                        },
+                        {
+                            "texto": "Nuestra mina de oro se ha derrumbado",
+                            "audio": "../sounds/humans/interfaz/knightGoldmineCollapsed1.wav"
+                        },
+                        {
+                            "texto": "Una mina de oro está agotándose",
+                            "audio": "../sounds/humans/interfaz/knightGoldmineLow1.wav"
+                        },
+                        {
+                            "texto": "Nuestro héroe ha caído",
+                            "audio": "../sounds/humans/interfaz/knightHeroDies1.wav"
+                        },
+                        {
+                            "texto": "El inventario está lleno",
+                            "audio": "../sounds/humans/interfaz/knightInventoryFull1.wav"
+                        },
+                        {
+                            "texto": "No hay maná suficiente",
+                            "audio": "../sounds/humans/interfaz/knightNoEnergy1.wav"
+                        },
+                        {
+                            "texto": "Construye más granjas",
+                            "audio": "../sounds/humans/interfaz/knightNoFood1.wav"
+                        },
+                        {
+                            "texto": "Se necesita más oro",
+                            "audio": "../sounds/humans/interfaz/knightNoGold1.wav"
+                        },
+                        {
+                            "texto": "Se necesita más madera",
+                            "audio": "../sounds/humans/interfaz/knightNoLumber1.wav"
+                        },
+                        {
+                            "texto": "Investigación finalizada",
+                            "audio": "../sounds/humans/interfaz/knightResearchComplete1.wav"
+                        },
+                        {
+                            "texto": "Nuestro pueblo está bajo asedio",
+                            "audio": "../sounds/humans/interfaz/knightTownAttack1.wav"
+                        },
+                        {
+                            "texto": "Atacan a nuestras fuerzas",
+                            "audio": "../sounds/humans/interfaz/knightUnitAttack1.wav"
+                        },
+                        {
+                            "texto": "Actualización completada",
+                            "audio": "../sounds/humans/interfaz/knightUpgradeComplete1.wav"
+                        },
+                        {
+                            "texto": "Edificio terminado",
+                            "audio": "../sounds/humans/interfaz/peasantBuildingComplete1.wav"
+                        },
+                        {
+                            "texto": "No puedo construir ahí",
+                            "audio": "../sounds/humans/interfaz/peasantCannotBuildThere1.wav"
+                        }
+                    ]
                 }
             }
         },

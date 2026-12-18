@@ -43,6 +43,9 @@ function renderAudios() {
     //botón de descargar audio
     const botonDescargar = document.createElement('button');
     botonDescargar.className = 'botonDescargar';
+    botonDescargar.onclick = () => {
+      descargarSonido(unidad.audio);
+    };
   
     //botón de reproducir audio
     const botonReproductor = document.createElement('button');
@@ -58,6 +61,20 @@ function renderAudios() {
     contenedorUnidad.appendChild(botonera);
     contenedor.appendChild(contenedorUnidad);
   })
+
+  //Estado del botón anterior
+  if (paginaActual > 0) {
+    botonAnteriorClase.className = 'botonAnterior';
+  } else {
+    botonAnteriorClase.className = 'botonAnteriorInactivo';
+  }
+
+  //Estado del botón siguiente
+  if ((paginaActual + 1) * frasesPorPagina >= audios.length) {
+    botonSiguienteClase.className = 'botonSiguienteInactivo';
+  } else {
+    botonSiguienteClase.className = 'botonSiguiente';
+  }
 };
 
 // Event listeners de paginación

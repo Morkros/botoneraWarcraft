@@ -12,7 +12,15 @@
 }
 
 /* =======================
-   ESTILOS GENERALES
+   VARIABLES
+======================= */
+:root {
+  --nav-size: 50px;   /* tamaño de botones anterior/siguiente */
+  --nav-offset: 40vw; /* separación de esos botones al borde */
+}
+
+/* =======================
+   GENERALES
 ======================= */
 body {
   background-color: black;
@@ -30,14 +38,21 @@ body {
   flex-direction: column;
 }
 
-.container {
+.container,
+.contenedorRaza {
   display: flex;
   flex-direction: column;
   align-items: center;
-  text-align: center;
-  padding: 1em;
   max-width: 90%;
   min-height: 80vh;
+}
+
+.container {
+  padding: 1em;
+}
+
+.contenedorRaza {
+  margin: auto;
 }
 
 .texto {
@@ -49,43 +64,58 @@ body {
 }
 
 .firma {
-  margin-top: 10px;
-  font-size: 18px;
-  font-size: 20px;
   display: block;
-  margin-left: auto;
-  text-align: right;
   width: fit-content;
+  margin-top: 10px;
+  margin-left: auto;
+  font-size: 20px;
+  text-align: right;
 }
 
 /* =======================
-   BOTONES GENERALES
+   FONDO "PERGAMINO" COMPARTIDO
 ======================= */
-.botonWarcraft {
-  width: 128px;
-  height: 32px;
-  background-image: url('../img/buttons/generalUse/darkGoldButtonUp.png');
-  background-size: 100% 100%;
-  background-repeat: no-repeat;
-  background-position: center;
-  background-color: transparent;
+.nombreIcono,
+.tituloRaza,
+.titulo,
+.contenedorFrase {
+  background: transparent url('../img/background/backgroundTile.png') center / 100% 100% no-repeat;
+}
 
-  font-family: 'FRIZQT', serif;
-  font-size: 16px;
+/* =======================
+   BOTONES DORADOS
+======================= */
+.botonWarcraft,
+.botonCredito {
+  background: transparent url('../img/buttons/generalUse/darkGoldButtonUp.png') center / 100% 100% no-repeat;
+  font-family: 'FRIZQT', sans-serif;
   color: white;
-
   border: none;
   cursor: pointer;
-
   display: flex;
   align-items: center;
   justify-content: center;
   padding: 0;
+}
+
+.botonWarcraft:active,
+.botonCredito:active {
+  background-image: url('../img/buttons/generalUse/darkGoldButtonDown.png');
+}
+
+.botonWarcraft {
+  width: 128px;
+  height: 32px;
+  font-size: 16px;
   margin: 0.5em 0;
 }
 
-.botonWarcraft:active {
-  background-image: url('../img/buttons/generalUse/darkGoldButtonDown.png');
+.botonCredito {
+  width: 150px;
+  height: 40px;
+  gap: 8px;
+  font-size: 18px;
+  margin-top: 30px;
 }
 
 .botonSecundario {
@@ -97,9 +127,65 @@ body {
   font-size: 18px;
 }
 
+/* =======================
+   BOTONES ANTERIOR / SIGUIENTE
+======================= */
+.botonAnterior,
+.botonSiguiente,
+.botonAnteriorInactivo,
+.botonSiguienteInactivo {
+  width: var(--nav-size);
+  height: var(--nav-size);
+  background: transparent center / 100% 100% no-repeat;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  position: fixed;
+  bottom: 10vh;
+  z-index: 1000;
+}
+
+.botonAnterior,
+.botonAnteriorInactivo {
+  left: var(--nav-offset);
+}
+
+.botonSiguiente,
+.botonSiguienteInactivo {
+  right: var(--nav-offset);
+}
+
+.botonAnterior                { background-image: url('../img/buttons/previous/prevPageUp.png'); }
+.botonAnterior:active         { background-image: url('../img/buttons/previous/prevPageDown.png'); }
+.botonAnteriorInactivo        { background-image: url('../img/buttons/previous/prevPageDisabled.png'); }
+
+.botonSiguiente               { background-image: url('../img/buttons/next/nextPageUp.png'); }
+.botonSiguiente:active        { background-image: url('../img/buttons/next/nextPageDown.png'); }
+.botonSiguienteInactivo       { background-image: url('../img/buttons/next/nextPageDisabled.png'); }
+
+.navegacionUnidades {
+  margin-top: 10px;
+}
 
 /* =======================
-   IMÁGENES DE LOGOS
+   BOTONES PLAY / DESCARGAR
+======================= */
+.botonPlay,
+.botonDescargar {
+  width: 25px;
+  height: 25px;
+  background: transparent center / 100% 100% no-repeat;
+  border: none;
+  cursor: pointer;
+}
+
+.botonPlay                { background-image: url('../img/buttons/play/playButtonUp.png'); }
+.botonPlay:active         { background-image: url('../img/buttons/play/playButtonDown.png'); }
+.botonDescargar           { background-image: url('../img/buttons/download/downloadButtonUp.png'); }
+.botonDescargar:active    { background-image: url('../img/buttons/download/downloadButtonDown.png'); }
+
+/* =======================
+   LOGOS
 ======================= */
 .logoBotonera {
   width: 250px;
@@ -113,33 +199,37 @@ body {
 }
 
 /* =======================
-   GRIDS Y LAYOUT
+   GRIDS
 ======================= */
-.grid {
+.grid,
+.gridUnidades {
   display: grid;
+  max-width: 400px;
+}
+
+.grid {
   grid-template-columns: repeat(2, 1fr);
-  /* 2 columnas fijas */
-  column-gap: 20px;
-  row-gap: 40px;
+  gap: 40px 20px;
   justify-content: center;
   margin-bottom: 20px;
   width: 100%;
-  max-width: 400px;
-  /* Opcional: control visual */
 }
 
 .gridUnidades {
-  display: grid;
   grid-template-columns: repeat(3, 1fr);
-  /* fuerza 3 columnas */
-  column-gap: 30px;
-  row-gap: 30px;
+  gap: 30px;
   justify-items: center;
-  max-width: 400px;
+}
+
+.gridCredito {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 20px;
+  justify-content: center;
 }
 
 /* =======================
-   ELEMENTOS: CATEGORÍAS / UNIDADES
+   CATEGORÍAS / UNIDADES
 ======================= */
 .iconoTexto {
   display: flex;
@@ -155,187 +245,60 @@ body {
 }
 
 .nombreIcono {
-  background-image: url('../img/background/backgroundTile.png');
-  background-size: 100% 100%;
-  background-repeat: no-repeat;
-  background-position: center;
-  background-color: transparent;
   padding: 4px 8px;
   font-size: 14px;
   border-radius: 4px;
   user-select: none;
 }
 
-.navegacionUnidades {
-  /* display: flex;
-  justify-content: space-between; */
-  align-items: bottom;
-  width: 100%;
-  max-width: 10px;
-  margin-top: 10px;
-}
-
-.botonAnterior,
-.botonSiguiente {
-  width: 50px;
-  height: 50px;
-  border: none;
-  background-color: transparent;
-  background-size: 100% 100%;
-  background-repeat: no-repeat;
-  background-position: center;
-  cursor: pointer;
-  padding: 0;
-  position: fixed;
-  bottom: 10vh;
-  z-index: 1000;
-}
-
-.botonAnterior {
-  background-image: url('../img/buttons/previous/prevPageUp.png');
-  left: 40vw;
-}
-
-.botonAnterior:active {
-  background-image: url('../img/buttons/previous/prevPageDown.png');
-}
-
-.botonSiguiente {
-  background-image: url('../img/buttons/next/nextPageUp.png');
-  right: 40vw;
-}
-
-.botonSiguiente:active {
-  background-image: url('../img/buttons/next/nextPageDown.png');
-}
-
-.botonAnteriorInactivo,
-.botonSiguienteInactivo {
-  width: 50px;
-  height: 50px;
-  border: none;
-  background-color: transparent;
-  background-size: 100% 100%;
-  background-repeat: no-repeat;
-  background-position: center;
-  cursor: pointer;
-  padding: 0;
-  position: fixed;
-  bottom: 10vh;
-  z-index: 1000;
-}
-
-.botonAnteriorInactivo {
-  background-image: url('../img/buttons/previous/prevPageDisabled.png');
-  left: 40vw;
-}
-
-.botonSiguienteInactivo {
-  background-image: url('../img/buttons/next/nextPageDisabled.png');
-  right: 40vw;
-}
-
-.botonDescargar, .botonPlay, .botonDescargar:active, .botonPlay:active {
-  background-color: transparent;
-  background-size: 100% 100%;
-  background-repeat: no-repeat;
-  background-position: center;
-  width: 25px;
-  height: 25px;
-  border: none;
-}
-
-.botonDescargar {
-  background-image: url('../img/buttons/download/downloadButtonUp.png');
-}
-
-.botonPlay {
-  background-image: url('../img/buttons/play/playButtonUp.png');
-}
-
-.botonDescargar:active {
-  background-image: url('../img/buttons/download/downloadButtonDown.png');
-}
-
-.botonPlay:active {
-  background-image: url('../img/buttons/play/playButtonDown.png');
-}
 /* =======================
-   CONTENEDORES
+   TÍTULOS
 ======================= */
-.contenedorRaza {
-  max-width: 90%;
-  margin: auto;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  min-height: 80vh;
-}
-
 .tituloRaza {
-  background-image: url('../img/background/backgroundTile.png');
-  background-size: 100% 100%;
-  background-repeat: no-repeat;
-  background-position: center;
-  background-color: transparent;
   padding: 10px;
   margin-bottom: 10px;
   font-size: 1.2rem;
 }
 
 .titulo {
-  background-image: url('../img/background/backgroundTile.png');
-  background-size: 100% 100%;
-  background-repeat: no-repeat;
-  background-position: center;
-  background-color: transparent;
-  font-size: 20px;
   display: inline-block;
   padding: 10px 24px;
   margin-bottom: 20px;
+  font-size: 20px;
 }
 
+/* =======================
+   FRASES (sounds.html)
+======================= */
 .contenedorGeneralFrases {
   display: flex;
   flex-direction: column;
-  gap: 10px;
   align-items: center;
+  gap: 10px;
   width: 100%;
 }
 
 .contenedorFrase {
-  background-image: url('../img/background/backgroundTile.png');
-  background-size: 100% 100%;
-  background-repeat: no-repeat;
-  background-position: center;
-  background-color: transparent;
-
   width: 380px;
   height: 100px;
-
   display: flex;
   align-items: center;
   justify-content: space-between;
-
   box-sizing: border-box;
 }
 
 .textoFrase {
-  height: 100%;
-
-  padding: 20px;
-  padding-left: 30px;
-  box-sizing: border-box;
-
   display: flex;
-  align-items: center;
+  height: 65%;
+  max-width: 75%;
+  padding: 20px 20px 20px 30px;
+  box-sizing: border-box;
   overflow-y: auto;
 }
 
 .contenedorBotonera {
   width: 90px;
   height: 100%;
-
   display: flex;
   flex-direction: column;
   justify-content: space-evenly;
@@ -343,159 +306,80 @@ body {
 }
 
 /* =======================
-   CRÉDITOS
-======================= */
-.gridCredito {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  column-gap: 20px;
-  justify-content: center;
-}
-
-.botonCredito {
-  width: 150px;
-  height: 40px;
-  background-image: url('../img/buttons/generalUse/darkGoldButtonUp.png');
-  background-size: 100% 100%;
-  background-repeat: no-repeat;
-  background-position: center;
-  background-color: transparent;
-  display: flex;
-  flex-direction: row;
-  gap: 8px;
-  align-items: center;
-  cursor: pointer;
-  font-family: 'FRIZQT', sans-serif;
-  font-size: 18px;
-  color: white;
-  border: none;
-  justify-content: center;
-  padding: 0;
-  margin-top: 30px;
-}
-
-.botonCredito:active {
-  background-image: url('../img/buttons/generalUse/darkGoldButtonDown.png');
-}
-
-
-/* =======================
-   RESPONSIVE DESIGN
+   RESPONSIVE
 ======================= */
 @media (max-width: 768px) {
-  .botonWarcraft {
-    width: 100px;
-    height: 28px;
-    font-size: 14px;
+  :root {
+    --nav-size: 45px;
+    --nav-offset: 35vw;
   }
 
-  .botonAnterior,
-  .botonSiguiente {
-    width: 45px;
-    height: 45px;
-  }
-
-  .botonAnterior {
-    left: 35vw;
-  }
-
-  .botonSiguiente {
-    right: 35vw;
-  }
-
-  .botonAnteriorInactivo,
-  .botonSiguienteInactivo {
-    width: 45px;
-    height: 45px;
-  }
-
-  .botonAnteriorInactivo {
-    left: 35vw;
-  }
-
-  .botonSiguienteInactivo {
-    right: 35vw;
-  }
-
-  .logoBotonera {
-    width: 200px;
-  }
-
-  .logoAsociacion {
-    width: 100px;
-  }
-
-  .iconoImg {
-    width: 48px;
-    height: 48px;
-  }
-
-  .nombreIcono {
-    font-size: 10px;
-    padding: 2px 6px;
-  }
-
-  .titulo {
-    font-size: 18px;
-    padding: 8px 20px;
-  }
+  .botonWarcraft { width: 100px; height: 28px; font-size: 14px; }
+  .logoBotonera  { width: 200px; }
+  .logoAsociacion { width: 100px; }
+  .iconoImg      { width: 48px; height: 48px; }
+  .nombreIcono   { font-size: 10px; padding: 2px 6px; }
+  .titulo        { font-size: 18px; padding: 8px 20px; }
 }
 
 @media (max-width: 480px) {
-  .botonWarcraft {
-    width: 90px;
-    height: 26px;
-    font-size: 12px;
+  :root {
+    --nav-offset: 30vw;
   }
 
-  .botonAnterior,
-  .botonSiguiente {
-    width: 45px;
-    height: 45px;
-  }
+  .botonWarcraft { width: 90px; height: 26px; font-size: 12px; }
+  .logoBotonera  { width: 160px; }
+  .logoAsociacion { width: 80px; }
+  .iconoImg      { width: 40px; height: 40px; }
+  .nombreIcono   { font-size: 9px; }
+  .titulo        { font-size: 16px; padding: 6px 16px; }
+}
 
-  .botonAnterior {
-    left: 30vw;
-  }
+/* =======================
+   FORMULARIO (jsonLoader)
+======================= */
+.bodyFormulario {
+  height: auto;          /* el formulario es largo: que el body crezca y se pueda hacer scroll */
+  min-height: 100vh;
+  align-items: flex-start;
+}
 
-  .botonSiguiente {
-    right: 30vw;
-  }
+.formulario {
+  width: 100%;
+  max-width: 420px;
+}
 
-  .botonAnteriorInactivo,
-  .botonSiguienteInactivo {
-    width: 45px;
-    height: 45px;
-  }
+.formulario section {
+  margin-bottom: 30px;
+}
 
-  .botonAnteriorInactivo {
-    left: 30vw;
-  }
+.formulario label {
+  display: block;
+  margin: 12px 0 4px;
+  font-size: 14px;
+}
 
-  .botonSiguienteInactivo {
-    right: 30vw;
-  }
+.formulario input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 6px 8px;
+  background: black;
+  color: white;
+  border: 1px solid #8a6d2b;
+  font-family: 'FRIZQT', sans-serif;
+  font-size: 14px;
+}
 
+.formulario input[type="file"] {
+  border: none;
+  padding: 6px 0;
+  font-size: 12px;
+}
 
-  .logoBotonera {
-    width: 160px;
-  }
+.formulario #jsonStatus {
+  font-size: 14px;
+}
 
-  .logoAsociacion {
-    width: 80px;
-  }
-
-  .iconoImg {
-    width: 40px;
-    height: 40px;
-  }
-
-  .nombreIcono {
-    font-size: 9px;
-  }
-
-  .titulo {
-    font-size: 16px;
-    padding: 6px 16px;
-  }
+.formulario button {
+  margin: 0 auto;        /* centra el botón dorado */
 }
