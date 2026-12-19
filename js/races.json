@@ -1895,122 +1895,1778 @@
                 "jefeTauren": {
                     "nombre": "Jefe Tauren",
                     "icono": "../img/unitIcon/BTNHeroTaurenChieftain.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "Pasa la pipa de la paz",
+                            "audio": "../sounds/orcs/jefeTauren/HeroTaurenChieftainPissed1.wav"
+                        },
+                        {
+                            "texto": "Eh, caladita, caladita y la pasas, son las reglas",
+                            "audio": "../sounds/orcs/jefeTauren/HeroTaurenChieftainPissed2.wav"
+                        },
+                        {
+                            "texto": "Wow, puedo ver a mis antepasados",
+                            "audio": "../sounds/orcs/jefeTauren/HeroTaurenChieftainPissed3.wav"
+                        },
+                        {
+                            "texto": "En los viejos tiempos no teníamos plural",
+                            "audio": "../sounds/orcs/jefeTauren/herotaurenchieftainpissed4.wav"
+                        },
+                        {
+                            "texto": "En Texas solo hay dos cosas, y yo tengo cuernos",
+                            "audio": "../sounds/orcs/jefeTauren/herotaurenchieftainpissed5.wav"
+                        },
+                        {
+                            "texto": "No te metas",
+                            "audio": "../sounds/orcs/jefeTauren/herotaurenchieftainpissed6.wav"
+                        },
+                        {
+                            "texto": "Estoy hecho un hacha",
+                            "audio": "../sounds/orcs/jefeTauren/herotaurenchieftainready1.wav"
+                        },
+                        {
+                            "texto": "Por el jefe y las tribus",
+                            "audio": "../sounds/orcs/jefeTauren/herotaurenchieftainwarcry1.wav"
+                        },
+                        {
+                            "texto": "Aguardo impaciente",
+                            "audio": "../sounds/orcs/jefeTauren/herotaurenchieftainwhat1.wav"
+                        },
+                        {
+                            "texto": "¿Tus ordenes?",
+                            "audio": "../sounds/orcs/jefeTauren/herotaurenchieftainwhat2.wav"
+                        },
+                        {
+                            "texto": "¿Qué quieres de mí?",
+                            "audio": "../sounds/orcs/jefeTauren/herotaurenchieftainwhat4.wav"
+                        },
+                        {
+                            "texto": "Listo",
+                            "audio": "../sounds/orcs/jefeTauren/herotaurenchieftainyes1.wav"
+                        },
+                        {
+                            "texto": "Por mis antepasados",
+                            "audio": "../sounds/orcs/jefeTauren/herotaurenchieftainyes2.wav"
+                        },
+                        {
+                            "texto": "Un plan excelente",
+                            "audio": "../sounds/orcs/jefeTauren/herotaurenchieftainyes3.wav"
+                        },
+                        {
+                            "texto": "Por las tribus",
+                            "audio": "../sounds/orcs/jefeTauren/herotaurenchieftainyesattack1.wav"
+                        },
+                        {
+                            "texto": "Que el honor me guíe",
+                            "audio": "../sounds/orcs/jefeTauren/herotaurenchieftainyesattack2.wav"
+                        },
+                        {
+                            "texto": "Nadie pasará",
+                            "audio": "../sounds/orcs/jefeTauren/herotaurenchieftainyesattack3.wav"
+                        }
+                    ]
                 },
                 "grunt": {
                     "nombre": "Grunt",
                     "icono": "../img/unitIcon/BTNGrunt.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "¿Qué demonios quieres esta vez?",
+                            "audio": "../sounds/orcs/grunt/gruntpissed1.wav"
+                        },
+                        {
+                            "texto": "¿Por qué no te buscas un ejército y dejas de tocarme las narices?",
+                            "audio": "../sounds/orcs/grunt/gruntpissed2.wav"
+                        },
+                        {
+                            "texto": "Fisgar, fisgar y fisgar, ¿eso es lo único que sabes hacer?",
+                            "audio": "../sounds/orcs/grunt/GruntPissed3.wav"
+                        },
+                        {
+                            "texto": "Eso sí que ha sido bonito",
+                            "audio": "../sounds/orcs/grunt/gruntpissed4.wav"
+                        },
+                        {
+                            "texto": "Yo tener cuernos, yo herir a ti hace tiempo",
+                            "audio": "../sounds/orcs/grunt/gruntpissed5.wav"
+                        },
+                        {
+                            "texto": "Yo no como Yoda hablar, ¿o hacerlo?",
+                            "audio": "../sounds/orcs/grunt/GruntPissed6.wav"
+                        },
+                        {
+                            "texto": "Ser verde no es nada fácil",
+                            "audio": "../sounds/orcs/grunt/GruntPissed7.wav"
+                        },
+                        {
+                            "texto": "Mi vida por la horda",
+                            "audio": "../sounds/orcs/grunt/gruntready1.wav"
+                        },
+                        {
+                            "texto": "¡Por la horda!",
+                            "audio": "../sounds/orcs/grunt/GruntWarcry1.wav"
+                        },
+                        {
+                            "texto": "¿Eh?",
+                            "audio": "../sounds/orcs/grunt/gruntwhat2.wav"
+                        },
+                        {
+                            "texto": "Jefe",
+                            "audio": "../sounds/orcs/grunt/gruntwhat3.wav"
+                        },
+                        {
+                            "texto": "Dabu",
+                            "audio": "../sounds/orcs/grunt/gruntyes1.wav"
+                        },
+                        {
+                            "texto": "Lok'tar",
+                            "audio": "../sounds/orcs/grunt/gruntyes2.wav"
+                        },
+                        {
+                            "texto": "Swobu",
+                            "audio": "../sounds/orcs/grunt/gruntyes3.wav"
+                        },
+                        {
+                            "texto": "Zug zug",
+                            "audio": "../sounds/orcs/grunt/GruntYes4.wav"
+                        },
+                        {
+                            "texto": "¡Tiempo de matar!",
+                            "audio": "../sounds/orcs/grunt/gruntyesattack1.wav"
+                        },
+                        {
+                            "texto": "Tiempo de morir",
+                            "audio": "../sounds/orcs/grunt/gruntyesattack3.wav"
+                        },
+                        {
+                            "texto": "A vuestras ordenes jefe",
+                            "audio": "../sounds/orcs/grunt/t01grunt22.mp3"
+                        },
+                        {
+                            "texto": "Jefe, hemos localizado un grupo de asaltantes múrloc en el río",
+                            "audio": "../sounds/orcs/grunt/t01grunt39.mp3"
+                        },
+                        {
+                            "texto": "La horda está reunida jefe, sólo esperamos vuestras ordenes",
+                            "audio": "../sounds/orcs/grunt/t02grunt065.mp3"
+                        }
+                    ]
                 },
                 "drekthar": {
-                    "nombre": "Drek'thar",
+                    "nombre": "Drek'Thar",
                     "icono": "../img/unitIcon/BTNHeroFarseer.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "He preparado una poción especial que ayudará a nuestros guerreros en la batalla",
+                            "audio": "../sounds/orcs/drekthar/drektharpissed1.wav"
+                        },
+                        {
+                            "texto": "Nos aliamos con los humanos en la batalla del Monte Hyjal",
+                            "audio": "../sounds/orcs/drekthar/drektharpissed2.wav"
+                        },
+                        {
+                            "texto": "Desde entonces nuestras razas conviven en paz",
+                            "audio": "../sounds/orcs/drekthar/drektharpissed3.wav"
+                        },
+                        {
+                            "texto": "Soy Drek'Thar",
+                            "audio": "../sounds/orcs/drekthar/drektharready1.wav"
+                        },
+                        {
+                            "texto": "Ek-grundum-tuk",
+                            "audio": "../sounds/orcs/drekthar/drektharwarcry1.wav"
+                        },
+                        {
+                            "texto": "¿Qué te preocupa?",
+                            "audio": "../sounds/orcs/drekthar/drektharwhat1.wav"
+                        },
+                        {
+                            "texto": "Dime",
+                            "audio": "../sounds/orcs/drekthar/drektharwhat2.wav"
+                        },
+                        {
+                            "texto": "Me alegro de que estés aquí",
+                            "audio": "../sounds/orcs/drekthar/drektharwhat3.wav"
+                        },
+                        {
+                            "texto": "Me ocuparé de ello yo mismo",
+                            "audio": "../sounds/orcs/drekthar/drektharyes1.wav"
+                        },
+                        {
+                            "texto": "Veamos si logramos encontrar alguna pista",
+                            "audio": "../sounds/orcs/drekthar/drektharyes3.wav"
+                        },
+                        {
+                            "texto": "¡Dejad que vengan a mí!",
+                            "audio": "../sounds/orcs/drekthar/drektharyesattack1.wav"
+                        },
+                        {
+                            "texto": "¡Volved a tierra!",
+                            "audio": "../sounds/orcs/drekthar/drektharyesattack2.wav"
+                        }
+                    ]
                 },
                 "peon": {
                     "nombre": "Peón",
                     "icono": "../img/unitIcon/BTNPeon.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "¿Qué?",
+                            "audio": "../sounds/orcs/peon/peonpissed1.wav"
+                        },
+                        {
+                            "texto": "Yo ocupado, dejarme en paz",
+                            "audio": "../sounds/orcs/peon/PeonPissed2.wav"
+                        },
+                        {
+                            "texto": "No tiempo para jueguecitos",
+                            "audio": "../sounds/orcs/peon/peonpissed3.wav"
+                        },
+                        {
+                            "texto": "Yo no ser ese tipo de orco",
+                            "audio": "../sounds/orcs/peon/PeonPissed4.wav"
+                        },
+                        {
+                            "texto": "Listo para la acción",
+                            "audio": "../sounds/orcs/peon/peonready1.wav"
+                        },
+                        {
+                            "texto": "¿Por qué no?",
+                            "audio": "../sounds/orcs/peon/peonwarcry1.wav"
+                        },
+                        {
+                            "texto": "¿Sí?",
+                            "audio": "../sounds/orcs/peon/peonwhat1.wav"
+                        },
+                        {
+                            "texto": "¿Hm?",
+                            "audio": "../sounds/orcs/peon/peonwhat2.wav"
+                        },
+                        {
+                            "texto": "¿Qué quieres?",
+                            "audio": "../sounds/orcs/peon/peonwhat3.wav"
+                        },
+                        {
+                            "texto": "¿Tengo que hacer algo?",
+                            "audio": "../sounds/orcs/peon/PeonWhat4.wav"
+                        },
+                        {
+                            "texto": "Puedo hacerlo",
+                            "audio": "../sounds/orcs/peon/peonyes1.wav"
+                        },
+                        {
+                            "texto": "Estaré encantado",
+                            "audio": "../sounds/orcs/peon/peonyes2.wav"
+                        },
+                        {
+                            "texto": "Trabajo, trabajo",
+                            "audio": "../sounds/orcs/peon/PeonYes3.wav"
+                        },
+                        {
+                            "texto": "Okey makey",
+                            "audio": "../sounds/orcs/peon/PeonYes4.wav"
+                        },
+                        {
+                            "texto": "A por ellos",
+                            "audio": "../sounds/orcs/peon/peonyesattack2.wav"
+                        },
+                        {
+                            "texto": "Lo intentaré",
+                            "audio": "../sounds/orcs/peon/peonyesattack3.wav"
+                        }
+                    ]
                 },
                 "chaman": {
                     "nombre": "Chamán",
                     "icono": "../img/unitIcon/BTNShaman.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "Se nos viene el cielo encima",
+                            "audio": "../sounds/orcs/chaman/shamanpissed3.wav"
+                        },
+                        {
+                            "texto": "La lluvia cae sobre el suelo gris",
+                            "audio": "../sounds/orcs/chaman/shamanpissed4.wav"
+                        },
+                        {
+                            "texto": "Chispeante",
+                            "audio": "../sounds/orcs/chaman/shamanpissed6.wav"
+                        },
+                        {
+                            "texto": "La culpa es de la lluvia",
+                            "audio": "../sounds/orcs/chaman/shamanpissed7.wav"
+                        },
+                        {
+                            "texto": "¡Tormenta, tierra, fuego, atended mi llamada!",
+                            "audio": "../sounds/orcs/chaman/ShamanReady1.wav"
+                        },
+                        {
+                            "texto": "¡Consagro mi poder a la horda!",
+                            "audio": "../sounds/orcs/chaman/shamanwarcry1.wav"
+                        },
+                        {
+                            "texto": "Entendido",
+                            "audio": "../sounds/orcs/chaman/shamanyes2.wav"
+                        },
+                        {
+                            "texto": "¡Rayos!",
+                            "audio": "../sounds/orcs/chaman/shamanyesattack4.wav"
+                        }
+                    ]
                 },
                 "curanderoTroll": {
                     "nombre": "Curandero Troll",
                     "icono": "../img/unitIcon/BTNWitchDoctor.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "Abracadabra pata de cabra",
+                            "audio": "../sounds/orcs/curanderoTroll/witchdoctorpissed1.wav"
+                        },
+                        {
+                            "texto": "¿Te encuentras bien?",
+                            "audio": "../sounds/orcs/curanderoTroll/witchdoctorpissed2.wav"
+                        },
+                        {
+                            "texto": "Quizás tenga algo para ti",
+                            "audio": "../sounds/orcs/curanderoTroll/witchdoctorpissed3.wav"
+                        },
+                        {
+                            "texto": "¡Será pegajoso!",
+                            "audio": "../sounds/orcs/curanderoTroll/witchdoctorpissed4.wav"
+                        },
+                        {
+                            "texto": "¡Es un libro de cocina, es un libro de cocina!",
+                            "audio": "../sounds/orcs/curanderoTroll/witchdoctorpissed5.wav"
+                        },
+                        {
+                            "texto": "¡Con tanto bicho muerto podríamos llenar un trolebús!",
+                            "audio": "../sounds/orcs/curanderoTroll/witchdoctorpissed6.wav"
+                        },
+                        {
+                            "texto": "—¿Carlos? —Sí, venga, manos a la obra. —Lo que está haciendo el trol de hierro es meter las cabezas en un recipiente. Las dejaremos hervir durante veinte minutos para poder aprovechar los ojos para elaborar el segundo plato: un sorbete de frambuesas con ojos, rico, rico y con fundamento. —Mmm, se me hace la boca agua",
+                            "audio": "../sounds/orcs/curanderoTroll/WitchDoctorPissed7.wav"
+                        },
+                        {
+                            "texto": "¿Alguien ha pedido un médico?",
+                            "audio": "../sounds/orcs/curanderoTroll/witchdoctorready1.wav"
+                        },
+                        {
+                            "texto": "¡Agh!",
+                            "audio": "../sounds/orcs/curanderoTroll/witchdoctorwarcry1.wav"
+                        },
+                        {
+                            "texto": "Oigo los llamamientos",
+                            "audio": "../sounds/orcs/curanderoTroll/witchdoctorwhat1.wav"
+                        },
+                        {
+                            "texto": "¿En qué puedo ayudar?",
+                            "audio": "../sounds/orcs/curanderoTroll/witchdoctorwhat2.wav"
+                        },
+                        {
+                            "texto": "¿Necesitas mi ayuda?",
+                            "audio": "../sounds/orcs/curanderoTroll/witchdoctorwhat3.wav"
+                        },
+                        {
+                            "texto": "¿Qué ansías ahora, buen señor?",
+                            "audio": "../sounds/orcs/curanderoTroll/witchdoctorwhat4.wav"
+                        },
+                        {
+                            "texto": "¡Taz'dingo!",
+                            "audio": "../sounds/orcs/curanderoTroll/WitchDoctorYes1.wav"
+                        },
+                        {
+                            "texto": "Ahora mismo",
+                            "audio": "../sounds/orcs/curanderoTroll/witchdoctoryes2.wav"
+                        },
+                        {
+                            "texto": "Tío, eso si que es una buena lección",
+                            "audio": "../sounds/orcs/curanderoTroll/witchdoctoryes3.wav"
+                        }
+                    ]
                 },
                 "trollArrancacabezas": {
                     "nombre": "Troll Arrancacabezas",
                     "icono": "../img/unitIcon/BTNHeadhunter.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "¿Por qué me molestas?",
+                            "audio": "../sounds/orcs/trollArrancacabezas/headhunterpissed1.wav"
+                        },
+                        {
+                            "texto": "Déjamelo a mí, te quitaré ese peso de encima",
+                            "audio": "../sounds/orcs/trollArrancacabezas/HeadHunterPissed2.wav"
+                        },
+                        {
+                            "texto": "¿Quieres comprar habanos?",
+                            "audio": "../sounds/orcs/trollArrancacabezas/HeadHunterPissed3.wav"
+                        },
+                        {
+                            "texto": "La noche me confunde",
+                            "audio": "../sounds/orcs/trollArrancacabezas/headhunterpissed4.wav"
+                        },
+                        {
+                            "texto": "Saluda a mi amiguito",
+                            "audio": "../sounds/orcs/trollArrancacabezas/HeadHunterPissed5.wav"
+                        },
+                        {
+                            "texto": "Venganza por Zul'jin",
+                            "audio": "../sounds/orcs/trollArrancacabezas/headhunterready1.wav"
+                        },
+                        {
+                            "texto": "¡Taz'dingo!",
+                            "audio": "../sounds/orcs/trollArrancacabezas/headhunterwarcry1.wav"
+                        },
+                        {
+                            "texto": "¿Quién tú querer matar yo?",
+                            "audio": "../sounds/orcs/trollArrancacabezas/HeadHunterWhat1.wav"
+                        },
+                        {
+                            "texto": "¿Qué querer tú hacer yo?",
+                            "audio": "../sounds/orcs/trollArrancacabezas/HeadHunterWhat3.wav"
+                        },
+                        {
+                            "texto": "¿Dónde tú querer ir yo?",
+                            "audio": "../sounds/orcs/trollArrancacabezas/HeadHunterWhat4.wav"
+                        },
+                        {
+                            "texto": "Lo que desees",
+                            "audio": "../sounds/orcs/trollArrancacabezas/headhunteryes2.wav"
+                        },
+                        {
+                            "texto": "Lo tienes chico",
+                            "audio": "../sounds/orcs/trollArrancacabezas/headhunteryes3.wav"
+                        },
+                        {
+                            "texto": "Si",
+                            "audio": "../sounds/orcs/trollArrancacabezas/headhunteryes4.wav"
+                        },
+                        {
+                            "texto": "No te metas con el chilo malo",
+                            "audio": "../sounds/orcs/trollArrancacabezas/headhunteryesattack2.wav"
+                        },
+                        {
+                            "texto": "Hora de hacer correr la sangre",
+                            "audio": "../sounds/orcs/trollArrancacabezas/HeadHunterYesAttack3.wav"
+                        }
+                    ]
                 },
                 "thrall": {
                     "nombre": "Thrall (Go'el)",
                     "icono": "../img/unitIcon/BTNThrall.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "¡¿Qué?, Lok'tar guerreros, Hellscream necesita ayuda!",
+                            "audio": "../sounds/orcs/thrall/o03thrall05.mp3"
+                        },
+                        {
+                            "texto": "¡Esto no es una tormenta natural, benditos antepasados, agarraos!",
+                            "audio": "../sounds/orcs/thrall/O08Thrall23.wav"
+                        },
+                        {
+                            "texto": "No sé qué está ocurriendo. Pero seguiré el juego",
+                            "audio": "../sounds/orcs/thrall/t01thrall03.mp3"
+                        },
+                        {
+                            "texto": "Maldita sea Gromm, ¿dónde demonios estás?",
+                            "audio": "../sounds/orcs/thrall/t02thrall007.mp3"
+                        },
+                        {
+                            "texto": "Mi pueblo es fuerte",
+                            "audio": "../sounds/orcs/thrall/thrallpissed1.wav"
+                        },
+                        {
+                            "texto": "Lo conduciré a su destino",
+                            "audio": "../sounds/orcs/thrall/thrallpissed2.wav"
+                        },
+                        {
+                            "texto": "Los espíritus me guiarán",
+                            "audio": "../sounds/orcs/thrall/thrallpissed3.wav"
+                        },
+                        {
+                            "texto": "Es verdad que he crecido con los humanos...",
+                            "audio": "../sounds/orcs/thrall/thrallpissed4.wav"
+                        },
+                        {
+                            "texto": "..¡Pero no soy estúpido!",
+                            "audio": "../sounds/orcs/thrall/thrallwarcry1.wav"
+                        },
+                        {
+                            "texto": "¡Por la horda!",
+                            "audio": "../sounds/orcs/thrall/ThrallWhat1.wav"
+                        },
+                        {
+                            "texto": "Lok-regar ogull",
+                            "audio": "../sounds/orcs/thrall/ThrallWhat2.wav"
+                        },
+                        {
+                            "texto": "¡Vamos allá!",
+                            "audio": "../sounds/orcs/thrall/thrallwhat3.wav"
+                        },
+                        {
+                            "texto": "Los espíritus están inquietos",
+                            "audio": "../sounds/orcs/thrall/thrallwhat4.wav"
+                        },
+                        {
+                            "texto": "Hmm",
+                            "audio": "../sounds/orcs/thrall/thrallyes1.wav"
+                        },
+                        {
+                            "texto": "Dabu",
+                            "audio": "../sounds/orcs/thrall/thrallyes3.wav"
+                        },
+                        {
+                            "texto": "Por honor",
+                            "audio": "../sounds/orcs/thrall/thrallyes4.wav"
+                        },
+                        {
+                            "texto": "¡Lok'narosh!",
+                            "audio": "../sounds/orcs/thrall/thrallyesattack1.wav"
+                        },
+                        {
+                            "texto": "¡Nadie sobrevivirá!",
+                            "audio": "../sounds/orcs/thrall/thrallyesattack2.wav"
+                        },
+                        {
+                            "texto": "¡Por Doomhammer!",
+                            "audio": "../sounds/orcs/thrall/ThrallYesAttack3.wav"
+                        },
+                        {
+                            "texto": "Ha llegado tú hora",
+                            "audio": "../sounds/orcs/thrall/thrallyesattack4.wav"
+                        }
+                    ]
                 },
                 "rexxar": {
                     "nombre": "Rexxar",
                     "icono": "../img/unitIcon/BTNBeastMaster.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "He caminado solo muchos años, pequeña Misha, y sin embargo, a veces, incluso yo me canso de esta soledad sin fin",
+                            "audio": "../sounds/orcs/rexxar_SeñorDeLasBestias/d00rexxar01.mp3"
+                        },
+                        {
+                            "texto": "He observado a las demás razas, he visto sus peleas, su crueldad. Todo lo que consiguen con sus guerras es dejar cicatrices en la tierra y llevar la vida salvaje a la extinción",
+                            "audio": "../sounds/orcs/rexxar_SeñorDeLasBestias/d00rexxar02.mp3"
+                        },
+                        {
+                            "texto": "No se puede confiar en ellos, no. Solo las bestias están por encima del engaño",
+                            "audio": "../sounds/orcs/rexxar_SeñorDeLasBestias/d00rexxar03.mp3"
+                        },
+                        {
+                            "texto": "Soy Rexxar, el ultimo descendiente de los Mok'nathal",
+                            "audio": "../sounds/orcs/rexxar_SeñorDeLasBestias/d00rexxar26.mp3"
+                        },
+                        {
+                            "texto": "Las bestias me obedecen",
+                            "audio": "../sounds/orcs/rexxar_SeñorDeLasBestias/ogrebeastmasterpissed1.wav"
+                        },
+                        {
+                            "texto": "¡El lugar en el que reposo mi cabeza es mi hogar! ¿Ves esa roca? Es mi almohada",
+                            "audio": "../sounds/orcs/rexxar_SeñorDeLasBestias/ogrebeastmasterpissed2.wav"
+                        },
+                        {
+                            "texto": "Las bestias que me rodean no son nada comparadas con la bestia que hay en mí",
+                            "audio": "../sounds/orcs/rexxar_SeñorDeLasBestias/ogrebeastmasterpissed3.wav"
+                        },
+                        {
+                            "texto": "No invocaré al floripondio del duanetauro",
+                            "audio": "../sounds/orcs/rexxar_SeñorDeLasBestias/OgreBeastMasterPissed4.wav"
+                        },
+                        {
+                            "texto": "Invoco a...",
+                            "audio": "../sounds/orcs/rexxar_SeñorDeLasBestias/ogrebeastmasterpissed5.wav"
+                        },
+                        {
+                            "texto": "¡¿Es una vaca?, ¿es bambi?, ¿es un oso?, No, son ratas!",
+                            "audio": "../sounds/orcs/rexxar_SeñorDeLasBestias/ogrebeastmasterpissed6.wav"
+                        },
+                        {
+                            "texto": "Oigo la llamada de lo salvaje",
+                            "audio": "../sounds/orcs/rexxar_SeñorDeLasBestias/ogrebeastmasterready1.wav"
+                        },
+                        {
+                            "texto": "¡Por los Mok'nathal!",
+                            "audio": "../sounds/orcs/rexxar_SeñorDeLasBestias/ogrebeastmasterwarcry1.wav"
+                        },
+                        {
+                            "texto": "Desata mi furia",
+                            "audio": "../sounds/orcs/rexxar_SeñorDeLasBestias/ogrebeastmasterwhat1.wav"
+                        },
+                        {
+                            "texto": "Listo para rastrear",
+                            "audio": "../sounds/orcs/rexxar_SeñorDeLasBestias/ogrebeastmasterwhat2.wav"
+                        },
+                        {
+                            "texto": "¡Échales de aquí!",
+                            "audio": "../sounds/orcs/rexxar_SeñorDeLasBestias/ogrebeastmasterwhat3.wav"
+                        },
+                        {
+                            "texto": "¿Qué me deparará el camino?",
+                            "audio": "../sounds/orcs/rexxar_SeñorDeLasBestias/ogrebeastmasterwhat4.wav"
+                        },
+                        {
+                            "texto": "Mi presa se acerca",
+                            "audio": "../sounds/orcs/rexxar_SeñorDeLasBestias/OgreBeastMasterWhat5.wav"
+                        },
+                        {
+                            "texto": "Me huelo algo",
+                            "audio": "../sounds/orcs/rexxar_SeñorDeLasBestias/OgreBeastMasterYes1.wav"
+                        },
+                        {
+                            "texto": "Al acecho",
+                            "audio": "../sounds/orcs/rexxar_SeñorDeLasBestias/OgreBeastMasterYes2.wav"
+                        },
+                        {
+                            "texto": "Nuestros caminos convergen",
+                            "audio": "../sounds/orcs/rexxar_SeñorDeLasBestias/OgreBeastMasterYes3.wav"
+                        },
+                        {
+                            "texto": "Actúo por instinto",
+                            "audio": "../sounds/orcs/rexxar_SeñorDeLasBestias/OgreBeastMasterYes4.wav"
+                        },
+                        {
+                            "texto": "Deambulo solo",
+                            "audio": "../sounds/orcs/rexxar_SeñorDeLasBestias/ogrebeastmasteryes5.wav"
+                        },
+                        {
+                            "texto": "¡Libera la bestia!",
+                            "audio": "../sounds/orcs/rexxar_SeñorDeLasBestias/OgreBeastMasterYesAttack1.wav"
+                        },
+                        {
+                            "texto": "¡Por colmillos y garras!",
+                            "audio": "../sounds/orcs/rexxar_SeñorDeLasBestias/ogrebeastmasteryesattack2.wav"
+                        },
+                        {
+                            "texto": "¡Perro sarnoso!",
+                            "audio": "../sounds/orcs/rexxar_SeñorDeLasBestias/OgreBeastMasterYesAttack3.wav"
+                        }
+                    ]
                 },
                 "rokhan": {
                     "nombre": "Rokhan",
                     "icono": "../img/unitIcon/BTNShadowHunter.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "Yo empezar eso ahora mismo",
+                            "audio": "../sounds/orcs/rokhan/rokhanpissed1.wav"
+                        },
+                        {
+                            "texto": "Por desgracia, nombre tribu \"los más guays\" ya estar cogido",
+                            "audio": "../sounds/orcs/rokhan/rokhanpissed2.wav"
+                        },
+                        {
+                            "texto": "Yo haber perdido cabeza, ser como tú de grande, tenerla sobre hombros, si tú encontrar, tú decir",
+                            "audio": "../sounds/orcs/rokhan/rokhanpissed3.wav"
+                        },
+                        {
+                            "texto": "Hacer un collage de algunos amiguitos nativos, llamarlo ramillete de enanos",
+                            "audio": "../sounds/orcs/rokhan/rokhanpissed4.wav"
+                        },
+                        {
+                            "texto": "¿Qué querer decir por qué yo hablar raro?, ¡yo hablar como un troll!, yo jurar, todos hablar igual",
+                            "audio": "../sounds/orcs/rokhan/rokhanpissed5.wav"
+                        },
+                        {
+                            "texto": "Muerte ser un gran viaje, hermano",
+                            "audio": "../sounds/orcs/rokhan/rokhanready1.wav"
+                        },
+                        {
+                            "texto": "A'gouney'gugu!",
+                            "audio": "../sounds/orcs/rokhan/rokhanwarcry1.wav"
+                        },
+                        {
+                            "texto": "Yo oírte tío",
+                            "audio": "../sounds/orcs/rokhan/rokhanwhat1.wav"
+                        },
+                        {
+                            "texto": "Don't worry, be happy",
+                            "audio": "../sounds/orcs/rokhan/rokhanwhat2.wav"
+                        },
+                        {
+                            "texto": "Estamos que nos salimos",
+                            "audio": "../sounds/orcs/rokhan/rokhanwhat3.wav"
+                        },
+                        {
+                            "texto": "Estoy en el Jardín del Eden",
+                            "audio": "../sounds/orcs/rokhan/rokhanwhat4.wav"
+                        },
+                        {
+                            "texto": "Taz'dingo",
+                            "audio": "../sounds/orcs/rokhan/rokhanyes1.wav"
+                        },
+                        {
+                            "texto": "Tú, juguetón",
+                            "audio": "../sounds/orcs/rokhan/rokhanyes2.wav"
+                        },
+                        {
+                            "texto": "Te entiendo hermano",
+                            "audio": "../sounds/orcs/rokhan/rokhanyes3.wav"
+                        },
+                        {
+                            "texto": "Dulce",
+                            "audio": "../sounds/orcs/rokhan/rokhanyes4.wav"
+                        },
+                        {
+                            "texto": "Ser un placer",
+                            "audio": "../sounds/orcs/rokhan/rokhanyesattack1.wav"
+                        },
+                        {
+                            "texto": "Por la tribu Darkspear",
+                            "audio": "../sounds/orcs/rokhan/rokhanyesattack2.wav"
+                        },
+                        {
+                            "texto": "Rodar cabezas",
+                            "audio": "../sounds/orcs/rokhan/rokhanyesattack3.wav"
+                        },
+                        {
+                            "texto": "¡Ninguna piedad!",
+                            "audio": "../sounds/orcs/rokhan/rokhanyesattack4.wav"
+                        }
+                    ]
                 },
                 "jefeDeGuerraOrco": {
                     "nombre": "Jefe De Guerra Orco",
                     "icono": "../img/unitIcon/BTNChaosWarlord.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "¿Te cuento un chiste?",
+                            "audio": "../sounds/orcs/jefeDeGuerraOrco/warlordpissed1.wav"
+                        },
+                        {
+                            "texto": "Lo siento, no tengo nada",
+                            "audio": "../sounds/orcs/jefeDeGuerraOrco/warlordpissed2.wav"
+                        },
+                        {
+                            "texto": "¡Muerte a los enemigos de la horda!",
+                            "audio": "../sounds/orcs/jefeDeGuerraOrco/warlordready1.wav"
+                        },
+                        {
+                            "texto": "Por la victoria",
+                            "audio": "../sounds/orcs/jefeDeGuerraOrco/warlordwarcry1.wav"
+                        },
+                        {
+                            "texto": "¿Qué deseas?",
+                            "audio": "../sounds/orcs/jefeDeGuerraOrco/warlordwhat1.wav"
+                        },
+                        {
+                            "texto": "A sus ordenes",
+                            "audio": "../sounds/orcs/jefeDeGuerraOrco/warlordwhat2.wav"
+                        },
+                        {
+                            "texto": "Listo para la batalla",
+                            "audio": "../sounds/orcs/jefeDeGuerraOrco/warlordwhat3.wav"
+                        },
+                        {
+                            "texto": "¡Sí!",
+                            "audio": "../sounds/orcs/jefeDeGuerraOrco/warlordyes1.wav"
+                        },
+                        {
+                            "texto": "Perfecto",
+                            "audio": "../sounds/orcs/jefeDeGuerraOrco/warlordyes2.wav"
+                        },
+                        {
+                            "texto": "¡Muy buena!",
+                            "audio": "../sounds/orcs/jefeDeGuerraOrco/warlordyes3.wav"
+                        },
+                        {
+                            "texto": "La sangre teñirá de rojo la tierra",
+                            "audio": "../sounds/orcs/jefeDeGuerraOrco/warlordyesattack1.wav"
+                        },
+                        {
+                            "texto": "¡Por la horda!",
+                            "audio": "../sounds/orcs/jefeDeGuerraOrco/warlordyesattack3.wav"
+                        },
+                        {
+                            "texto": "Cabalgamos",
+                            "audio": "../sounds/orcs/jefeDeGuerraOrco/warlordyesattack4.wav"
+                        },
+                        {
+                            "texto": "Cabalguemos",
+                            "audio": "../sounds/orcs/jefeDeGuerraOrco/warlordyesattack5.wav"
+                        }
+                    ]
                 },
                 "tauren": {
                     "nombre": "Tauren",
                     "icono": "../img/unitIcon/BTNTauren.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "No me empujes que te doy un meneo de cuernos",
+                            "audio": "../sounds/orcs/tauren/taurenpissed1.wav"
+                        },
+                        {
+                            "texto": "¡Eh toro!",
+                            "audio": "../sounds/orcs/tauren/taurenpissed2.wav"
+                        },
+                        {
+                            "texto": "¡Quieres leche?",
+                            "audio": "../sounds/orcs/tauren/taurenpissed3.wav"
+                        },
+                        {
+                            "texto": "Cuate aquí hay tomate",
+                            "audio": "../sounds/orcs/tauren/taurenpissed4.wav"
+                        },
+                        {
+                            "texto": "eh, ¿Qué son esas letras grabadas en mi trasero?",
+                            "audio": "../sounds/orcs/tauren/taurenpissed5.wav"
+                        },
+                        {
+                            "texto": "Olé",
+                            "audio": "../sounds/orcs/tauren/taurenpissed6.wav"
+                        },
+                        {
+                            "texto": "Lo siento",
+                            "audio": "../sounds/orcs/tauren/taurenpissed7.wav"
+                        },
+                        {
+                            "texto": "Que los ancestros me protejan",
+                            "audio": "../sounds/orcs/tauren/taurenready1.wav"
+                        },
+                        {
+                            "texto": "(Gruñido)",
+                            "audio": "../sounds/orcs/tauren/taurenwarcry1.wav"
+                        },
+                        {
+                            "texto": "Provócalo",
+                            "audio": "../sounds/orcs/tauren/taurenwhat1.wav"
+                        },
+                        {
+                            "texto": "Puedo ayudar",
+                            "audio": "../sounds/orcs/tauren/taurenwhat2.wav"
+                        },
+                        {
+                            "texto": "¡¿Cómo, ahora?!",
+                            "audio": "../sounds/orcs/tauren/taurenwhat3.wav"
+                        },
+                        {
+                            "texto": "Por las tribus",
+                            "audio": "../sounds/orcs/tauren/taurenyes1.wav"
+                        },
+                        {
+                            "texto": "Inmediatamente",
+                            "audio": "../sounds/orcs/tauren/taurenyes2.wav"
+                        },
+                        {
+                            "texto": "Bien hecho",
+                            "audio": "../sounds/orcs/tauren/taurenyes3.wav"
+                        },
+                        {
+                            "texto": "¡Muerte a los enemigos de la horda!",
+                            "audio": "../sounds/orcs/tauren/taurenyesattack1.wav"
+                        },
+                        {
+                            "texto": "¡Muerte al enemigo!",
+                            "audio": "../sounds/orcs/tauren/taurenyesattack2.wav"
+                        },
+                        {
+                            "texto": "Empezad a correr",
+                            "audio": "../sounds/orcs/tauren/taurenyesattack3.wav"
+                        }
+                    ]
                 },
                 "samuro": {
                     "nombre": "Samuro",
                     "icono": "../img/unitIcon/BTNHeroBlademaster.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "Throm'ka hermano, soy Samuro...",
+                            "audio": "../sounds/orcs/samuro/d12samuro03.mp3"
+                        },
+                        {
+                            "texto": "Listo para probar otra vez, esta vez ni siquiera me verán llegar",
+                            "audio": "../sounds/orcs/samuro/d12samuro04.mp3"
+                        }
+                    ]
                 },
                 "espirituCaminante": {
                     "nombre": "Espíritu Caminante",
                     "icono": "../img/unitIcon/BTNSpiritWalker.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "La muerte, no es el final",
+                            "audio": "../sounds/orcs/espirituCaminante/whitetaurenpissed1.wav"
+                        },
+                        {
+                            "texto": "Somos todos espíritus en el mundo material",
+                            "audio": "../sounds/orcs/espirituCaminante/whitetaurenpissed2.wav"
+                        },
+                        {
+                            "texto": "Ya digo yo que vais a volverme loco aquí arriba",
+                            "audio": "../sounds/orcs/espirituCaminante/whitetaurenpissed3.wav"
+                        },
+                        {
+                            "texto": "Mis cascos y tú culo tienen una cita",
+                            "audio": "../sounds/orcs/espirituCaminante/whitetaurenpissed4.wav"
+                        },
+                        {
+                            "texto": "¡Temed mi mugido de furia!, Moo",
+                            "audio": "../sounds/orcs/espirituCaminante/whitetaurenpissed5.wav"
+                        },
+                        {
+                            "texto": "Si, los espíritus me están hablando..",
+                            "audio": "../sounds/orcs/espirituCaminante/whitetaurenpissed6.wav"
+                        },
+                        {
+                            "texto": "Los espíritus de la tierra me guían",
+                            "audio": "../sounds/orcs/espirituCaminante/whitetaurenready1.wav"
+                        },
+                        {
+                            "texto": "Habéis atraído la furia de los ancestros",
+                            "audio": "../sounds/orcs/espirituCaminante/whitetaurenwarcry1.wav"
+                        },
+                        {
+                            "texto": "Los espíritus me rodean",
+                            "audio": "../sounds/orcs/espirituCaminante/whitetaurenwhat1.wav"
+                        },
+                        {
+                            "texto": "Respondo a la llamada",
+                            "audio": "../sounds/orcs/espirituCaminante/whitetaurenwhat2.wav"
+                        },
+                        {
+                            "texto": "¿Qué te preocupa?",
+                            "audio": "../sounds/orcs/espirituCaminante/whitetaurenwhat3.wav"
+                        },
+                        {
+                            "texto": "Esto lo he soñado",
+                            "audio": "../sounds/orcs/espirituCaminante/whitetaurenwhat4.wav"
+                        },
+                        {
+                            "texto": "Soy uno con la tierra",
+                            "audio": "../sounds/orcs/espirituCaminante/whitetaurenwhat5.wav"
+                        },
+                        {
+                            "texto": "Tal y como predije",
+                            "audio": "../sounds/orcs/espirituCaminante/whitetaurenyes1.wav"
+                        },
+                        {
+                            "texto": "Nag'grada'baash",
+                            "audio": "../sounds/orcs/espirituCaminante/whitetaurenyes2.wav"
+                        },
+                        {
+                            "texto": "Ya veo",
+                            "audio": "../sounds/orcs/espirituCaminante/whitetaurenyes3.wav"
+                        },
+                        {
+                            "texto": "Es el destino",
+                            "audio": "../sounds/orcs/espirituCaminante/whitetaurenyes4.wav"
+                        },
+                        {
+                            "texto": "Madre tierra, guíame",
+                            "audio": "../sounds/orcs/espirituCaminante/whitetaurenyes5.wav"
+                        },
+                        {
+                            "texto": "¡Vuelve a la tierra!",
+                            "audio": "../sounds/orcs/espirituCaminante/whitetaurenyesattack1.wav"
+                        },
+                        {
+                            "texto": "¡Pisoteadles la cabeza!",
+                            "audio": "../sounds/orcs/espirituCaminante/whitetaurenyesattack2.wav"
+                        },
+                        {
+                            "texto": "¡Chouk'taga'loush!",
+                            "audio": "../sounds/orcs/espirituCaminante/whitetaurenyesattack3.wav"
+                        }
+                    ]
                 },
                 "jineteDeViento": {
                     "nombre": "Jinete De Viento",
                     "icono": "../img/unitIcon/BTNWyvernRider.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "Peter, puedo volar",
+                            "audio": "../sounds/orcs/jineteDeViento/wyvernriderpissed1.wav"
+                        },
+                        {
+                            "texto": "¡Puedo ver mi casa desde aquí!",
+                            "audio": "../sounds/orcs/jineteDeViento/wyvernriderpissed2.wav"
+                        },
+                        {
+                            "texto": "¡La mejor forma de volar!",
+                            "audio": "../sounds/orcs/jineteDeViento/wyvernriderpissed3.wav"
+                        },
+                        {
+                            "texto": "¡Flash, aha!",
+                            "audio": "../sounds/orcs/jineteDeViento/wyvernriderpissed5.wav"
+                        },
+                        {
+                            "texto": "Déjanos llevarte a los cielos",
+                            "audio": "../sounds/orcs/jineteDeViento/wyvernriderpissed6.wav"
+                        },
+                        {
+                            "texto": "¡Mirad, ¿es un pájaro?, ¿es supercoco?, soy yo!",
+                            "audio": "../sounds/orcs/jineteDeViento/wyvernriderpissed7.wav"
+                        },
+                        {
+                            "texto": "¡Listo para volar, señor!",
+                            "audio": "../sounds/orcs/jineteDeViento/wyvernriderready1.wav"
+                        },
+                        {
+                            "texto": "¡Muerte a los enemigos de la horda!",
+                            "audio": "../sounds/orcs/jineteDeViento/wyvernriderwarcry1.wav"
+                        },
+                        {
+                            "texto": "¡¿Hay enemigos arriba?!",
+                            "audio": "../sounds/orcs/jineteDeViento/wyvernriderwhat1.wav"
+                        },
+                        {
+                            "texto": "¡On'davo!",
+                            "audio": "../sounds/orcs/jineteDeViento/wyvernriderwhat2.wav"
+                        },
+                        {
+                            "texto": "Hable, jefe",
+                            "audio": "../sounds/orcs/jineteDeViento/wyvernriderwhat3.wav"
+                        },
+                        {
+                            "texto": "Necesito ordenes",
+                            "audio": "../sounds/orcs/jineteDeViento/wyvernriderwhat4.wav"
+                        },
+                        {
+                            "texto": "¡A las alas!",
+                            "audio": "../sounds/orcs/jineteDeViento/wyvernrideryes1.wav"
+                        },
+                        {
+                            "texto": "A volar",
+                            "audio": "../sounds/orcs/jineteDeViento/wyvernrideryes2.wav"
+                        },
+                        {
+                            "texto": "Arriba y abajo",
+                            "audio": "../sounds/orcs/jineteDeViento/wyvernrideryes3.wav"
+                        },
+                        {
+                            "texto": "¡Al agua!",
+                            "audio": "../sounds/orcs/jineteDeViento/wyvernrideryesattack1.wav"
+                        },
+                        {
+                            "texto": "La muerte vive arriba",
+                            "audio": "../sounds/orcs/jineteDeViento/wyvernrideryesattack2.wav"
+                        },
+                        {
+                            "texto": "¡Victoria a la horda!",
+                            "audio": "../sounds/orcs/jineteDeViento/wyvernrideryesattack3.wav"
+                        },
+                        {
+                            "texto": "¡Por la gloria de la horda!",
+                            "audio": "../sounds/orcs/jineteDeViento/wyvernrideryesattack4.wav"
+                        }
+                    ]
                 },
                 "cairne": {
                     "nombre": "Cairne Bloodhoof",
                     "icono": "../img/unitIcon/BTNHeroTaurenChieftain.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "No acabarán nunca los problemas",
+                            "audio": "../sounds/orcs/cairne/cairnepissed1.wav"
+                        },
+                        {
+                            "texto": "El joven jefe esta sobrecargado",
+                            "audio": "../sounds/orcs/cairne/CairnePissed2.wav"
+                        },
+                        {
+                            "texto": "La madre tierra nos sonríe",
+                            "audio": "../sounds/orcs/cairne/cairnepissed3.wav"
+                        },
+                        {
+                            "texto": "Mi tribu es digna y fuerte",
+                            "audio": "../sounds/orcs/cairne/cairnepissed4.wav"
+                        },
+                        {
+                            "texto": "Rezo para que este viejo cuerpo no me falle",
+                            "audio": "../sounds/orcs/cairne/cairnepissed5.wav"
+                        },
+                        {
+                            "texto": "¡Por las tribus!",
+                            "audio": "../sounds/orcs/cairne/CairneWarcry1.wav"
+                        },
+                        {
+                            "texto": "Se acerca una tormenta",
+                            "audio": "../sounds/orcs/cairne/cairnewhat1.wav"
+                        },
+                        {
+                            "texto": "Me duelen mis viejos huesos",
+                            "audio": "../sounds/orcs/cairne/CairneWhat2.wav"
+                        },
+                        {
+                            "texto": "Anímate, joven",
+                            "audio": "../sounds/orcs/cairne/cairnewhat3.wav"
+                        },
+                        {
+                            "texto": "La madre tierra está cerca",
+                            "audio": "../sounds/orcs/cairne/cairnewhat4.wav"
+                        },
+                        {
+                            "texto": "Precisamente",
+                            "audio": "../sounds/orcs/cairne/cairneyes1.wav"
+                        },
+                        {
+                            "texto": "Ishnu'porah",
+                            "audio": "../sounds/orcs/cairne/cairneyes2.wav"
+                        },
+                        {
+                            "texto": "Con mucho gusto",
+                            "audio": "../sounds/orcs/cairne/cairneyes3.wav"
+                        },
+                        {
+                            "texto": "Eya'zhush'amen",
+                            "audio": "../sounds/orcs/cairne/cairneyes4.wav"
+                        },
+                        {
+                            "texto": "Ishne'alo'porah",
+                            "audio": "../sounds/orcs/cairne/cairneyesattack1.wav"
+                        },
+                        {
+                            "texto": "Por el honor",
+                            "audio": "../sounds/orcs/cairne/cairneyesattack2.wav"
+                        },
+                        {
+                            "texto": "Soy Cairne, jefe de los Bloodhoof taurens, vosotros pieles verdes combatís con ferocidad y valor, me intrigáis",
+                            "audio": "../sounds/orcs/cairne/o01cairne23.mp3"
+                        },
+                        {
+                            "texto": "Tú y tu pueblo me intrigáis joven Thrall, estaremos encantados de que os unáis a nosotros",
+                            "audio": "../sounds/orcs/cairne/o01cairne39.mp3"
+                        },
+                        {
+                            "texto": "¡Mantened las posiciones, debemos proteger a los kodos!",
+                            "audio": "../sounds/orcs/cairne/o02cairne11.mp3"
+                        },
+                        {
+                            "texto": "Ve con honor, joven jefe, que la madre tierra te sonría",
+                            "audio": "../sounds/orcs/cairne/o02cairne32.mp3"
+                        }
+                    ]
                 },
                 "incursor": {
                     "nombre": "Incursor",
                     "icono": "../img/unitIcon/BTNRaider.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "Piltrafilla",
+                            "audio": "../sounds/orcs/incursor/wolfriderpissed1.wav"
+                        },
+                        {
+                            "texto": "Estas molestando a mi perro",
+                            "audio": "../sounds/orcs/incursor/wolfriderpissed2.wav"
+                        },
+                        {
+                            "texto": "¿A qué huele?, oh, perro malo",
+                            "audio": "../sounds/orcs/incursor/wolfriderpissed3.wav"
+                        },
+                        {
+                            "texto": "Tengo más hambre que el lobo de caperucita roja",
+                            "audio": "../sounds/orcs/incursor/wolfriderpissed4.wav"
+                        },
+                        {
+                            "texto": "¡Listos para cabalgar!",
+                            "audio": "../sounds/orcs/incursor/wolfriderready1.wav"
+                        },
+                        {
+                            "texto": "¡Por la gloria del jefe!",
+                            "audio": "../sounds/orcs/incursor/wolfriderwarcry1.wav"
+                        },
+                        {
+                            "texto": "¿Sí, jefe?",
+                            "audio": "../sounds/orcs/incursor/wolfriderwhat1.wav"
+                        },
+                        {
+                            "texto": "Mmm",
+                            "audio": "../sounds/orcs/incursor/wolfriderwhat2.wav"
+                        },
+                        {
+                            "texto": "¿Necesitas algo?",
+                            "audio": "../sounds/orcs/incursor/wolfriderwhat3.wav"
+                        },
+                        {
+                            "texto": "Di la palabra",
+                            "audio": "../sounds/orcs/incursor/wolfriderwhat4.wav"
+                        },
+                        {
+                            "texto": "No problemo",
+                            "audio": "../sounds/orcs/incursor/wolfrideryes1.wav"
+                        },
+                        {
+                            "texto": "¡Yuju!",
+                            "audio": "../sounds/orcs/incursor/wolfrideryes2.wav"
+                        },
+                        {
+                            "texto": "¡Vamos!",
+                            "audio": "../sounds/orcs/incursor/wolfrideryes3.wav"
+                        },
+                        {
+                            "texto": "En marcha",
+                            "audio": "../sounds/orcs/incursor/wolfrideryes4.wav"
+                        },
+                        {
+                            "texto": "Acaba con ellos",
+                            "audio": "../sounds/orcs/incursor/wolfrideryesattack1.wav"
+                        },
+                        {
+                            "texto": "¡Prueba mi acero!",
+                            "audio": "../sounds/orcs/incursor/wolfrideryesattack2.wav"
+                        },
+                        {
+                            "texto": "Por Doomhammer",
+                            "audio": "../sounds/orcs/incursor/wolfrideryesattack3.wav"
+                        }
+                    ]
                 },
                 "grommash": {
                     "nombre": "Grommash Hellscream",
                     "icono": "../img/unitIcon/BTNHellScream.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "Los Warsong son superiores",
+                            "audio": "../sounds/orcs/gromm/GromPissed1.wav"
+                        },
+                        {
+                            "texto": "El destino esta cerca",
+                            "audio": "../sounds/orcs/gromm/grompissed2.wav"
+                        },
+                        {
+                            "texto": "Ahora que ha dejado de llover lo veo todo más claro",
+                            "audio": "../sounds/orcs/gromm/GromPissed3.wav"
+                        },
+                        {
+                            "texto": "¡Sentid la furia de los Warsong!",
+                            "audio": "../sounds/orcs/gromm/gromwarcry1.wav"
+                        },
+                        {
+                            "texto": "¿Jefe?",
+                            "audio": "../sounds/orcs/gromm/gromwhat1.wav"
+                        },
+                        {
+                            "texto": "No puedo esperar más",
+                            "audio": "../sounds/orcs/gromm/gromwhat3.wav"
+                        },
+                        {
+                            "texto": "Lo pensaré",
+                            "audio": "../sounds/orcs/gromm/gromyes1.wav"
+                        },
+                        {
+                            "texto": "Lo que digáis",
+                            "audio": "../sounds/orcs/gromm/gromyes2.wav"
+                        },
+                        {
+                            "texto": "Finalmente",
+                            "audio": "../sounds/orcs/gromm/gromyes3.wav"
+                        },
+                        {
+                            "texto": "Nadie sobrevivirá",
+                            "audio": "../sounds/orcs/gromm/gromyesattack1.wav"
+                        },
+                        {
+                            "texto": "¡UUAAGH!",
+                            "audio": "../sounds/orcs/gromm/gromyesattack2.wav"
+                        },
+                        {
+                            "texto": "Como digas, jefe",
+                            "audio": "../sounds/orcs/gromm/o03grom11.mp3"
+                        },
+                        {
+                            "texto": "¡No me sermonees, cachorrillo, esos desgraciados merecían morir!; ¿No lo sientes Thrall?, es como en los viejos tiempos, los demonios están cerca",
+                            "audio": "../sounds/orcs/gromm/o03grom24.mp3"
+                        },
+                        {
+                            "texto": "Lo siento Thrall, tienes razón, yo, yo puedo controlarme",
+                            "audio": "../sounds/orcs/gromm/o03grom26.mp3"
+                        },
+                        {
+                            "texto": "¡Mentecato, cobarde! Nada es invencible. Si queremos vivir, ese Cenarius tendrá que morir",
+                            "audio": "../sounds/orcs/gromm/o05grom18.mp3"
+                        },
+                        {
+                            "texto": "El semidios ha caído, ¡los Warsong son superiores!",
+                            "audio": "../sounds/orcs/gromm/o05grom38.mp3"
+                        },
+                        {
+                            "texto": "Thrall, ahora lo veo todo claro. Lo siento, lo siento mucho",
+                            "audio": "../sounds/orcs/gromm/o08grom33.mp3"
+                        },
+                        {
+                            "texto": "Estoy bien hermanito, por suerte solo han herido mi orgullo",
+                            "audio": "../sounds/orcs/gromm/t02grom060.mp3"
+                        }
+                    ]
                 },
                 "maestroDeLasEspadas": {
                     "nombre": "Maestro De Las Espadas",
                     "icono": "../img/unitIcon/BTNHeroBlademaster.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "Intenta quitarme los guijarros de la mano, pequeño saltamontes",
+                            "audio": "../sounds/orcs/maestroDeLasEspadas/heroblademasterpissed1.wav"
+                        },
+                        {
+                            "texto": "Mi espada puede traspasar el acero y trocea los tomates que es una maravilla",
+                            "audio": "../sounds/orcs/maestroDeLasEspadas/heroblademasterpissed2.wav"
+                        },
+                        {
+                            "texto": "Dos cuchillas para un apurado perfecto",
+                            "audio": "../sounds/orcs/maestroDeLasEspadas/heroblademasterpissed3.wav"
+                        },
+                        {
+                            "texto": "¿Wassaabi?",
+                            "audio": "../sounds/orcs/maestroDeLasEspadas/heroblademasterpissed4.wav"
+                        },
+                        {
+                            "texto": "Mi espada ansía venganza",
+                            "audio": "../sounds/orcs/maestroDeLasEspadas/heroblademasterready1.wav"
+                        },
+                        {
+                            "texto": "¡Por la espada de fuego!",
+                            "audio": "../sounds/orcs/maestroDeLasEspadas/heroblademasterwarcry1.wav"
+                        },
+                        {
+                            "texto": "Si, señor",
+                            "audio": "../sounds/orcs/maestroDeLasEspadas/heroblademasterwhat1.wav"
+                        },
+                        {
+                            "texto": "¿Algo para mí?",
+                            "audio": "../sounds/orcs/maestroDeLasEspadas/heroblademasterwhat2.wav"
+                        },
+                        {
+                            "texto": "A tu disposición",
+                            "audio": "../sounds/orcs/maestroDeLasEspadas/heroblademasterwhat3.wav"
+                        },
+                        {
+                            "texto": "Ooh",
+                            "audio": "../sounds/orcs/maestroDeLasEspadas/heroblademasterwhat4.wav"
+                        },
+                        {
+                            "texto": "Yo escucho y obedezco",
+                            "audio": "../sounds/orcs/maestroDeLasEspadas/heroblademasteryes1.wav"
+                        },
+                        {
+                            "texto": "¡Hah!",
+                            "audio": "../sounds/orcs/maestroDeLasEspadas/heroblademasteryes2.wav"
+                        },
+                        {
+                            "texto": "¡Sí!",
+                            "audio": "../sounds/orcs/maestroDeLasEspadas/heroblademasteryes3.wav"
+                        },
+                        {
+                            "texto": "Una excelente lección",
+                            "audio": "../sounds/orcs/maestroDeLasEspadas/heroblademasteryes4.wav"
+                        },
+                        {
+                            "texto": "¡Haiisu!",
+                            "audio": "../sounds/orcs/maestroDeLasEspadas/heroblademasteryesattack1.wav"
+                        },
+                        {
+                            "texto": "¡Ha!",
+                            "audio": "../sounds/orcs/maestroDeLasEspadas/heroblademasteryesattack2.wav"
+                        },
+                        {
+                            "texto": "¡Muerde el acero!",
+                            "audio": "../sounds/orcs/maestroDeLasEspadas/heroblademasteryesattack3.wav"
+                        }
+                    ]
                 },
                 "nazgrel": {
                     "nombre": "Nazgrel",
                     "icono": "../img/unitIcon/BTNRaider.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "Saludos, guerrero. Soy Nazgrel, capitán de las fuerzas de seguridad del jefe. Hemos tenido problemas con unas criaturas indígenas que atacaban nuestras fronteras. Quizás puedas ayudarnos",
+                            "audio": "../sounds/orcs/nazgrel/d01nazgrel01.mp3"
+                        },
+                        {
+                            "texto": "He oído hablar de los barcos humanos jefe, ¿cuáles son tus ordenes?",
+                            "audio": "../sounds/orcs/nazgrel/d08nazgrel01.mp3"
+                        },
+                        {
+                            "texto": "¿Y si son hostiles, jefe?",
+                            "audio": "../sounds/orcs/nazgrel/d08nazgrel03.mp3"
+                        },
+                        {
+                            "texto": "¡Esa escoria humana pagará caro por esto, sangre por sangre, vida por vida, Lok'tar ogar!",
+                            "audio": "../sounds/orcs/nazgrel/d08nazgrel06.mp3"
+                        },
+                        {
+                            "texto": "¡Venid perros humanos, probad la ira de la horda!",
+                            "audio": "../sounds/orcs/nazgrel/d08nazgrel09.mp3"
+                        },
+                        {
+                            "texto": "Le dije a Thrall que los humanos están invadiendo nuestras tierras",
+                            "audio": "../sounds/orcs/nazgrel/nazgrelpissed1.wav"
+                        },
+                        {
+                            "texto": "No me fío de ellos en absoluto",
+                            "audio": "../sounds/orcs/nazgrel/nazgrelpissed2.wav"
+                        },
+                        {
+                            "texto": "La horda está en deuda contigo",
+                            "audio": "../sounds/orcs/nazgrel/nazgrelready1.wav"
+                        },
+                        {
+                            "texto": "¡Prueba la colera de la horda!",
+                            "audio": "../sounds/orcs/nazgrel/nazgrelwarcry1.wav"
+                        },
+                        {
+                            "texto": "Hay poco tiempo, guerrero",
+                            "audio": "../sounds/orcs/nazgrel/nazgrelwhat1.wav"
+                        },
+                        {
+                            "texto": "¡¿Cuáles son tus ordenes?!",
+                            "audio": "../sounds/orcs/nazgrel/nazgrelwhat2.wav"
+                        },
+                        {
+                            "texto": "Haz hecho bien",
+                            "audio": "../sounds/orcs/nazgrel/nazgrelyes1.wav"
+                        },
+                        {
+                            "texto": "¡Vamos allá!",
+                            "audio": "../sounds/orcs/nazgrel/nazgrelyes2.wav"
+                        },
+                        {
+                            "texto": "¡Sangre por sangre!",
+                            "audio": "../sounds/orcs/nazgrel/nazgrelyesattack1.wav"
+                        },
+                        {
+                            "texto": "¡Lok'tar ogar!",
+                            "audio": "../sounds/orcs/nazgrel/nazgrelyesattack2.wav"
+                        },
+                        {
+                            "texto": "¡Vida por vida!",
+                            "audio": "../sounds/orcs/nazgrel/nazgrelyesattack3.wav"
+                        }
+                    ]
                 },
                 "vidente": {
                     "nombre": "Vidente",
                     "icono": "../img/unitIcon/BTNHeroFarseer.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "Veo muertos",
+                            "audio": "../sounds/orcs/vidente/herofarseerpissed1.wav"
+                        },
+                        {
+                            "texto": "¿Has probado ya los besos de tornillo?",
+                            "audio": "../sounds/orcs/vidente/herofarseerpissed2.wav"
+                        },
+                        {
+                            "texto": "Concéntrate y repite la pregunta",
+                            "audio": "../sounds/orcs/vidente/herofarseerpissed3.wav"
+                        },
+                        {
+                            "texto": "El futuro no es muy alentador",
+                            "audio": "../sounds/orcs/vidente/herofarseerpissed4.wav"
+                        },
+                        {
+                            "texto": "Respuesta poco clara, inténtalo de nuevo",
+                            "audio": "../sounds/orcs/vidente/herofarseerpissed5.wav"
+                        },
+                        {
+                            "texto": "El futuro es nuestro",
+                            "audio": "../sounds/orcs/vidente/herofarseerready1.wav"
+                        },
+                        {
+                            "texto": "¡Espíritus de la tierra y la tormenta, sin piedad!",
+                            "audio": "../sounds/orcs/vidente/herofarseerwarcry1.wav"
+                        },
+                        {
+                            "texto": "Ver es creer",
+                            "audio": "../sounds/orcs/vidente/herofarseerwhat1.wav"
+                        },
+                        {
+                            "texto": "El destino nos espera",
+                            "audio": "../sounds/orcs/vidente/herofarseerwhat2.wav"
+                        },
+                        {
+                            "texto": "Mis ojos están abiertos",
+                            "audio": "../sounds/orcs/vidente/herofarseerwhat3.wav"
+                        },
+                        {
+                            "texto": "¿Necesitas mi consejo?",
+                            "audio": "../sounds/orcs/vidente/herofarseerwhat4.wav"
+                        },
+                        {
+                            "texto": "Ya veo",
+                            "audio": "../sounds/orcs/vidente/herofarseeryes1.wav"
+                        },
+                        {
+                            "texto": "Por supuesto",
+                            "audio": "../sounds/orcs/vidente/herofarseeryes2.wav"
+                        },
+                        {
+                            "texto": "Cuidado",
+                            "audio": "../sounds/orcs/vidente/herofarseeryes3.wav"
+                        },
+                        {
+                            "texto": "Es cierto",
+                            "audio": "../sounds/orcs/vidente/herofarseeryes4.wav"
+                        },
+                        {
+                            "texto": "¡Ataque!",
+                            "audio": "../sounds/orcs/vidente/herofarseeryesattack1.wav"
+                        },
+                        {
+                            "texto": "Con cuidado",
+                            "audio": "../sounds/orcs/vidente/herofarseeryesattack2.wav"
+                        },
+                        {
+                            "texto": "¡Golpe!",
+                            "audio": "../sounds/orcs/vidente/herofarseeryesattack3.wav"
+                        }
+                    ]
                 },
-                "CazadorDeSombras": {
+                "cazadorDeSombras": {
                     "nombre": "Cazador De Sombras",
                     "icono": "../img/unitIcon/BTNShadowHunter.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "Dale caña, colega",
+                            "audio": "../sounds/orcs/cazadorDeSombras/shadowhunterpissed1.wav"
+                        },
+                        {
+                            "texto": "El comandante es estúpido",
+                            "audio": "../sounds/orcs/cazadorDeSombras/shadowhunterpissed2.wav"
+                        },
+                        {
+                            "texto": "Llámame fari, rastafari",
+                            "audio": "../sounds/orcs/cazadorDeSombras/shadowhunterpissed3.wav"
+                        },
+                        {
+                            "texto": "Eres el alma más mala del oeste tío",
+                            "audio": "../sounds/orcs/cazadorDeSombras/shadowhunterpissed4.wav"
+                        },
+                        {
+                            "texto": "Humanos, creen que lo saben todo",
+                            "audio": "../sounds/orcs/cazadorDeSombras/shadowhunterpissed5.wav"
+                        },
+                        {
+                            "texto": "Te falta disciplina",
+                            "audio": "../sounds/orcs/cazadorDeSombras/shadowhunterpissed6.wav"
+                        },
+                        {
+                            "texto": "Deja de gimotear",
+                            "audio": "../sounds/orcs/cazadorDeSombras/shadowhunterpissed7.wav"
+                        },
+                        {
+                            "texto": "Mírame, yo soy feliz",
+                            "audio": "../sounds/orcs/cazadorDeSombras/shadowhunterpissed8.wav"
+                        },
+                        {
+                            "texto": "Oh baby",
+                            "audio": "../sounds/orcs/cazadorDeSombras/shadowhunterpissed9.wav"
+                        },
+                        {
+                            "texto": "¿Quieres ver algo qué da miedo de verdad?",
+                            "audio": "../sounds/orcs/cazadorDeSombras/shadowhunterready1.wav"
+                        },
+                        {
+                            "texto": "Es la hora de la locura, tío",
+                            "audio": "../sounds/orcs/cazadorDeSombras/shadowhunterwarcry1.wav"
+                        },
+                        {
+                            "texto": "¿A quién mato primero?",
+                            "audio": "../sounds/orcs/cazadorDeSombras/shadowhunterwhat1.wav"
+                        },
+                        {
+                            "texto": "¿Dónde se esconden los enemigos?",
+                            "audio": "../sounds/orcs/cazadorDeSombras/shadowhunterwhat2.wav"
+                        },
+                        {
+                            "texto": "Usa mi poder",
+                            "audio": "../sounds/orcs/cazadorDeSombras/shadowhunterwhat3.wav"
+                        },
+                        {
+                            "texto": "Dirige mi espada",
+                            "audio": "../sounds/orcs/cazadorDeSombras/shadowhunterwhat4.wav"
+                        },
+                        {
+                            "texto": "¿Quién ser mi próxima victima?",
+                            "audio": "../sounds/orcs/cazadorDeSombras/shadowhunterwhat5.wav"
+                        },
+                        {
+                            "texto": "Muévete más rápido",
+                            "audio": "../sounds/orcs/cazadorDeSombras/shadowhunteryes1.wav"
+                        },
+                        {
+                            "texto": "Ser un placer",
+                            "audio": "../sounds/orcs/cazadorDeSombras/shadowhunteryes2.wav"
+                        },
+                        {
+                            "texto": "Bien",
+                            "audio": "../sounds/orcs/cazadorDeSombras/shadowhunteryes3.wav"
+                        },
+                        {
+                            "texto": "Taz'dingo tío",
+                            "audio": "../sounds/orcs/cazadorDeSombras/shadowhunteryes4.wav"
+                        },
+                        {
+                            "texto": "Estamos que nos salimos",
+                            "audio": "../sounds/orcs/cazadorDeSombras/shadowhunteryes5.wav"
+                        },
+                        {
+                            "texto": "Sí, tío",
+                            "audio": "../sounds/orcs/cazadorDeSombras/shadowhunteryes7.wav"
+                        },
+                        {
+                            "texto": "Mi espada estar sedienta",
+                            "audio": "../sounds/orcs/cazadorDeSombras/shadowhunteryesattack1.wav"
+                        },
+                        {
+                            "texto": "Me dan pena los tontos",
+                            "audio": "../sounds/orcs/cazadorDeSombras/shadowhunteryesattack2.wav"
+                        },
+                        {
+                            "texto": "Matar ser fácil",
+                            "audio": "../sounds/orcs/cazadorDeSombras/shadowhunteryesattack3.wav"
+                        }
+                    ]
                 },
                 "jineteDeMurcielagoTroll": {
                     "nombre": "Jinete De Murciélago Troll",
                     "icono": "../img/unitIcon/BTNTrollBatRider.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "Eh cállate, el murciélago no oye por donde va",
+                            "audio": "../sounds/orcs/jineteDeMurcielagoTroll/trollbatriderpissed1.wav"
+                        },
+                        {
+                            "texto": "Puedo ver tu casa, ¡en llamas!",
+                            "audio": "../sounds/orcs/jineteDeMurcielagoTroll/trollbatriderpissed2.wav"
+                        },
+                        {
+                            "texto": "¡Nanananananana bat-yo!",
+                            "audio": "../sounds/orcs/jineteDeMurcielagoTroll/trollbatriderpissed3.wav"
+                        },
+                        {
+                            "texto": "¡Se me queman las pelotas!",
+                            "audio": "../sounds/orcs/jineteDeMurcielagoTroll/trollbatriderpissed4.wav"
+                        },
+                        {
+                            "texto": "¡di a mi mujer que-!",
+                            "audio": "../sounds/orcs/jineteDeMurcielagoTroll/trollbatriderpissed5.wav"
+                        },
+                        {
+                            "texto": "Aquí troll chungo",
+                            "audio": "../sounds/orcs/jineteDeMurcielagoTroll/trollbatriderready1.wav"
+                        },
+                        {
+                            "texto": "Chúpate esa",
+                            "audio": "../sounds/orcs/jineteDeMurcielagoTroll/trollbatridersuicideattack1.wav"
+                        },
+                        {
+                            "texto": "¡llamas por Zul'jin!",
+                            "audio": "../sounds/orcs/jineteDeMurcielagoTroll/trollbatriderwarcry1.wav"
+                        },
+                        {
+                            "texto": "Enciende la mecha tío",
+                            "audio": "../sounds/orcs/jineteDeMurcielagoTroll/trollbatriderwhat1.wav"
+                        },
+                        {
+                            "texto": "¿Qué quieres que queme?",
+                            "audio": "../sounds/orcs/jineteDeMurcielagoTroll/trollbatriderwhat2.wav"
+                        },
+                        {
+                            "texto": "Nosotros escuchar",
+                            "audio": "../sounds/orcs/jineteDeMurcielagoTroll/trollbatriderwhat4.wav"
+                        },
+                        {
+                            "texto": "Si, si, ¿qué es eso?",
+                            "audio": "../sounds/orcs/jineteDeMurcielagoTroll/trollbatriderwhat5.wav"
+                        },
+                        {
+                            "texto": "Tú ser el jefe",
+                            "audio": "../sounds/orcs/jineteDeMurcielagoTroll/trollbatrideryes1.wav"
+                        },
+                        {
+                            "texto": "En fuego baby",
+                            "audio": "../sounds/orcs/jineteDeMurcielagoTroll/trollbatrideryes2.wav"
+                        },
+                        {
+                            "texto": "A mí me suena bien tío",
+                            "audio": "../sounds/orcs/jineteDeMurcielagoTroll/trollbatrideryes3.wav"
+                        },
+                        {
+                            "texto": "Yo con eso me pongo malo",
+                            "audio": "../sounds/orcs/jineteDeMurcielagoTroll/trollbatrideryes4.wav"
+                        },
+                        {
+                            "texto": "Niajajaja",
+                            "audio": "../sounds/orcs/jineteDeMurcielagoTroll/trollbatrideryesattack1.wav"
+                        },
+                        {
+                            "texto": "¡Pilla!",
+                            "audio": "../sounds/orcs/jineteDeMurcielagoTroll/trollbatrideryesattack2.wav"
+                        }
+                    ]
                 },
                 "interfaz": {
                     "nombre": "Interfaz",
                     "icono": "../img/unitIcon/BTNSelectHeroOff.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "El héroe de nuestros aliados ha caído",
+                            "audio": "../sounds/orcs/interfaz/gruntallyherodies1.wav"
+                        },
+                        {
+                            "texto": "¡Están atacando el pueblo de nuestros aliados!",
+                            "audio": "../sounds/orcs/interfaz/gruntallytownattack1.wav"
+                        },
+                        {
+                            "texto": "¡Nuestros aliados necesitan ayuda!",
+                            "audio": "../sounds/orcs/interfaz/gruntallyunderattack1.wav"
+                        },
+                        {
+                            "texto": "¡Nuestra mina de oro se ha derrumbado!",
+                            "audio": "../sounds/orcs/interfaz/gruntgoldminecollapsed1.wav"
+                        },
+                        {
+                            "texto": "Una mina de oro esta agotándose",
+                            "audio": "../sounds/orcs/interfaz/gruntgoldminelow1.wav"
+                        },
+                        {
+                            "texto": "Nuestro héroe ha caído",
+                            "audio": "../sounds/orcs/interfaz/gruntherodies1.wav"
+                        },
+                        {
+                            "texto": "El inventario está lleno",
+                            "audio": "../sounds/orcs/interfaz/gruntinventoryfull1.wav"
+                        },
+                        {
+                            "texto": "No hay mana suficiente",
+                            "audio": "../sounds/orcs/interfaz/gruntnoenergy1.wav"
+                        },
+                        {
+                            "texto": "Necesitamos más granjas de cerdo",
+                            "audio": "../sounds/orcs/interfaz/GruntNoFood1.wav"
+                        },
+                        {
+                            "texto": "Necesitamos más oro",
+                            "audio": "../sounds/orcs/interfaz/gruntnogold1.wav"
+                        },
+                        {
+                            "texto": "Necesitamos más madera",
+                            "audio": "../sounds/orcs/interfaz/gruntnolumber1.wav"
+                        },
+                        {
+                            "texto": "Investigación finalizada",
+                            "audio": "../sounds/orcs/interfaz/gruntresearchcomplete1.wav"
+                        },
+                        {
+                            "texto": "¡Están atacando nuestro pueblo!",
+                            "audio": "../sounds/orcs/interfaz/grunttownattack1.wav"
+                        },
+                        {
+                            "texto": "¡Nos atacan!",
+                            "audio": "../sounds/orcs/interfaz/gruntunitattack1.wav"
+                        },
+                        {
+                            "texto": "Actualización finalizada",
+                            "audio": "../sounds/orcs/interfaz/gruntupgradecomplete1.wav"
+                        },
+                        {
+                            "texto": "No puedes construir ahí",
+                            "audio": "../sounds/orcs/interfaz/peoncannotbuildthere1.wav"
+                        },
+                        {
+                            "texto": "Trabajo terminado",
+                            "audio": "../sounds/orcs/interfaz/peonjobdone.wav"
+                        }
+                    ]
                 }
             }
         },

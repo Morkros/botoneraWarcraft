@@ -1,4 +1,3 @@
-
 let jsonData = {
     razas: {}
 };
@@ -28,16 +27,20 @@ document.getElementById('jsonFile').addEventListener('change', async (e) => {
 
 // Detectar archivos de audio
 document.getElementById('audioFiles').addEventListener('change', (e) => {
+    // Liberar las URLs temporales de la selección anterior
+    audios.forEach(audio => URL.revokeObjectURL(audio.url));
+
     audios = Array.from(e.target.files).map(file => ({
         archivo: file.name,
-        texto: ''
+        texto: '',
+        url: URL.createObjectURL(file)
     }));
 
     renderAudios();
 });
 
 
-// Mostrar archivos y campos de texto
+// Mostrar archivos, reproductor y campos de texto
 function renderAudios() {
     const container = document.getElementById('audioList');
 
@@ -48,6 +51,8 @@ function renderAudios() {
 
         div.innerHTML = `
             <p><strong>${escapeHTML(audio.archivo)}</strong></p>
+
+            <audio controls preload="metadata" src="${audio.url}"></audio>
 
             <input
                 type="text"
@@ -65,6 +70,15 @@ function renderAudios() {
         });
 
         container.appendChild(div);
+    });
+
+    // Al reproducir un audio, pausar los demás
+    container.querySelectorAll('audio').forEach(player => {
+        player.addEventListener('play', () => {
+            container.querySelectorAll('audio').forEach(other => {
+                if (other !== player) other.pause();
+            });
+        });
     });
 }
 
