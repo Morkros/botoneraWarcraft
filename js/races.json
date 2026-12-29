@@ -3676,7 +3676,96 @@
                 "acolito": {
                     "nombre": "Acólito",
                     "icono": "../img/unitIcon/BTNAcolyte.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "Esta es la hora del azote",
+                            "audio": "../sounds/undead/acolito/acolytepissed1.wav"
+                        },
+                        {
+                            "texto": "La muerte limpiará el mundo",
+                            "audio": "../sounds/undead/acolito/acolytepissed2.wav"
+                        },
+                        {
+                            "texto": "Oh ¿quién ha apagado la luz?, oh vaya, tengo la capucha bajada",
+                            "audio": "../sounds/undead/acolito/acolytepissed3.wav"
+                        },
+                        {
+                            "texto": "Dejad que la sangre ahogue a los débiles",
+                            "audio": "../sounds/undead/acolito/acolytepissed4.wav"
+                        },
+                        {
+                            "texto": "¡Mi vida por Aiur!, oh, por Ner'zhul quería decir",
+                            "audio": "../sounds/undead/acolito/acolytepissed5.wav"
+                        },
+                        {
+                            "texto": "¡Malditos sean los vivos!",
+                            "audio": "../sounds/undead/acolito/acolytepissed6.wav"
+                        },
+                        {
+                            "texto": "¿Quieres saber cuál es el secreto de la eterna felicidad?: página doscientos cuarenta y seis",
+                            "audio": "../sounds/undead/acolito/acolytepissed7.wav"
+                        },
+                        {
+                            "texto": "Sabes cuando entras, pero nunca sabes cuando sales, y encima te arreglan las muelas gratis",
+                            "audio": "../sounds/undead/acolito/acolytepissed8.wav"
+                        },
+                        {
+                            "texto": "Los condenados están listos",
+                            "audio": "../sounds/undead/acolito/acolyteready1.wav"
+                        },
+                        {
+                            "texto": "¡He sido santificado!",
+                            "audio": "../sounds/undead/acolito/acolytewarcry1.wav"
+                        },
+                        {
+                            "texto": "¡Mi vida por Ner'zhul!",
+                            "audio": "../sounds/undead/acolito/acolytewhat1.wav"
+                        },
+                        {
+                            "texto": "Solo deseo servir",
+                            "audio": "../sounds/undead/acolito/acolytewhat2.wav"
+                        },
+                        {
+                            "texto": "¿Qué ordenáis, señor?",
+                            "audio": "../sounds/undead/acolito/acolytewhat3.wav"
+                        },
+                        {
+                            "texto": "¿Dónde se derramará mi sangre?",
+                            "audio": "../sounds/undead/acolito/acolytewhat4.wav"
+                        },
+                        {
+                            "texto": "Me inclino ante tu voluntad",
+                            "audio": "../sounds/undead/acolito/acolytewhat5.wav"
+                        },
+                        {
+                            "texto": "Obedezco con gusto",
+                            "audio": "../sounds/undead/acolito/acolyteyes1.wav"
+                        },
+                        {
+                            "texto": "Sí, señor",
+                            "audio": "../sounds/undead/acolito/acolyteyes2.wav"
+                        },
+                        {
+                            "texto": "Mi destino esta sellado",
+                            "audio": "../sounds/undead/acolito/acolyteyes3.wav"
+                        },
+                        {
+                            "texto": "Asi se hará",
+                            "audio": "../sounds/undead/acolito/acolyteyes4.wav"
+                        },
+                        {
+                            "texto": "Reinará la muerte",
+                            "audio": "../sounds/undead/acolito/acolyteyesattack1.wav"
+                        },
+                        {
+                            "texto": "Teme a la muerte",
+                            "audio": "../sounds/undead/acolito/acolyteyesattack2.wav"
+                        },
+                        {
+                            "texto": "¡Que cese la vida!",
+                            "audio": "../sounds/undead/acolito/acolyteyesattack3.wav"
+                        }
+                    ]
                 },
                 "arthasNoMuerto": {
                     "nombre": "Arthas Menethil",
@@ -3693,9 +3782,14 @@
                     "icono": "../img/unitIcon/BTNHeroDreadLord.png",
                     "frases": []
                 },
-                "kelthuzad": {
+                "kelthuzadLich": {
                     "nombre": "Kel'thuzad",
                     "icono": "../img/unitIcon/BTNLichVersion2.png",
+                    "frases": []
+                },
+                "kelthuzadNigromante": {
+                    "nombre": "Kel'thuzad",
+                    "icono": "../img/unitIcon/BTNNecromancer.png",
                     "frases": []
                 },
                 "banshee": {
@@ -3883,11 +3977,6 @@
                     "icono": "../img/unitIcon/BTNSeaWitch.png",
                     "frases": []
                 },
-                "murloc": {
-                    "nombre": "Murloc",
-                    "icono": "../img/unitIcon/BTNMurloc.png",
-                    "frases": []
-                },
                 "ogro": {
                     "nombre": "Ogro",
                     "icono": "../img/unitIcon/BTNOgre.png",
@@ -3990,57 +4079,899 @@
             "unidades": {
                 "otrosJuegos": {
                     "nombre": "Otros Juegos",
-                    "icono": "../img/unitIcon/BTNSelectHeroOff.png"
+                    "icono": "../img/unitIcon/BTNSelectHeroOff.png",
+                    "frases": [
+                        {
+                            "texto": "Prostagma",
+                            "audio": "../sounds/extras/otrosJuegos/Prostagma.wav"
+                        },
+                        {
+                            "texto": "Mi vida por Aiur",
+                            "audio": "../sounds/extras/otrosJuegos/StarCraft 2 - Zealot - Mi vida por Aiur.wav"
+                        },
+                        {
+                            "texto": "Wololo",
+                            "audio": "../sounds/extras/otrosJuegos/Wololo.wav"
+                        }
+                    ]
+                },
+                "murloc": {
+                    "nombre": "Múrloc",
+                    "icono": "../img/creatureIcon/BTNMurloc.png",
+                    "frases": [
+                        {
+                            "texto": "Múrloc 1",
+                            "audio": "../sounds/creatures/murloc/Murloc.wav"
+                        },
+                        {
+                            "texto": "Múrloc \"Sí\" 1",
+                            "audio": "../sounds/creatures/murloc/MurlocYes2.wav"
+                        },
+                        {
+                            "texto": "Múrloc \"Ataque\" 1",
+                            "audio": "../sounds/creatures/murloc/MurlocYesAttack3.wav"
+                        }
+                    ]
                 },
                 "giganteDeLaMontaña": {
-                    "nombre": "Gigante De La Montaña",
+                    "nombre": "Gigante de la montaña",
                     "icono": "../img/creatureIcon/BTNMountainGiant.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "Gigante \"Muerte\"",
+                            "audio": "../sounds/creatures/giganteDeMontana/mountaingiantdeath1.wav"
+                        },
+                        {
+                            "texto": "Gigante \"Molesto\" 1",
+                            "audio": "../sounds/creatures/giganteDeMontana/mountaingiantpissed1.wav"
+                        },
+                        {
+                            "texto": "Gigante \"Qué?\" 1",
+                            "audio": "../sounds/creatures/giganteDeMontana/mountaingiantwhat1.wav"
+                        },
+                        {
+                            "texto": "Gigante \"Qué?\"2",
+                            "audio": "../sounds/creatures/giganteDeMontana/mountaingiantwhat2.wav"
+                        },
+                        {
+                            "texto": "Gigante \"Qué?\" 3",
+                            "audio": "../sounds/creatures/giganteDeMontana/mountaingiantwhat3.wav"
+                        },
+                        {
+                            "texto": "Gigante \"Sí\" 1",
+                            "audio": "../sounds/creatures/giganteDeMontana/mountaingiantyes1.wav"
+                        },
+                        {
+                            "texto": "Gigante \"Sí\" 2",
+                            "audio": "../sounds/creatures/giganteDeMontana/mountaingiantyes2.wav"
+                        },
+                        {
+                            "texto": "Gigante \"Sí\" 3",
+                            "audio": "../sounds/creatures/giganteDeMontana/mountaingiantyes3.wav"
+                        }
+                    ]
                 },
-                "cerdo": {
-                    "nombre": "Cerdo",
-                    "icono": "../img/creatureIcon/BTNPig.png",
-                    "frases": []
-                },
-                "dragonFeerico": {
-                    "nombre": "Dragón Faérico",
+                "dragonFaerico": {
+                    "nombre": "Dragón faérico",
                     "icono": "../img/creatureIcon/BTNFaerieDragon.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "Dragón Faérico \"Muerte\"",
+                            "audio": "../sounds/creatures/dragonFaerico/faeriedragondeath1.wav"
+                        },
+                        {
+                            "texto": "Dragón Faérico \"Molesto\" 1",
+                            "audio": "../sounds/creatures/dragonFaerico/faeriedragonpissed1.wav"
+                        },
+                        {
+                            "texto": "Dragón Faérico \"Listo\"",
+                            "audio": "../sounds/creatures/dragonFaerico/faeriedragonready1.wav"
+                        },
+                        {
+                            "texto": "Dragón Faérico \"Qué?\" 1",
+                            "audio": "../sounds/creatures/dragonFaerico/faeriedragonwhat1.wav"
+                        },
+                        {
+                            "texto": "Dragón Faérico \"Qué?\" 2",
+                            "audio": "../sounds/creatures/dragonFaerico/faeriedragonwhat2.wav"
+                        },
+                        {
+                            "texto": "Dragón Faérico \"Sí\" 1",
+                            "audio": "../sounds/creatures/dragonFaerico/faeriedragonyes1.wav"
+                        },
+                        {
+                            "texto": "Dragón Faérico \"Sí\" 2",
+                            "audio": "../sounds/creatures/dragonFaerico/faeriedragonyes2.wav"
+                        }
+                    ]
                 },
                 "couatl": {
                     "nombre": "Couatl",
                     "icono": "../img/creatureIcon/BTNWindSerpent.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "Couatl \"Muerte\"",
+                            "audio": "../sounds/creatures/couatl/wingedserpentdeath.wav"
+                        },
+                        {
+                            "texto": "Couatl \"Listo\"",
+                            "audio": "../sounds/creatures/couatl/wingedserpentready1.wav"
+                        },
+                        {
+                            "texto": "Couatl \"Qué?\" 1",
+                            "audio": "../sounds/creatures/couatl/wingedserpentwhat1.wav"
+                        },
+                        {
+                            "texto": "Couatl \"Qué?\" 2",
+                            "audio": "../sounds/creatures/couatl/wingedserpentwhat2.wav"
+                        },
+                        {
+                            "texto": "Couatl \"Sí\" 1",
+                            "audio": "../sounds/creatures/couatl/wingedserpentyes1.wav"
+                        },
+                        {
+                            "texto": "Couatl \"Sí\" 2",
+                            "audio": "../sounds/creatures/couatl/wingedserpentyes2.wav"
+                        }
+                    ]
                 },
-                "taracas": {
+                "tarasca": {
                     "nombre": "Tarasca",
                     "icono": "../img/creatureIcon/BTNSnapDragon.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "Tarasca \"Muerte\" 1",
+                            "audio": "../sounds/creatures/tarasca/snapdragondeath.wav"
+                        },
+                        {
+                            "texto": "Tarasca \"Muerte\" 2",
+                            "audio": "../sounds/creatures/tarasca/snapdragondeathswim1.wav"
+                        },
+                        {
+                            "texto": "Tarasca \"Listo\"",
+                            "audio": "../sounds/creatures/tarasca/snapdragonready1.wav"
+                        },
+                        {
+                            "texto": "Tarasca \"Qué?\" 1",
+                            "audio": "../sounds/creatures/tarasca/snapdragonwhat1.wav"
+                        },
+                        {
+                            "texto": "Tarasca \"Qué?\" 2",
+                            "audio": "../sounds/creatures/tarasca/snapdragonwhat2.wav"
+                        },
+                        {
+                            "texto": "Tarasca \"Sí\" 1",
+                            "audio": "../sounds/creatures/tarasca/snapdragonyes1.wav"
+                        },
+                        {
+                            "texto": "Tarasca \"Sí\" 2",
+                            "audio": "../sounds/creatures/tarasca/snapdragonyes2.wav"
+                        },
+                        {
+                            "texto": "Tarasca \"Ataque\" 1",
+                            "audio": "../sounds/creatures/tarasca/snapdragonyesattack1.wav"
+                        },
+                        {
+                            "texto": "Tarasca \"Ataque\" 1",
+                            "audio": "../sounds/creatures/tarasca/snapdragonyesattack2.wav"
+                        }
+                    ]
                 },
                 "tuskarr": {
                     "nombre": "Tuskarr",
                     "icono": "../img/creatureIcon/BTNTuskaar.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "Tuskarr \"Muerte\"",
+                            "audio": "../sounds/creatures/tuskarr/tuskarrdeath1.wav"
+                        },
+                        {
+                            "texto": "Tuskarr \"Qué?\" 1",
+                            "audio": "../sounds/creatures/tuskarr/tuskarrwhat1.wav"
+                        },
+                        {
+                            "texto": "Tuskarr \"Qué?\" 2",
+                            "audio": "../sounds/creatures/tuskarr/tuskarrwhat2.wav"
+                        },
+                        {
+                            "texto": "Tuskarr \"Sí\" 1",
+                            "audio": "../sounds/creatures/tuskarr/tuskarryes1.wav"
+                        },
+                        {
+                            "texto": "Tuskarr \"Sí\" 2",
+                            "audio": "../sounds/creatures/tuskarr/tuskarryes2.wav"
+                        }
+                    ]
                 },
                 "mamut": {
                     "nombre": "Mamut",
                     "icono": "../img/creatureIcon/BTNMammoth.png",
-                    "frases": []
-                },
-                "hidra": {
-                    "nombre": "Hidra",
-                    "icono": "../img/creatureIcon/BTNHydra.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "Mamut \"Muerte\"",
+                            "audio": "../sounds/creatures/mamut/diremammothdeath1.wav"
+                        },
+                        {
+                            "texto": "Mamut \"Sí\" 1",
+                            "audio": "../sounds/creatures/mamut/mammothyes1.wav"
+                        },
+                        {
+                            "texto": "Mamut \"Sí\" 2",
+                            "audio": "../sounds/creatures/mamut/mammothyes2.wav"
+                        }
+                    ]
                 },
                 "giganteMarino": {
                     "nombre": "Gigante Marino",
                     "icono": "../img/creatureIcon/BTNSeaGiant.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "Gigante Marino \"Muerte\" 1",
+                            "audio": "../sounds/creatures/giganteMarino/seagiantdeath1.wav"
+                        },
+                        {
+                            "texto": "Gigante Marino \"Molesto\"",
+                            "audio": "../sounds/creatures/giganteMarino/seagiantpissed1.wav"
+                        },
+                        {
+                            "texto": "Gigante Marino \"Muerte\" 2",
+                            "audio": "../sounds/creatures/giganteMarino/seagiantswimdeath1.wav"
+                        },
+                        {
+                            "texto": "Gigante Marino \"Qué?\" 1",
+                            "audio": "../sounds/creatures/giganteMarino/seagiantwhat1.wav"
+                        },
+                        {
+                            "texto": "Gigante Marino \"Qué?\" 2",
+                            "audio": "../sounds/creatures/giganteMarino/seagiantwhat2.wav"
+                        },
+                        {
+                            "texto": "Gigante Marino \"Qué?\" 3",
+                            "audio": "../sounds/creatures/giganteMarino/seagiantwhat3.wav"
+                        },
+                        {
+                            "texto": "Gigante Marino \"Sí\" 1",
+                            "audio": "../sounds/creatures/giganteMarino/seagiantyes1.wav"
+                        },
+                        {
+                            "texto": "Gigante Marino \"Sí\" 1",
+                            "audio": "../sounds/creatures/giganteMarino/seagiantyes2.wav"
+                        },
+                        {
+                            "texto": "Gigante Marino \"Sí\" 1",
+                            "audio": "../sounds/creatures/giganteMarino/seagiantyes3.wav"
+                        }
+                    ]
                 },
                 "aracnatido": {
                     "nombre": "Aracnátido",
                     "icono": "../img/creatureIcon/BTNArachnathid.png",
-                    "frases": []
+                    "frases": [
+                        {
+                            "texto": "Aracnátido \"Muerte\"",
+                            "audio": "../sounds/creatures/aracnatido/arachnathiddeath1.wav"
+                        },
+                        {
+                            "texto": "Aracnátido \"Qué?\" 1",
+                            "audio": "../sounds/creatures/aracnatido/arachnathidwhat1.wav"
+                        },
+                        {
+                            "texto": "Aracnátido \"Qué?\" 2",
+                            "audio": "../sounds/creatures/aracnatido/arachnathidwhat2.wav"
+                        },
+                        {
+                            "texto": "Aracnátido \"Sí\" 1",
+                            "audio": "../sounds/creatures/aracnatido/arachnathidyes1.wav"
+                        },
+                        {
+                            "texto": "Aracnátido \"Sí\" 1",
+                            "audio": "../sounds/creatures/aracnatido/arachnathidyes2.wav"
+                        }
+                    ]
+                },
+                "albatros": {
+                    "nombre": "Albatros",
+                    "icono": "../img/creatureIcon/BTNAlbatross.png",
+                    "frases": [
+                        {
+                            "texto": "Albatros \"Muerte\"",
+                            "audio": "../sounds/creatures/albatros/albatrossdeath1.wav"
+                        },
+                        {
+                            "texto": "Albatros \"Qué?\" 1",
+                            "audio": "../sounds/creatures/albatros/albatrosswhat1.wav"
+                        },
+                        {
+                            "texto": "Albatros \"Qué?\" 2",
+                            "audio": "../sounds/creatures/albatros/albatrosswhat2.wav"
+                        }
+                    ]
+                },
+                "bestiaDePuas": {
+                    "nombre": "Bestia De Púas",
+                    "icono": "../img/creatureIcon/BTNQuillBeast.png",
+                    "frases": [
+                        {
+                            "texto": "Bestia De Púas \"Muerte\"",
+                            "audio": "../sounds/creatures/bestiaDePuas/quillboardeath.wav"
+                        },
+                        {
+                            "texto": "Bestia De Púas \"Listo\"",
+                            "audio": "../sounds/creatures/bestiaDePuas/quillboarready1.wav"
+                        },
+                        {
+                            "texto": "Bestia De Púas \"Qué?\" 1",
+                            "audio": "../sounds/creatures/bestiaDePuas/quillboarwhat1.wav"
+                        },
+                        {
+                            "texto": "Bestia De Púas \"Qué?\" 2",
+                            "audio": "../sounds/creatures/bestiaDePuas/quillboarwhat2.wav"
+                        },
+                        {
+                            "texto": "Bestia De Púas \"Sí\" 1",
+                            "audio": "../sounds/creatures/bestiaDePuas/quillboaryes1.wav"
+                        },
+                        {
+                            "texto": "Bestia De Púas \"Sí\" 2",
+                            "audio": "../sounds/creatures/bestiaDePuas/quillboaryes2.wav"
+                        }
+                    ]
+                },
+                "makrura": {
+                    "nombre": "Makrura",
+                    "icono": "../img/creatureIcon/BTNLobstrokkBlue.png",
+                    "frases": [
+                        {
+                            "texto": "Makrura \"Muerte\"",
+                            "audio": "../sounds/creatures/makrura/lobstrokkdeath1.wav"
+                        },
+                        {
+                            "texto": "Makrura \"Qué?\" 1",
+                            "audio": "../sounds/creatures/makrura/lobstrokkwhat1.wav"
+                        },
+                        {
+                            "texto": "Makrura \"Qué?\" 2",
+                            "audio": "../sounds/creatures/makrura/lobstrokkwhat2.wav"
+                        },
+                        {
+                            "texto": "Makrura \"Sí\" 1",
+                            "audio": "../sounds/creatures/makrura/lobstrokkyes1.wav"
+                        },
+                        {
+                            "texto": "Makrura \"Sí\" 2",
+                            "audio": "../sounds/creatures/makrura/lobstrokkyes2.wav"
+                        }
+                    ]
+                },
+                "tortugaMarinaGigante": {
+                    "nombre": "Tortuga Marina Gigante",
+                    "icono": "../img/creatureIcon/BTNSeaTurtleGreen.png",
+                    "frases": [
+                        {
+                            "texto": "T.M.G. \"Muerte\" 1",
+                            "audio": "../sounds/creatures/tortugaMarinaGigante/giantseaturtledeath1.wav"
+                        },
+                        {
+                            "texto": "T.M.G. \"Muerte\" 2",
+                            "audio": "../sounds/creatures/tortugaMarinaGigante/giantturtledeathswim1.wav"
+                        },
+                        {
+                            "texto": "T.M.G. \"Qué?\" 1",
+                            "audio": "../sounds/creatures/tortugaMarinaGigante/giantseaturtlewhat1.wav"
+                        },
+                        {
+                            "texto": "T.M.G. \"Qué?\" 2",
+                            "audio": "../sounds/creatures/tortugaMarinaGigante/giantseaturtlewhat2.wav"
+                        },
+                        {
+                            "texto": "T.M.G. \"Sí\" 1",
+                            "audio": "../sounds/creatures/tortugaMarinaGigante/giantseaturtleyes1.wav"
+                        },
+                        {
+                            "texto": "T.M.G. \"Sí\" 2",
+                            "audio": "../sounds/creatures/tortugaMarinaGigante/giantseaturtleyes2.wav"
+                        }
+                    ]
+                },
+                "oso": {
+                    "nombre": "Oso",
+                    "icono": "../img/creatureIcon/BTNGrizzlyBear.png",
+                    "frases": [
+                        {
+                            "texto": "Oso \"Muerte\" 1",
+                            "audio": "../sounds/creatures/oso/beardeathswim1.wav"
+                        },
+                        {
+                            "texto": "Oso \"Muerte\" 2",
+                            "audio": "../sounds/creatures/oso/grizzlybeardeath1.wav"
+                        },
+                        {
+                            "texto": "Oso \"Listo\"",
+                            "audio": "../sounds/creatures/oso/grizzlybearready1.wav"
+                        },
+                        {
+                            "texto": "Oso \"Qué?\" 1",
+                            "audio": "../sounds/creatures/oso/grizzlybearwhat1.wav"
+                        },
+                        {
+                            "texto": "Oso \"Qué?\" 2",
+                            "audio": "../sounds/creatures/oso/grizzlybearwhat2.wav"
+                        },
+                        {
+                            "texto": "Oso \"Qué?\" 3",
+                            "audio": "../sounds/creatures/oso/grizzlybearwhat3.wav"
+                        },
+                        {
+                            "texto": "Oso \"Sí\" 1",
+                            "audio": "../sounds/creatures/oso/grizzlybearyes1.wav"
+                        },
+                        {
+                            "texto": "Oso \"Sí\" 2",
+                            "audio": "../sounds/creatures/oso/grizzlybearyes2.wav"
+                        },
+                        {
+                            "texto": "Oso \"Sí\" 3",
+                            "audio": "../sounds/creatures/oso/grizzlybearyes3.wav"
+                        }
+                    ]
+                },
+                "magnatauro": {
+                    "nombre": "Magnatauro",
+                    "icono": "../img/creatureIcon/BTNBlueMagnataur.png",
+                    "frases": [
+                        {
+                            "texto": "Magnatauro \"Muerte\"",
+                            "audio": "../sounds/creatures/magnatauro/magnataurdeath1.wav"
+                        },
+                        {
+                            "texto": "Magnatauro \"Listo\"",
+                            "audio": "../sounds/creatures/magnatauro/magnataurready1.wav"
+                        },
+                        {
+                            "texto": "Magnatauro \"Qué?\" 1",
+                            "audio": "../sounds/creatures/magnatauro/magnataurwhat1.wav"
+                        },
+                        {
+                            "texto": "Magnatauro \"Qué?\" 2",
+                            "audio": "../sounds/creatures/magnatauro/magnataurwhat2.wav"
+                        },
+                        {
+                            "texto": "Magnatauro \"Qué?\" 3",
+                            "audio": "../sounds/creatures/magnatauro/magnataurwhat3.wav"
+                        },
+                        {
+                            "texto": "Magnatauro \"Sí\" 1",
+                            "audio": "../sounds/creatures/magnatauro/magnatauryes1.wav"
+                        },
+                        {
+                            "texto": "Magnatauro \"Sí\" 2",
+                            "audio": "../sounds/creatures/magnatauro/magnatauryes2.wav"
+                        },
+                        {
+                            "texto": "Magnatauro \"Sí\" 3",
+                            "audio": "../sounds/creatures/magnatauro/magnatauryes3.wav"
+                        },
+                        {
+                            "texto": "Magnatauro \"Ataque\" 1",
+                            "audio": "../sounds/creatures/magnatauro/magnatauryesattack1.wav"
+                        },
+                        {
+                            "texto": "Magnatauro \"Ataque\" 2",
+                            "audio": "../sounds/creatures/magnatauro/magnatauryesattack2.wav"
+                        },
+                        {
+                            "texto": "Magnatauro \"Ataque\" 3",
+                            "audio": "../sounds/creatures/magnatauro/magnatauryesattack3.wav"
+                        }
+                    ]
+                },
+                "indomito": {
+                    "nombre": "Indómito",
+                    "icono": "../img/creatureIcon/BTNUnbroken.png",
+                    "frases": [
+                        {
+                            "texto": "Indómito \"Muerte\"",
+                            "audio": "../sounds/creatures/indomito/unbrokendeath1.wav"
+                        },
+                        {
+                            "texto": "Indómito \"Qué?\" 1",
+                            "audio": "../sounds/creatures/indomito/unbrokenwhat1.wav"
+                        },
+                        {
+                            "texto": "Indómito \"Qué?\" 2",
+                            "audio": "../sounds/creatures/indomito/unbrokenwhat2.wav"
+                        },
+                        {
+                            "texto": "Indómito \"Sí\" 1",
+                            "audio": "../sounds/creatures/indomito/unbrokenyes1.wav"
+                        },
+                        {
+                            "texto": "Indómito \"Sí\" 2",
+                            "audio": "../sounds/creatures/indomito/unbrokenyes2.wav"
+                        }
+                    ]
+                },
+                "ignoto": {
+                    "nombre": "Ignoto",
+                    "icono": "../img/creatureIcon/BTNFacelessOne.png",
+                    "frases": [
+                        {
+                            "texto": "Ignoto \"Muerte\"",
+                            "audio": "../sounds/creatures/ignoto/facelessdeath1.wav"
+                        },
+                        {
+                            "texto": "Ignoto \"Qué?\" 1",
+                            "audio": "../sounds/creatures/ignoto/facelessonewhat1.wav"
+                        },
+                        {
+                            "texto": "Ignoto \"Qué?\" 2",
+                            "audio": "../sounds/creatures/ignoto/facelessonewhat2.wav"
+                        },
+                        {
+                            "texto": "Ignoto \"Sí\" 1",
+                            "audio": "../sounds/creatures/ignoto/facelessoneyes1.wav"
+                        },
+                        {
+                            "texto": "Ignoto \"Qué?\" 2",
+                            "audio": "../sounds/creatures/ignoto/facelessoneyes2.wav"
+                        }
+                    ]
+                },
+                "transportador": {
+                    "nombre": "Transportador",
+                    "icono": "../img/creatureIcon/BTNHumanTransport.png",
+                    "frases": [
+                        {
+                            "texto": "Transportador \"Qué?\" 1",
+                            "audio": "../sounds/creatures/transportador/boatwhat1.wav"
+                        },
+                        {
+                            "texto": "Transportador \"Qué?\" 2",
+                            "audio": "../sounds/creatures/transportador/boatwhat2.wav"
+                        },
+                        {
+                            "texto": "Transportador \"Qué?\" 3",
+                            "audio": "../sounds/creatures/transportador/boatwhat3.wav"
+                        },
+                        {
+                            "texto": "Transportador \"Sí\" 1",
+                            "audio": "../sounds/creatures/transportador/boatyes1.wav"
+                        },
+                        {
+                            "texto": "Transportador \"Sí\" 2",
+                            "audio": "../sounds/creatures/transportador/boatyes2.wav"
+                        },
+                        {
+                            "texto": "Transportador \"Sí\" 3",
+                            "audio": "../sounds/creatures/transportador/boatyes3.wav"
+                        }
+                    ]
+                },
+                "dragauro": {
+                    "nombre": "Dragauro",
+                    "icono": "../img/creatureIcon/BTNBlueDragonSpawn.png",
+                    "frases": [
+                        {
+                            "texto": "Dragauro \"Muerte\"",
+                            "audio": "../sounds/creatures/dragauro/bluedragonspawndeath1.wav"
+                        },
+                        {
+                            "texto": "Dragauro \"Qué?\" 1",
+                            "audio": "../sounds/creatures/dragauro/dragonspawnwhat1.wav"
+                        },
+                        {
+                            "texto": "Dragauro \"Qué?\" 1",
+                            "audio": "../sounds/creatures/dragauro/dragonspawnwhat2.wav"
+                        },
+                        {
+                            "texto": "Dragauro \"Sí\" 1",
+                            "audio": "../sounds/creatures/dragauro/dragonspawnyes1.wav"
+                        },
+                        {
+                            "texto": "Dragauro \"Sí\" 2",
+                            "audio": "../sounds/creatures/dragauro/dragonspawnyes2.wav"
+                        }
+                    ]
+                },
+                "maquinaInfernal": {
+                    "nombre": "Máquina Infernal",
+                    "icono": "../img/creatureIcon/BTNInfernalCannon.png",
+                    "frases": [
+                        {
+                            "texto": "Máquina Infernal \"Ataque\"",
+                            "audio": "../sounds/creatures/maquinaInfernal/infernalmachineattack1.wav"
+                        },
+                        {
+                            "texto": "Máquina Infernal \"Muerte\"",
+                            "audio": "../sounds/creatures/maquinaInfernal/infernalmachinedeath1.wav"
+                        },
+                        {
+                            "texto": "Máquina Infernal \"Qué?\" 1",
+                            "audio": "../sounds/creatures/maquinaInfernal/infernalmachinewhat1.wav"
+                        },
+                        {
+                            "texto": "Máquina Infernal \"Qué?\" 2",
+                            "audio": "../sounds/creatures/maquinaInfernal/infernalmachinewhat2.wav"
+                        },
+                        {
+                            "texto": "Máquina Infernal \"Qué?\" 3",
+                            "audio": "../sounds/creatures/maquinaInfernal/infernalmachinewhat3.wav"
+                        },
+                        {
+                            "texto": "Máquina Infernal \"Sí\" 1",
+                            "audio": "../sounds/creatures/maquinaInfernal/infernalmachineyes1.wav"
+                        },
+                        {
+                            "texto": "Máquina Infernal \"Sí\" 2",
+                            "audio": "../sounds/creatures/maquinaInfernal/infernalmachineyes2.wav"
+                        },
+                        {
+                            "texto": "Máquina Infernal \"Sí\" 3",
+                            "audio": "../sounds/creatures/maquinaInfernal/infernalmachineyes3.wav"
+                        }
+                    ]
+                },
+                "enjambreDeLangostas": {
+                    "nombre": "Enjambre De Langostas",
+                    "icono": "../img/creatureIcon/BTNLocustSwarm.png",
+                    "frases": [
+                        {
+                            "texto": "Enjambre \"Listo\"",
+                            "audio": "../sounds/creatures/enjambreDeLangostas/scarabbirth.wav"
+                        },
+                        {
+                            "texto": "Enjambre \"Muerte\"",
+                            "audio": "../sounds/creatures/enjambreDeLangostas/scarabdeath1.wav"
+                        },
+                        {
+                            "texto": "Enjambre \"Molesto\"",
+                            "audio": "../sounds/creatures/enjambreDeLangostas/scarabpissed1.wav"
+                        },
+                        {
+                            "texto": "Enjambre \"Qué?\" 1",
+                            "audio": "../sounds/creatures/enjambreDeLangostas/scarabwhat1.wav"
+                        },
+                        {
+                            "texto": "Enjambre \"Qué?\" 2",
+                            "audio": "../sounds/creatures/enjambreDeLangostas/scarabwhat2.wav"
+                        },
+                        {
+                            "texto": "Enjambre \"Qué?\" 3",
+                            "audio": "../sounds/creatures/enjambreDeLangostas/scarabwhat3.wav"
+                        },
+                        {
+                            "texto": "Enjambre \"Sí\" 1",
+                            "audio": "../sounds/creatures/enjambreDeLangostas/scarabyes1.wav"
+                        },
+                        {
+                            "texto": "Enjambre \"Sí\" 2",
+                            "audio": "../sounds/creatures/enjambreDeLangostas/scarabyes2.wav"
+                        },
+                        {
+                            "texto": "Enjambre \"Sí\" 3",
+                            "audio": "../sounds/creatures/enjambreDeLangostas/scarabyes3.wav"
+                        }
+                    ]
+                },
+                "buhoDeNieve": {
+                    "nombre": "Búho De Nieve",
+                    "icono": "../img/creatureIcon/BTNSnowOwl.png",
+                    "frases": [
+                        {
+                            "texto": "Búho De Nieve \"Muerte\"",
+                            "audio": "../sounds/creatures/buhoDeNieve/owldeath1.wav"
+                        },
+                        {
+                            "texto": "Búho De Nieve \"Qué?\" 1",
+                            "audio": "../sounds/creatures/buhoDeNieve/owlwhat1.wav"
+                        },
+                        {
+                            "texto": "Búho De Nieve \"Qué?\" 2",
+                            "audio": "../sounds/creatures/buhoDeNieve/owlwhat2.wav"
+                        }
+                    ]
+                },
+                "dragonAlaAbisal": {
+                    "nombre": "Dragón Ala Abisal",
+                    "icono": "../img/creatureIcon/BTNNetherDragon.png",
+                    "frases": [
+                        {
+                            "texto": "D.A.A. \"Muerte\"",
+                            "audio": "../sounds/creatures/dragonAlaAbisal/netherdragondeath1.wav"
+                        },
+                        {
+                            "texto": "D.A.A. \"Qué?\" 1",
+                            "audio": "../sounds/creatures/dragonAlaAbisal/netherdragonwhat1.wav"
+                        },
+                        {
+                            "texto": "D.A.A. \"Qué?\" 2",
+                            "audio": "../sounds/creatures/dragonAlaAbisal/netherdragonwhat2.wav"
+                        },
+                        {
+                            "texto": "D.A.A. \"Qué?\" 3",
+                            "audio": "../sounds/creatures/dragonAlaAbisal/netherdragonwhat3.wav"
+                        },
+                        {
+                            "texto": "D.A.A. \"Sí\" 1",
+                            "audio": "../sounds/creatures/dragonAlaAbisal/netherdragonyes1.wav"
+                        },
+                        {
+                            "texto": "D.A.A. \"Sí\" 2",
+                            "audio": "../sounds/creatures/dragonAlaAbisal/netherdragonyes2.wav"
+                        },
+                        {
+                            "texto": "D.A.A. \"Sí\" 3",
+                            "audio": "../sounds/creatures/dragonAlaAbisal/netherdragonyes3.wav"
+                        },
+                        {
+                            "texto": "D.A.A. \"Ataque\" 1",
+                            "audio": "../sounds/creatures/dragonAlaAbisal/netherdragonyesattack1.wav"
+                        },
+                        {
+                            "texto": "D.A.A. \"Ataque\" 2",
+                            "audio": "../sounds/creatures/dragonAlaAbisal/netherdragonyesattack2.wav"
+                        },
+                        {
+                            "texto": "D.A.A. \"Ataque\" 3",
+                            "audio": "../sounds/creatures/dragonAlaAbisal/netherdragonyesattack3.wav"
+                        }
+                    ]
+                },
+                "eslizon": {
+                    "nombre": "Eslizón",
+                    "icono": "../img/creatureIcon/BTNSkink.png",
+                    "frases": [
+                        {
+                            "texto": "Eslizón \"Muerte\"",
+                            "audio": "../sounds/creatures/eslizon/skinkdeath1.wav"
+                        },
+                        {
+                            "texto": "Eslizón \"Qué?\" 1",
+                            "audio": "../sounds/creatures/eslizon/skinkwhat1.wav"
+                        },
+                        {
+                            "texto": "Eslizón \"Qué?\" 2",
+                            "audio": "../sounds/creatures/eslizon/skinkwhat2.wav"
+                        }
+                    ]
+                },
+                "rata": {
+                    "nombre": "Rata",
+                    "icono": "../img/creatureIcon/BTNYouDirtyRat!.png",
+                    "frases": [
+                        {
+                            "texto": "Rata \"Qué?\" 1",
+                            "audio": "../sounds/creatures/rata/ratwhat1.wav"
+                        },
+                        {
+                            "texto": "Rata \"Qué?\" 2",
+                            "audio": "../sounds/creatures/rata/ratwhat2.wav"
+                        }
+                    ]
+                },
+                "vermisDeEscarcha": {
+                    "nombre": "Vermis De Escarcha",
+                    "icono": "../img/creatureIcon/BTNFrostWyrm.png",
+                    "frases": [
+                        {
+                            "texto": "Vermis De Escarcha \"Ataque\" 1",
+                            "audio": "../sounds/creatures/vermisDeEscarcha/frostwyrmattack1.wav"
+                        },
+                        {
+                            "texto": "Vermis De Escarcha \"Ataque\" 2",
+                            "audio": "../sounds/creatures/vermisDeEscarcha/frostwyrmyesattack1.wav"
+                        },
+                        {
+                            "texto": "Vermis De Escarcha \"Molesto\" 1",
+                            "audio": "../sounds/creatures/vermisDeEscarcha/frostwyrmpissed1.wav"
+                        },
+                        {
+                            "texto": "Vermis De Escarcha \"Molesto\" 2",
+                            "audio": "../sounds/creatures/vermisDeEscarcha/frostwyrmpissed2.wav"
+                        },
+                        {
+                            "texto": "Vermis De Escarcha \"Molesto\" 3",
+                            "audio": "../sounds/creatures/vermisDeEscarcha/frostwyrmpissed3.wav"
+                        },
+                        {
+                            "texto": "Vermis De Escarcha \"Listo\"",
+                            "audio": "../sounds/creatures/vermisDeEscarcha/frostwyrmready1.wav"
+                        },
+                        {
+                            "texto": "Vermis De Escarcha \"Rugido\" 1",
+                            "audio": "../sounds/creatures/vermisDeEscarcha/frostwyrmwarcry1.wav"
+                        },
+                        {
+                            "texto": "Vermis De Escarcha \"Qué\" 1",
+                            "audio": "../sounds/creatures/vermisDeEscarcha/frostwyrmwhat1.wav"
+                        },
+                        {
+                            "texto": "Vermis De Escarcha \"Qué\" 2",
+                            "audio": "../sounds/creatures/vermisDeEscarcha/frostwyrmwhat2.wav"
+                        },
+                        {
+                            "texto": "Vermis De Escarcha \"Sí\" 1",
+                            "audio": "../sounds/creatures/vermisDeEscarcha/frostwyrmyes1.wav"
+                        }
+                    ]
+                },
+                "estatuaDeObsidiana": {
+                    "nombre": "Estatua De Obsidiana",
+                    "icono": "../img/creatureIcon/BTNObsidianStatue.png",
+                    "frases": [
+                        {
+                            "texto": "Estatua De Obsidiana \"Muerte\"",
+                            "audio": "../sounds/creatures/estatuaDeObsidiana/obsidianavengerdeath1.wav"
+                        },
+                        {
+                            "texto": "Estatua De Obsidiana \"Molesto\"",
+                            "audio": "../sounds/creatures/estatuaDeObsidiana/obsidianavengerpissed1.wav"
+                        },
+                        {
+                            "texto": "Estatua De Obsidiana \"Listo\"",
+                            "audio": "../sounds/creatures/estatuaDeObsidiana/obsidianavengerready1.wav"
+                        },
+                        {
+                            "texto": "Estatua De Obsidiana \"Qué?\" 1",
+                            "audio": "../sounds/creatures/estatuaDeObsidiana/obsidianavengerwhat1.wav"
+                        },
+                        {
+                            "texto": "Estatua De Obsidiana \"Qué?\" 2",
+                            "audio": "../sounds/creatures/estatuaDeObsidiana/obsidianavengerwhat2.wav"
+                        },
+                        {
+                            "texto": "Estatua De Obsidiana \"Qué?\" 3",
+                            "audio": "../sounds/creatures/estatuaDeObsidiana/obsidianavengerwhat3.wav"
+                        },
+                        {
+                            "texto": "Estatua De Obsidiana \"Sí\" 1",
+                            "audio": "../sounds/creatures/estatuaDeObsidiana/obsidianavengeryes1.wav"
+                        },
+                        {
+                            "texto": "Estatua De Obsidiana \"Sí\" 2",
+                            "audio": "../sounds/creatures/estatuaDeObsidiana/obsidianavengeryes2.wav"
+                        },
+                        {
+                            "texto": "Estatua De Obsidiana \"Sí\" 3",
+                            "audio": "../sounds/creatures/estatuaDeObsidiana/obsidianavengeryes3.wav"
+                        },
+                        {
+                            "texto": "Estatua De Obsidiana \"Ataque\"",
+                            "audio": "../sounds/creatures/estatuaDeObsidiana/obsidianavengeryesattack1.wav"
+                        },
+                        {
+                            "texto": "Estatua De Obsidiana \"Transformación\"",
+                            "audio": "../sounds/creatures/estatuaDeObsidiana/obsidianstatuemorph.wav"
+                        },
+                        {
+                            "texto": "Estatua De Obsidiana \"Listo\"",
+                            "audio": "../sounds/creatures/estatuaDeObsidiana/obsidianstatueready1.wav"
+                        },
+                        {
+                            "texto": "Estatua De Obsidiana \"Qué?\" 1",
+                            "audio": "../sounds/creatures/estatuaDeObsidiana/obsidianstatuewhat1.wav"
+                        },
+                        {
+                            "texto": "Estatua De Obsidiana \"Qué?\" 2",
+                            "audio": "../sounds/creatures/estatuaDeObsidiana/obsidianstatuewhat2.wav"
+                        },
+                        {
+                            "texto": "Estatua De Obsidiana \"Qué?\" 3",
+                            "audio": "../sounds/creatures/estatuaDeObsidiana/obsidianstatuewhat3.wav"
+                        },
+                        {
+                            "texto": "Estatua De Obsidiana \"Sí\" 1",
+                            "audio": "../sounds/creatures/estatuaDeObsidiana/obsidianstatueyes1.wav"
+                        },
+                        {
+                            "texto": "Estatua De Obsidiana \"Sí\" 2",
+                            "audio": "../sounds/creatures/estatuaDeObsidiana/obsidianstatueyes2.wav"
+                        },
+                        {
+                            "texto": "Estatua De Obsidiana \"Sí\" 3",
+                            "audio": "../sounds/creatures/estatuaDeObsidiana/obsidianstatueyes3.wav"
+                        }
+                    ]
                 }
             }
         }
